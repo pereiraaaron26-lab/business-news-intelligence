@@ -278,6 +278,23 @@ function verifyBriefingMarkdown(markdown, articlesPayload = null, feedsArray = n
   const warnings = [];
   const storyReports = [];
 
+  if (stories.length === 0) {
+    errors.push('[NO_STORIES_PARSED] Briefing contains 0 parseable stories (missing section/story headers).');
+  }
+
+  // Check Executive Synthesis completeness if present
+  const execMatch = markdown.match(/##\s+Executive Synthesis:[^\r\n]*\r?\n([\s\S]*?)(?=\r?\n---|\r?\n##\s+1\.)/i);
+  if (execMatch) {
+    const execBody = execMatch[1].trim();
+    const themeBullets = execBody.match(/^\d+\.\s+\*\*[^*]+\*\*:/gm) || [];
+    if (themeBullets.length < 3) {
+      warnings.push(`[INCOMPLETE_SYNTHESIS] Executive Synthesis has ${themeBullets.length}/3 macro themes.`);
+    }
+    if (execBody && !/[.!?'"”)]$/.test(execBody)) {
+      warnings.push('[TRUNCATED_SYNTHESIS] Executive Synthesis appears truncated mid-sentence.');
+    }
+  }
+
   for (let i = 0; i < stories.length; i++) {
     const s = stories[i];
     const label = `Story ${i + 1} (${s.headline.slice(0, 52)})`;

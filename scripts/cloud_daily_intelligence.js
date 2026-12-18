@@ -382,12 +382,12 @@ function buildCandidatePack(articlesPayload) {
 
 const EDITORIAL_STYLE_RUBRIC = `NEWSROOM STYLE & ANTI-SLOP RULES (MANDATORY):
 - **Inverted-Pyramid Lede**: Open Paragraph 1 with a crisp <=35-word lede answering Who, What, When, Where, and quantitative scale.
-- **3-Paragraph Phase A Structure (280-400 words total when fullTextAvailable is true)**:
-  - *Paragraph 1 — Lede & Verified Core Action (~80-110w)*: Named companies, executives, exact deal/metric figures, and dates.
-  - *Paragraph 2 — Baseline & Operational Mechanics (~100-140w)*: Preceding market context, deal/pricing/regulatory mechanics, and timeline strictly from articleBody.
-  - *Paragraph 3 — Commercial Nuance & Competitive Context (~90-140w)*: Competitor/channel reaction, supply-chain or execution constraints, and corroborating details from articleBody or corroboratingSources.
-- **Newsroom Style**: Use active voice, concrete nouns/verbs, numerals for money and percentages, and "said" for attribution (never "stated", "noted", "emphasized", "underscored"). Keep paragraphs tight (3-5 crisp sentences each; never compress Phase A into one short paragraph).
-- **Banned AI-Slop Words & Patterns**: NEVER use "delve", "landscape", "leverage", "leveraging", "robust", "comprehensive", "cutting-edge", "holistic", "synergy", "paradigm", "ecosystem", "transformative", "empower", "significantly", "aggressively", "massive", "game-changer", "It's not about X, it's about Y", "In today's...", "The reality is...", reflexive 3-item lists, or excessive em-dashes.`;
+- **3-Paragraph Phase A Structure (285–370 words total when fullTextAvailable is true and extractedWordCount >= 350)**:
+  - *Paragraph 1 — Lede & Core Action (95–120 words)*: Inverted-pyramid lede + named companies, executives, exact deal/metric figures, and dates.
+  - *Paragraph 2 — Baseline, Historical Context & Operational Mechanics (100–130 words)*: Preceding market baseline, deal/pricing/regulatory details, timelines, and named products/facilities extracted from articleBody.
+  - *Paragraph 3 — Commercial Nuance, Constraints & Competitive Reaction (90–120 words)*: Competitor metrics, channel/supply-chain friction, investor/regulatory outlook, and corroborating context from articleBody or corroboratingSources.
+- **Newsroom Style**: Write in active voice with concrete nouns/verbs, numerals for money and percentages, and "said" / "told <Outlet>" for attribution (never "stated", "noted", "emphasized", "underscored"). Never compress Phase A into short 2-sentence paragraphs—unpack the specific facts from articleBody.
+- **Banned AI-Slop Words & Patterns (apply in BOTH Phase A and Phase B)**: NEVER use "delve", "landscape", "leverage", "leveraged", "leveraging", "robust", "comprehensive", "cutting-edge", "holistic", "synergy", "paradigm", "ecosystem", "transformative", "empower", "significantly", "aggressively", "massive", "game-changer", "It's not about X, it's about Y", "In today's...", "The reality is...", reflexive 3-item lists, or excessive em-dashes.`;
 
 function buildGeminiPrompt(articlesPayload, iterationRules) {
   const candidatePack = buildCandidatePack(articlesPayload);
@@ -434,7 +434,7 @@ For EVERY story inside its section use this exact heading format:
 * **[Source | Region | Date | URL]**: [[CANDIDATE_ID]]
 
 #### Comprehensive News Context & Narrative
-<3 crisp, grounded paragraphs totaling 280-400 words when fullTextAvailable is true and extractedWordCount >= 350>
+<3 substantive paragraphs totaling 285-370 words (95-130 words per paragraph) when fullTextAvailable is true and extractedWordCount >= 350; do not stop at ~200 words when full articleBody facts are available>
 
 #### The 5-Dimensional Strategic Analytical Lens
 1. **What Changed (The Delta)**: <Quantitative before/after strictly from source>
@@ -470,11 +470,16 @@ ISSUES TO FIX IN THIS REVISION:
 ${shallowList ? `Shallow Stories:\n${shallowList}` : ''}
 
 RULES:
-1. Keep the exact Markdown structure (\`**Calibration Rules Applied**: ...\`, \`## 1. Marketing News\` .. \`## 6. Strategy & Business Ops\`, \`### Story N:\`, \`* **[Source | Region | Date | URL]**: [[CANDIDATE_ID]]\`).
-2. Whenever replacing or keeping any story, output ONLY \`[[CANDIDATE_ID]]\` after the colon on the source line (NEVER raw URLs).
-3. Expand every full-text Phase A narrative to 280-400 words across 3 clear paragraphs using ONLY verified facts in \`articleBody\`.
-4. Ensure 7 India and 5 Global stories overall by swapping excess India stories for strong \`region: "Global"\` candidates from the pack where needed.
-5. Follow the Newsroom Style & Anti-Slop rules (no banned words like landscape, comprehensive, leverage, robust, ecosystem, massive, aggressively, significantly).
+1. Keep the EXACT Markdown headers for every story:
+   \`## N. <Section>\`
+   \`### Story N: <Headline>\`
+   \`* **[Source | Region | Date | URL]**: [[CANDIDATE_ID]]\`
+   \`#### Comprehensive News Context & Narrative\`
+   \`#### The 5-Dimensional Strategic Analytical Lens\`
+2. On the source line of EVERY story, output ONLY \`[[CANDIDATE_ID]]\` after the colon (NEVER raw URLs).
+3. Expand every shallow full-text Phase A narrative to 285–370 words across 3 substantive paragraphs using ONLY verified facts from \`articleBody\`.
+4. Ensure 7 India and 5 Global stories overall across Sections 1-6.
+5. Follow the Newsroom Style & Anti-Slop rules (no banned words like landscape, comprehensive, leverage, leveraged, robust, ecosystem, massive, aggressively, significantly).
 
 CURRENT DRAFT (Note: URLs must be converted back to [[CANDIDATE_ID]] tokens from the pack):
 ${currentMarkdown}
@@ -488,23 +493,38 @@ async function callGeminiApi(prompt, options = {}) {
   if (!GEMINI_API_KEY) throw new Error('GEMINI_API_KEY environment variable is missing.');
   const modelsToTry = Array.from(new Set([options.model || GEMINI_MODEL, GEMINI_FALLBACK_MODEL].filter(Boolean)));
   const temperature = options.temperature ?? 0.15;
-  const maxOutputTokens = options.maxOutputTokens ?? 24576;
+  const maxOutputTokens = options.maxOutputTokens ?? 32768;
+  const thinkingLevel = options.thinkingLevel || 'LOW';
+  const timeoutMs = options.timeoutMs ?? 180000;
 
   let lastError = null;
   for (let i = 0; i < modelsToTry.length; i++) {
     const model = modelsToTry[i];
-    console.log(`[Gemini API] Requesting ${options.label || 'synthesis'} from ${model} (maxOutputTokens=${maxOutputTokens})...`);
-    const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${GEMINI_API_KEY}`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        contents: [{ parts: [{ text: prompt }] }],
-        generationConfig: {
-          temperature,
-          maxOutputTokens
-        }
-      })
-    });
+    console.log(`[Gemini API] Requesting ${options.label || 'synthesis'} from ${model} (maxOutputTokens=${maxOutputTokens}, thinking=${thinkingLevel})...`);
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
+    const generationConfig = {
+      temperature,
+      maxOutputTokens
+    };
+    if (/gemini-3/i.test(model) && thinkingLevel) {
+      generationConfig.thinkingConfig = { thinkingLevel };
+    }
+
+    let response;
+    try {
+      response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${GEMINI_API_KEY}`, {
+        method: 'POST',
+        signal: controller.signal,
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: prompt }] }],
+          generationConfig
+        })
+      });
+    } finally {
+      clearTimeout(timer);
+    }
 
     if (!response.ok) {
       const errText = await response.text();
@@ -518,38 +538,54 @@ async function callGeminiApi(prompt, options = {}) {
     }
 
     const data = await response.json();
-    const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+    const candidate = data?.candidates?.[0];
+    const finishReason = candidate?.finishReason || 'UNKNOWN';
+    const usage = data?.usageMetadata || {};
+    console.log(`[Gemini API] ${model} finishReason=${finishReason}, outTokens=${usage.candidatesTokenCount || '?'}, thoughtTokens=${usage.thoughtsTokenCount || 0}`);
+    const text = candidate?.content?.parts?.[0]?.text;
     if (!text) {
       lastError = new Error(`Empty response received from Gemini API (${model}).`);
       continue;
     }
-    return { text, modelUsed: model };
+    return { text, modelUsed: model, finishReason };
   }
   throw lastError || new Error('Gemini API request failed.');
 }
 
 async function generateExecutiveSynthesis(sectionsMarkdown) {
   const prompt = `You are the Lead Business News Intelligence Analyst.
-Write ONLY the "## Executive Synthesis: The Macro Cross-Currents" section (3 numbered bullets) based STRICTLY on the 10-12 finalized stories below.
+Write ONLY the "## Executive Synthesis: The Macro Cross-Currents" section (3 complete numbered bullets) based STRICTLY on the 10-12 finalized stories below.
 
 STRICT RULES:
 1. Reference ONLY companies, regulators, policies, and figures explicitly present in the finalized stories below. NEVER mention any company or event not in the stories below.
-2. Output exact format:
+2. Output ALL 3 numbered themes completely, ending every sentence with a period:
 ## Executive Synthesis: The Macro Cross-Currents
 1. **<Macro Theme 1>**: <2 crisp sentences connecting 2-4 stories below>
 2. **<Macro Theme 2>**: <2 crisp sentences connecting 2-4 stories below>
 3. **<Macro Theme 3>**: <2 crisp sentences connecting 2-4 stories below>
-3. Use active voice and concrete facts. NEVER use banned AI-slop words (delve, landscape, leverage, robust, comprehensive, ecosystem, paradigm, synergy, transformative, aggressively, massive, colliding head-on).
+3. Use active voice and concrete facts. NEVER use banned AI-slop words (delve, landscape, leverage, leveraged, robust, comprehensive, ecosystem, paradigm, synergy, transformative, aggressively, massive, colliding head-on).
 
 FINALIZED STORIES:
 ${sectionsMarkdown}
 `;
-  const { text } = await callGeminiApi(prompt, {
+  const { text, finishReason } = await callGeminiApi(prompt, {
     label: 'executive synthesis (Pass 2)',
-    maxOutputTokens: 1600,
+    maxOutputTokens: 4096,
+    thinkingLevel: 'MINIMAL',
     temperature: 0.1
   });
-  const cleaned = text.trim();
+  let cleaned = text.trim();
+  const themeCount = (cleaned.match(/^\d+\.\s+\*\*[^*]+\*\*:/gm) || []).length;
+  if (finishReason === 'MAX_TOKENS' || themeCount < 3) {
+    console.warn(`[Gemini API] Pass 2 synthesis incomplete (finishReason=${finishReason}, themes=${themeCount}); retrying with higher token limit...`);
+    const retry = await callGeminiApi(prompt, {
+      label: 'executive synthesis retry',
+      maxOutputTokens: 8192,
+      thinkingLevel: 'MINIMAL',
+      temperature: 0.1
+    });
+    cleaned = retry.text.trim();
+  }
   if (/^##\s+Executive Synthesis/im.test(cleaned)) {
     return cleaned.slice(cleaned.search(/^##\s+Executive Synthesis/im)).trim();
   }
@@ -800,7 +836,7 @@ async function main() {
     const iterationRules = readIterationRules();
     const { text: rawPass1, modelUsed: pass1Model } = await callGeminiApi(
       buildGeminiPrompt(articlesPayload, iterationRules),
-      { label: '6-section synthesis (Pass 1)', maxOutputTokens: 24576, temperature: 0.15 }
+      { label: '6-section synthesis (Pass 1)', maxOutputTokens: 32768, thinkingLevel: 'LOW', temperature: 0.15 }
     );
     const res1 = resolveCandidatePlaceholders(rawPass1, articlesPayload);
     let bestRaw = rawPass1;
@@ -814,7 +850,8 @@ async function main() {
       const repairPrompt = buildRepairPrompt(rawPass1, bestReport, articlesPayload, iterationRules);
       const { text: rawRetry } = await callGeminiApi(repairPrompt, {
         label: 'calibration repair pass',
-        maxOutputTokens: 24576,
+        maxOutputTokens: 32768,
+        thinkingLevel: 'LOW',
         temperature: 0.12
       });
       const res2 = resolveCandidatePlaceholders(rawRetry, articlesPayload);
