@@ -588,6 +588,14 @@ async function callGeminiApi(prompt, options = {}) {
           generationConfig
         })
       });
+    } catch (err) {
+      lastError = err;
+      if (i + 1 < modelsToTry.length) {
+        console.warn(`[Gemini API] ${model} failed (${err.name || 'Error'}: ${err.message}); falling back to ${modelsToTry[i + 1]}...`);
+        await sleep(1500);
+        continue;
+      }
+      throw err;
     } finally {
       clearTimeout(timer);
     }
@@ -618,7 +626,7 @@ async function callGeminiApi(prompt, options = {}) {
   throw lastError || new Error('Gemini API request failed.');
 }
 
-async function generateExecutiveSynthesis(sectionsMarkdown) {
+async function generateExecutiveSynthesis(sectionsMarkdown, fallbackSynthesis = '') {
   const prompt = `You are the Lead Business News Intelligence Analyst.
 Write ONLY the "## Executive Synthesis: The Macro Cross-Currents" section (3 complete numbered bullets) based STRICTLY on the 10-12 finalized stories below.
 
@@ -634,28 +642,38 @@ STRICT RULES:
 FINALIZED STORIES:
 ${sectionsMarkdown}
 `;
-  const { text, finishReason } = await callGeminiApi(prompt, {
-    label: 'executive synthesis (Pass 2)',
-    maxOutputTokens: 4096,
-    thinkingLevel: 'MINIMAL',
-    temperature: 0.1
-  });
-  let cleaned = text.trim();
-  const themeCount = (cleaned.match(/^\d+\.\s+\*\*[^*]+\*\*:/gm) || []).length;
-  if (finishReason === 'MAX_TOKENS' || themeCount < 3) {
-    console.warn(`[Gemini API] Pass 2 synthesis incomplete (finishReason=${finishReason}, themes=${themeCount}); retrying with higher token limit...`);
-    const retry = await callGeminiApi(prompt, {
-      label: 'executive synthesis retry',
-      maxOutputTokens: 8192,
+  try {
+    const { text, finishReason } = await callGeminiApi(prompt, {
+      label: 'executive synthesis (Pass 2)',
+      maxOutputTokens: 4096,
       thinkingLevel: 'MINIMAL',
-      temperature: 0.1
+      temperature: 0.1,
+      timeoutMs: 90000
     });
-    cleaned = retry.text.trim();
+    let cleaned = text.trim();
+    const themeCount = (cleaned.match(/^\d+\.\s+\*\*[^*]+\*\*:/gm) || []).length;
+    if (finishReason === 'MAX_TOKENS' || themeCount < 3) {
+      console.warn(`[Gemini API] Pass 2 synthesis incomplete (finishReason=${finishReason}, themes=${themeCount}); retrying with higher token limit...`);
+      const retry = await callGeminiApi(prompt, {
+        label: 'executive synthesis retry',
+        maxOutputTokens: 8192,
+        thinkingLevel: 'MINIMAL',
+        temperature: 0.1,
+        timeoutMs: 90000
+      });
+      cleaned = retry.text.trim();
+    }
+    if (/^##\s+Executive Synthesis/im.test(cleaned)) {
+      return cleaned.slice(cleaned.search(/^##\s+Executive Synthesis/im)).trim();
+    }
+    return `## Executive Synthesis: The Macro Cross-Currents\n${cleaned}`;
+  } catch (err) {
+    if (fallbackSynthesis) {
+      console.warn(`[Gemini API] Pass 2 synthesis failed (${err.message}); preserving Pass 1 synthesis fallback.`);
+      return fallbackSynthesis;
+    }
+    throw err;
   }
-  if (/^##\s+Executive Synthesis/im.test(cleaned)) {
-    return cleaned.slice(cleaned.search(/^##\s+Executive Synthesis/im)).trim();
-  }
-  return `## Executive Synthesis: The Macro Cross-Currents\n${cleaned}`;
 }
 
 function assembleFullBriefing(sectionsMarkdown, executiveSynthesis, calibrationApplied) {
@@ -937,7 +955,8 @@ async function main() {
     }
 
     console.log(`[Step 3/6] Synthesizing story-locked Executive Synthesis (Pass 2)...`);
-    const execSynthesis = await generateExecutiveSynthesis(bestResolved);
+    const pass1SynthMatch = bestResolved.match(/##\s+Executive Synthesis:[^\r\n]*\r?\n[\s\S]*?(?=\r?\n---|\r?\n##\s+1\.)/i);
+    const execSynthesis = await generateExecutiveSynthesis(bestResolved, pass1SynthMatch ? pass1SynthMatch[0].trim() : '');
     const calLineMatch = bestRaw.match(/^\*\*Calibration Rules Applied\*\*:\s*([^\r\n]+)/im);
     const finalMarkdown = assembleFullBriefing(
       bestResolved,
