@@ -138,6 +138,20 @@ function loadConfigSignals(baseDir) {
   return null;
 }
 
+function inferLegacyRegion(source, url, headline, narrative) {
+  const sample = `${headline || ''}\n${String(narrative || '').slice(0, 700)}`;
+  if (/\b(india|indian|mumbai|delhi|bengaluru|tamil\s+nadu|rupee|inr|rs\.?|₹|crore|lakh|rbi|sebi|upi|ondc|nifty|sensex|kirana|reliance|britannia|honasa|zomato|adani|parag\s+parikh|coca-cola\s+india)\b/i.test(sample)) {
+    return 'India';
+  }
+  if (/\b(u\.?s\.?|united\s+states|berkshire|softbank|anthropic|jpmorgan|boeing|uber|coreweave|azuna|beijing|european|asian\s+domestic|modern\s+retail|harvard\s+business)\b/i.test(`${source || ''} ${sample}`)) {
+    return 'Global';
+  }
+  if (/\.(indiatimes|livemint|moneycontrol|inc42|yourstory|gov\.in)\b/i.test(url || '')) {
+    return 'India';
+  }
+  return 'Global';
+}
+
 function parseSourceLine(line, fallbackDate) {
   const parts = line.split('|').map(s => s.trim());
   let source = 'Tier-1 Media';
@@ -286,6 +300,7 @@ function parseMarkdownBriefing(filePath, options = {}) {
 
       const signalText = `${headline}\n${delta}\n${mechanism}\n${strategicImpact}\n${narrative}`;
       const signals = deriveSignals(signalText, sourcesSignals);
+      const resolvedRegion = region || inferLegacyRegion(source, url, headline, narrative);
 
       stories.push({
         id: `story-${stories.length + 1}`,
@@ -300,7 +315,7 @@ function parseMarkdownBriefing(filePath, options = {}) {
         },
         headline,
         source,
-        region,
+        region: resolvedRegion,
         date: storyDate,
         url,
         signals,

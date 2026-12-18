@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:12:55.225Z",
+  "generatedAt": "2026-12-18T10:44:04.122Z",
   "schemaVersion": "2.0.0",
   "briefingId": "2026-11-08",
   "briefingDate": "November 8, 2026",
@@ -31,8 +31,8 @@
   "totalStories": 10,
   "sourcesCount": 7,
   "regionMix": {
-    "India": 0,
-    "Global": 0
+    "India": 6,
+    "Global": 4
   },
   "verification": null,
   "stats": {
@@ -67,7 +67,7 @@
       },
       "headline": "Reliance Independence Biscuits vs. Britannia — The Rs 5 Margin Defense & Price-Pack Architecture",
       "source": "ET Retail",
-      "region": "",
+      "region": "India",
       "date": "2026-11-06",
       "url": "https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/ambanis-reliance-may-not-get-campa-moment-in-biscuit-market-britannia-ceo-says/135603231",
       "signals": [
@@ -99,7 +99,7 @@
       },
       "headline": "Honasa Consumer Q2 Turnaround — The D2C to General Trade Migration Waterfall",
       "source": "ET Retail",
-      "region": "",
+      "region": "India",
       "date": "2026-11-06",
       "url": "https://retail.economictimes.indiatimes.com/news/health-and-beauty/honasa-consumer-q2-revenue-jumps-36-pc-to-rs-731-crore-ebitda-nearly-doubles-to-rs-93-crore/135600176",
       "signals": [
@@ -131,7 +131,7 @@
       },
       "headline": "Delivery Apps as High-Margin Discovery Engines — The Retail Media & Ad-Tech Shift",
       "source": "Modern Retail",
-      "region": "",
+      "region": "India",
       "date": "2026-11-07",
       "url": "https://www.modernretail.co/technology/how-delivery-apps-came-to-be-discovery-platforms/",
       "signals": [
@@ -161,7 +161,7 @@
       },
       "headline": "Berkshire Hathaway Q3 Results — Capital Hoarding and the Buyback Freeze",
       "source": "Mint",
-      "region": "",
+      "region": "Global",
       "date": "2026-11-08",
       "url": "https://www.livemint.com/companies/news/berkshire-surprised-with-record-buybacks-but-pace-slowed-as-the-stock-rose-11794102777738.html",
       "signals": [
@@ -190,7 +190,7 @@
       },
       "headline": "SoftBank's Blocked $5.4B ABB Robotics Acquisition — Geopolitical Antitrust in Physical AI",
       "source": "Mint / Financial Times",
-      "region": "",
+      "region": "Global",
       "date": "2026-11-07",
       "url": "https://www.livemint.com/companies/news/why-beijing-blocked-softbanks-54-billion-abb-robotics-deal-11794098231456.html",
       "signals": [
@@ -223,7 +223,7 @@
       },
       "headline": "Coca-Cola India Bottler HCCH Files DRHP — Franchise Bottling Economics & Asset-Light M&A",
       "source": "Mint",
-      "region": "",
+      "region": "India",
       "date": "2026-11-08",
       "url": "https://www.livemint.com/market/ipo/upcoming-ipo-coca-cola-india-bottler-files-drhp-11794123891024.html",
       "signals": [
@@ -256,7 +256,7 @@
       },
       "headline": "The AI-Assisted Corporate Boardroom — Governance Architecture & Liability Moats",
       "source": "Harvard Business Review",
-      "region": "",
+      "region": "Global",
       "date": "2026-11-06",
       "url": "http://feeds.harvardbusiness.org/2026/11/the-promise-and-peril-of-an-ai-assisted-board",
       "signals": [
@@ -287,7 +287,7 @@
       },
       "headline": "The AI Infrastructure Debt Crunch — CoreWeave 16% Bond Yields & GPU FinOps Discipline",
       "source": "CNBC / TechCrunch",
-      "region": "",
+      "region": "Global",
       "date": "2026-11-07",
       "url": "https://www.cnbc.com/2026/11/07/ai-credit-card-coreweave-bond-yields-capital-discipline.html",
       "signals": [
@@ -318,7 +318,7 @@
       },
       "headline": "Global Asset Rotation into Asian Domestic Equities Amid US AI Capex Slowdown",
       "source": "Economic Times",
-      "region": "",
+      "region": "India",
       "date": "2026-11-08",
       "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/indian-stock-market-winers-ai-trade-rout-artificial-intelligence-stock-slump-revives-asias-forgotten-trades-from-china-to-india/articleshow/135649421.cms",
       "signals": [
@@ -349,7 +349,7 @@
       },
       "headline": "Adani Enterprises' Rs 40,000 Cr Annual Capex Model — Infrastructure Cash Flow Compounding & Balance Sheet Moats",
       "source": "Economic Times",
-      "region": "",
+      "region": "India",
       "date": "2026-11-07",
       "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/adani-enterprises-plans-rs-35000-40000-crore-annual-capex/articleshow/135648190.cms",
       "signals": [

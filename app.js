@@ -193,7 +193,7 @@ function toggleTheme() {
    ===================================================================== */
 async function fetchJsonSafe(url) {
   try {
-    const res = await fetch(url);
+    const res = await fetch(url, { cache: 'no-cache' });
     if (!res.ok) return null;
     return await res.json();
   } catch {

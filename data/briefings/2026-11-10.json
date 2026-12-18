@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:12:55.223Z",
+  "generatedAt": "2026-12-18T10:44:04.120Z",
   "schemaVersion": "2.0.0",
   "briefingId": "2026-11-10",
   "briefingDate": "November 10, 2026",
@@ -31,8 +31,8 @@
   "totalStories": 10,
   "sourcesCount": 6,
   "regionMix": {
-    "India": 0,
-    "Global": 0
+    "India": 3,
+    "Global": 7
   },
   "verification": null,
   "stats": {
@@ -67,7 +67,7 @@
       },
       "headline": "Deepinder Goyal's Temple Pricing Strategy — Premiumization & Global Export vs. India Margin Resistance",
       "source": "Mint Companies & M&A Deals",
-      "region": "",
+      "region": "India",
       "date": "2026-11-10",
       "url": "https://www.livemint.com/companies/news/deepinder-goyal-temple-pricing-strategy-11794209182341.html",
       "signals": [
@@ -99,7 +99,7 @@
       },
       "headline": "How Azuna Built a 9-Figure FMCG Engine — Direct Trade Plumbing & Domestic Supply-Chain Moats",
       "source": "Modern Retail",
-      "region": "",
+      "region": "Global",
       "date": "2026-11-09",
       "url": "https://www.modernretail.co/operations/how-azunas-strong-supply-chain-fuels-its-9-figure-sales/",
       "signals": [
@@ -131,7 +131,7 @@
       },
       "headline": "Retail Transformation Value Gap — Closing the Friction between Modern Trade and Quick Commerce",
       "source": "Harvard Business Review",
-      "region": "",
+      "region": "Global",
       "date": "2026-11-09",
       "url": "https://hbr.org/2026/11/how-consumer-and-retail-leaders-can-close-the-transformation-value-gap",
       "signals": [
@@ -162,7 +162,7 @@
       },
       "headline": "Anthropic's $69.3 Billion IPO Filing & Retraction — AI Valuation Stress & Underwriting Skepticism",
       "source": "Mint Companies & M&A Deals",
-      "region": "",
+      "region": "Global",
       "date": "2026-11-10",
       "url": "https://www.livemint.com/companies/news/anthropic-ipo-details-retracted-ai-valuation-11794218901243.html",
       "signals": [
@@ -192,7 +192,7 @@
       },
       "headline": "JPMorgan's Software Debt Fire-Sale — Discounting Leveraged Buyout Loans as Enterprise FinOps Bites",
       "source": "Mint Markets & Capital",
-      "region": "",
+      "region": "Global",
       "date": "2026-11-10",
       "url": "https://www.livemint.com/market/debt/jpmorgan-weighs-big-discount-software-debt-11794210456782.html",
       "signals": [
@@ -224,7 +224,7 @@
       },
       "headline": "IPO Lock-In Expiry Wave — $35 Billion Unlocking Across 116 Companies (Jio, NSE, Zetwerk)",
       "source": "Mint Markets & Capital",
-      "region": "",
+      "region": "India",
       "date": "2026-11-10",
       "url": "https://www.livemint.com/market/ipo/ipo-lock-in-expiry-35-billion-shares-unlock-116-companies-11794215678901.html",
       "signals": [
@@ -256,7 +256,7 @@
       },
       "headline": "SoftBank Logs $7 Billion Loss as US Datacenter Costs Swell — The Capex Overhang in Physical AI",
       "source": "Moneycontrol",
-      "region": "",
+      "region": "Global",
       "date": "2026-11-10",
       "url": "https://www.moneycontrol.com/news/business/softbank-logs-7-billion-loss-data-center-costs-11794205612345.html",
       "signals": [
@@ -286,7 +286,7 @@
       },
       "headline": "Uber Launches Parking Platform Post-SpotHero Acquisition — Laying the Infrastructure Moat for Robotaxis",
       "source": "TechCrunch",
-      "region": "",
+      "region": "Global",
       "date": "2026-11-09",
       "url": "https://techcrunch.com/2026/11/09/uber-launches-parking-service-spothero-acquisition-robotaxis/",
       "signals": [
@@ -318,7 +318,7 @@
       },
       "headline": "Parag Parikh Flexi Cap Overseas Rotation — Exiting Meta, Adding Netflix & De-risking AI Overbuild",
       "source": "Moneycontrol",
-      "region": "",
+      "region": "India",
       "date": "2026-11-10",
       "url": "https://www.livemint.com/market/mutual-funds/parag-parikh-flexi-cap-portfolio-overseas-tech-shift-11794212987654.html",
       "signals": [
@@ -349,7 +349,7 @@
       },
       "headline": "Boeing Cuts 2,500 Aerospace Roles Amid 737 MAX Assembly Deceleration — Commercial Aviation Supply Chain Realignment",
       "source": "Moneycontrol",
-      "region": "",
+      "region": "Global",
       "date": "2026-11-10",
       "url": "https://www.moneycontrol.com/news/business/boeing-cuts-jobs-737-max-slowdown-11794218765432.html",
       "signals": [

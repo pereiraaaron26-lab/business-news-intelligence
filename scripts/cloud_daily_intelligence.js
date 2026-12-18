@@ -22,7 +22,7 @@
 const fs = require('fs');
 const path = require('path');
 const { execSync } = require('child_process');
-const { decodeHtmlEntities, stripTagsAndClean } = require('./lib/schema_extractor');
+const { decodeHtmlEntities, stripTagsAndClean, normalizeCanonicalUrl, countWords } = require('./lib/schema_extractor');
 const {
   clusterFeedItems,
   shortlistCandidates,
@@ -31,7 +31,7 @@ const {
   buildStats,
   formatMarkdownReport
 } = require('./extract_articles');
-const { verifyBriefingMarkdown } = require('./verify_briefing');
+const { verifyBriefingMarkdown, parseBriefingStories } = require('./verify_briefing');
 const { syncDestinations } = require('./sync_destinations');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -476,7 +476,7 @@ STRICT GROUNDING, REGION MIX & QUOTA RULES (MANDATORY):
 3. **STRICT FACT & DEPTH GROUNDING**:
    - Every rupee/dollar figure, percentage, executive name, company action, and date MUST come verbatim from \`summary\`, \`articleBody\`, or \`corroboratingSources\`.
    - Never convert currencies unless the article explicitly states both currencies. Never invent unstated multiples, percentages, or company names.
-   - If \`fullTextAvailable\` is \`true\` and \`extractedWordCount >= 350\`, write **280–400 words** in Phase A across **3 distinct paragraphs** grounded strictly in \`articleBody\`.
+   - If \`fullTextAvailable\` is \`true\` and \`extractedWordCount >= 350\`, write **285–370 words** in Phase A across **3 distinct paragraphs** (~95–125 words per paragraph) grounded strictly in \`articleBody\`. CRITICAL: stories under 250 words fail our automated depth check.
    - If \`fullTextAvailable\` is \`true\` and \`extractedWordCount < 350\`, write **180–280 words** using all verified facts without padding or guessing.
    - If \`fullTextAvailable\` is \`false\` (paywalled or snippet-only), keep Phase A concise (**80–150 words**) using ONLY verified facts from \`summary\` / \`title\`, and explicitly note limited full-text visibility.
 4. For \`Tier3_Primary_Vendor\` items (OpenAI, Google AI, Anthropic), frame metrics explicitly as *company-reported claims* unless corroborated.
@@ -763,12 +763,184 @@ function resolveCandidatePlaceholders(markdown, articlesPayload) {
   return { markdown: outLines.join('\n'), unresolved };
 }
 
+function needsStructuralRepair(report, unresolvedCount = 0) {
+  if (unresolvedCount > 0) return true;
+  if (!report.passed) return true;
+  if (report.totalStories >= 8 && (report.regionMix.Global < 4 || report.regionMix.Global > 6)) return true;
+  return false;
+}
+
 function needsCalibrationRetry(report) {
   if (!report.passed) return true;
   if ((report.depthMetrics?.shallowNarrativeCount || 0) > 2) return true;
   if ((report.depthMetrics?.averageFullTextWordCount || 0) < 250) return true;
   if (report.totalStories >= 8 && (report.regionMix.Global < 4 || report.regionMix.Global > 6)) return true;
   return false;
+}
+
+function buildArticleUrlIndex(articlesPayload) {
+  const exact = new Map();
+  const canon = new Map();
+  for (const a of articlesPayload?.articles || []) {
+    for (const u of [a.rawFeedUrl, a.resolvedUrl, a.canonicalUrl]) {
+      if (!u) continue;
+      exact.set(u.trim(), a);
+      const norm = normalizeCanonicalUrl(u);
+      if (norm) canon.set(norm, a);
+    }
+  }
+  return { exact, canon };
+}
+
+function findArticleForStory(storyReport, urlIndex) {
+  const u = (storyReport?.url || '').trim();
+  if (!u) return null;
+  if (urlIndex.exact.has(u)) return urlIndex.exact.get(u);
+  const norm = normalizeCanonicalUrl(u);
+  return norm ? (urlIndex.canon.get(norm) || null) : null;
+}
+
+function replaceStoryPhaseANarrative(markdown, targetStory, newNarrative) {
+  const targetUrl = (targetStory.url || '').trim();
+  const chunks = markdown.split(/(?=\r?\n###\s+Story\s+\d+:)/);
+  let replaced = false;
+
+  const updatedChunks = chunks.map(chunk => {
+    if (replaced) return chunk;
+    if (!/^\r?\n?###\s+Story\s+\d+:/m.test(chunk)) return chunk;
+    const urlMatches = targetUrl && chunk.includes(targetUrl);
+    const headlineMatches = targetStory.headline && chunk.includes(targetStory.headline);
+    if (!urlMatches && !headlineMatches) return chunk;
+
+    const narrPattern = /(####\s+Comprehensive News Context & Narrative[^\r\n]*\r?\n)([\s\S]*?)(\r?\n####\s+The 5-Dimensional)/i;
+    if (!narrPattern.test(chunk)) return chunk;
+    replaced = true;
+    return chunk.replace(narrPattern, `$1${newNarrative.trim()}\n$3`);
+  });
+
+  return { markdown: updatedChunks.join(''), replaced };
+}
+
+function buildStoryExpansionPrompt(storyReport, currentNarrative, article) {
+  const targetRange = article.extractedWordCount >= 350 ? '295–350 words' : '220–275 words';
+  const corroboration = Array.isArray(article.corroboratingSources) && article.corroboratingSources.length > 0
+    ? article.corroboratingSources.join(', ')
+    : 'None';
+
+  return `You are expanding ONLY the Phase A News Context & Narrative for one business intelligence story so it passes our strict >=250-word full-text depth check without sacrificing factual precision.
+
+STORY: ${storyReport.headline}
+SOURCE: ${article.source} (${article.region})
+CORROBORATING SOURCES: ${corroboration}
+CURRENT PHASE A (${storyReport.narrativeWordCount} words — too short):
+${currentNarrative}
+
+TASK:
+Rewrite and expand the Phase A narrative to **${targetRange} total across 3 distinct paragraphs (~100–120 words each)** using ONLY verified facts, names, dates, quotes, and numbers from the SOURCE ARTICLE TEXT below.
+
+STRICT RULES:
+1. Every rupee/dollar figure, percentage, executive name, company action, and date MUST appear verbatim in the SOURCE ARTICLE TEXT below. NEVER invent figures or convert currencies unless both appear in the source.
+2. Paragraph 1 (~100w): <=35-word inverted-pyramid lede + named companies, executives, exact figures, and dates.
+3. Paragraph 2 (~105w): Preceding baseline, operational/deal/regulatory mechanics, timelines, and named products/facilities from the source.
+4. Paragraph 3 (~100w): Commercial nuances, competitive context, channel/supply-chain friction, and outlook from the source.
+5. Active voice, "said"/"told" for attribution, zero markdown headings, zero bullet lists, and zero banned AI-slop words (delve, landscape, leverage, leveraged, robust, comprehensive, ecosystem, paradigm, synergy, transformative, aggressively, massive).
+6. Output ONLY the 3 paragraphs of prose.
+
+SOURCE ARTICLE TEXT (${article.extractedWordCount} words):
+${(article.bodyText || '').slice(0, 8000)}
+`;
+}
+
+async function expandShallowStoriesPass(markdown, initialReport, articlesPayload, rawItems) {
+  const shallowReports = (initialReport.stories || []).filter(s =>
+    s.findings.some(f => f.startsWith('[SHALLOW_NARRATIVE]'))
+  );
+  if (shallowReports.length === 0) {
+    return { markdown, report: initialReport, expandedCount: 0 };
+  }
+
+  const parsedStories = parseBriefingStories(markdown);
+  const urlIndex = buildArticleUrlIndex(articlesPayload);
+  const tasks = [];
+
+  for (const sRep of shallowReports) {
+    const article = findArticleForStory(sRep, urlIndex);
+    const parsed = parsedStories[sRep.index - 1] || parsedStories.find(p => p.href === sRep.url);
+    if (!article || !article.fullTextAvailable || !article.bodyText || !parsed?.narrative) continue;
+    tasks.push({ sRep, article, currentNarrative: parsed.narrative });
+  }
+
+  if (tasks.length === 0) {
+    return { markdown, report: initialReport, expandedCount: 0 };
+  }
+
+  console.log(`[Step 3/6] Expanding ${tasks.length} shallow Phase A narrative(s) toward 295-350w (concurrency=3)...`);
+  const candidates = new Array(tasks.length).fill(null);
+  let cursor = 0;
+
+  async function worker() {
+    while (cursor < tasks.length) {
+      const idx = cursor++;
+      const { sRep, article, currentNarrative } = tasks[idx];
+      try {
+        const { text } = await callGeminiApi(
+          buildStoryExpansionPrompt(sRep, currentNarrative, article),
+          {
+            label: `Phase A expand (Story ${sRep.index})`,
+            maxOutputTokens: 1536,
+            thinkingLevel: 'MINIMAL',
+            temperature: 0.15,
+            timeoutMs: 60000
+          }
+        );
+        let cleaned = text
+          .replace(/^####\s+Comprehensive News Context[^\r\n]*\r?\n+/i, '')
+          .replace(/\r?\n####\s+The 5-Dimensional[\s\S]*$/i, '')
+          .trim();
+        candidates[idx] = cleaned;
+      } catch (err) {
+        console.warn(`  [Expansion] Story ${sRep.index} skipped (${err.message})`);
+      }
+    }
+  }
+
+  const workers = Array.from({ length: Math.min(3, tasks.length) }, () => worker());
+  await Promise.all(workers);
+
+  let workingMd = markdown;
+  let workingReport = initialReport;
+  let expandedCount = 0;
+
+  for (let i = 0; i < tasks.length; i++) {
+    const expandedText = candidates[i];
+    if (!expandedText) continue;
+    const { sRep, article } = tasks[i];
+    const wc = countWords(expandedText);
+    const minNeeded = article.extractedWordCount >= 350 ? 255 : Math.floor(article.extractedWordCount * 0.72);
+    if (wc < minNeeded || wc <= sRep.narrativeWordCount) {
+      console.warn(`  [Expansion] Story ${sRep.index} rejected (${wc}w <= ${sRep.narrativeWordCount}w or < ${minNeeded}w)`);
+      continue;
+    }
+
+    const spliced = replaceStoryPhaseANarrative(workingMd, sRep, expandedText);
+    if (!spliced.replaced) continue;
+
+    const candidateReport = verifyBriefingMarkdown(spliced.markdown, articlesPayload, rawItems);
+    const updatedStory = candidateReport.stories?.[sRep.index - 1];
+    const hadUnverifiedBefore = (sRep.unverifiedNumbers || []).length;
+    const hasUnverifiedAfter = (updatedStory?.unverifiedNumbers || []).length;
+    if (candidateReport.errorCount > workingReport.errorCount || hasUnverifiedAfter > hadUnverifiedBefore) {
+      console.warn(`  [Expansion] Story ${sRep.index} rejected to preserve verification purity (unverified=${hasUnverifiedAfter})`);
+      continue;
+    }
+
+    workingMd = spliced.markdown;
+    workingReport = candidateReport;
+    expandedCount++;
+    console.log(`  [Expansion] Story ${sRep.index}: ${sRep.narrativeWordCount}w -> ${wc}w`);
+  }
+
+  return { markdown: workingMd, report: workingReport, expandedCount };
 }
 
 function scoreReportQuality(report) {
@@ -929,8 +1101,8 @@ async function main() {
     let bestReport = verifyBriefingMarkdown(bestResolved, articlesPayload, rawItems);
     console.log(`Pass 1 (${pass1Model}): passed=${bestReport.passed}, errors=${bestReport.errorCount}, warnings=${bestReport.warningCount}, avgFullText=${bestReport.depthMetrics.averageFullTextWordCount}w, mix=${bestReport.regionMix.India}IN/${bestReport.regionMix.Global}GL`);
 
-    if (bestUnresolved.length > 0 || needsCalibrationRetry(bestReport)) {
-      console.log(`[Step 3/6] Calibration/verification gap detected — running 1 targeted repair pass...`);
+    if (needsStructuralRepair(bestReport, bestUnresolved.length)) {
+      console.log(`[Step 3/6] Structural/region/URL gap detected — running 1 targeted repair pass...`);
       const repairPrompt = buildRepairPrompt(rawPass1, bestReport, articlesPayload, iterationRules);
       const { text: rawRetry } = await callGeminiApi(repairPrompt, {
         label: 'calibration repair pass',
@@ -952,6 +1124,13 @@ async function main() {
 
     if (bestUnresolved.length > 0) {
       throw new Error(`Unresolved Candidate IDs in Gemini output: ${bestUnresolved.join(', ')}`);
+    }
+
+    if ((bestReport.depthMetrics?.shallowNarrativeCount || 0) > 0) {
+      const expanded = await expandShallowStoriesPass(bestResolved, bestReport, articlesPayload, rawItems);
+      bestResolved = expanded.markdown;
+      bestReport = expanded.report;
+      console.log(`After Depth Expansion (${expanded.expandedCount} updated): avgFullText=${bestReport.depthMetrics.averageFullTextWordCount}w, shallow=${bestReport.depthMetrics.shallowNarrativeCount}`);
     }
 
     console.log(`[Step 3/6] Synthesizing story-locked Executive Synthesis (Pass 2)...`);
@@ -993,15 +1172,6 @@ async function main() {
     console.log(`\n[Step 5/6] Compiling web data (build_web_data.js)...`);
     execSync(`node "${path.join(__dirname, 'build_web_data.js')}"`, { stdio: 'inherit' });
 
-    for (const sub of ['docs', 'web']) {
-      const targetDir = path.join(ROOT_DIR, sub);
-      fs.mkdirSync(targetDir, { recursive: true });
-      ['index.html', 'styles.css', 'app.js'].forEach(file => {
-        const src = path.join(ROOT_DIR, file);
-        if (fs.existsSync(src)) fs.copyFileSync(src, path.join(targetDir, file));
-      });
-    }
-
     // Step 6: Publish Verified Stories to Google Sheets & Notion
     if (!SKIP_SYNC) {
       console.log(`\n[Step 6/6] Syncing verified stories to Google Sheets & Notion...`);
@@ -1035,5 +1205,8 @@ module.exports = {
   buildGeminiPrompt,
   buildRepairPrompt,
   assembleFullBriefing,
-  needsCalibrationRetry
+  needsCalibrationRetry,
+  needsStructuralRepair,
+  replaceStoryPhaseANarrative,
+  expandShallowStoriesPass
 };
