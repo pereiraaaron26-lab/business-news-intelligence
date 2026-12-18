@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-18",
+    "date": "December 18, 2026",
+    "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
+    "totalStories": 12,
+    "averageWordCount": 134,
+    "regionMix": {
+      "India": 10,
+      "Global": 2
+    },
+    "macroThemes": [
+      "Global Monetary Tightening Meets Corporate Deleveraging: The Bank of Japan’s aggressive rate hike to a 30-year high of 1.5% and the US Federal Reserve’s threshold indexation reviews underscore global monetary cross-currents, forcing capital-intensive industrial and transport plays like Stellantis and IndiGo to fiercely defend their balance sheets against financing headwinds and currency volatility.",
+      "AI Infrastructure Spending and Cybersecurity Vulnerability Arbitrage: Enterprise tech acceleration—highlighted by Physical Intelligence's $20.6 billion valuation, Google's Gemini Titanium launch, and Anthropic's desktop dictation rollout—is colliding head-on with severe security breaches at AI connectors like Mercor, exposing vulnerabilities that require strict post-quantum cryptographic defenses and fortified data tokenization.",
+      "Omnichannel Retail and Distribution Re-Engineering: Across India's consumption landscape, home-grown fragrance brands like Denver scaling into the UAE and convenience retail innovators like The New Shop pairing up with local entrepreneurs demonstrate a structural pivot toward local manufacturing and high-margin direct-to-consumer private label expansion."
+    ]
+  },
+  {
     "id": "2026-11-10",
     "date": "November 10, 2026",
     "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",

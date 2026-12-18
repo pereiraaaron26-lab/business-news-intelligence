@@ -1,6 +1,6 @@
 # Grounded Article Candidates & SEO Schema Report (2026-12-18)
-Generated UTC: 2026-12-18T06:37:28.060Z
-Raw Feeds: 536 | Corroborated Clusters: 23 | Retained: 30 | Sponsor-Blocked: 0 | Backfill-Skipped: 6
+Generated UTC: 2026-12-18T06:59:50.026Z
+Raw Feeds: 527 | Corroborated Clusters: 22 | Retained: 30 | Sponsor-Blocked: 0 | Backfill-Skipped: 6
 Schema (JSON-LD): 28/30 | Full Text: 29/30 | Paywalled: 0 | Bot-Blocked (total tried): 2 | Bylined: 28
 Google News Resolved: 3/3 | Region Mix: India 18 (60%) / Global 12 (40%)
 
@@ -50,13 +50,14 @@ Google News Resolved: 3/3 | Region Mix: India 18 (60%) / Global 12 (40%)
   - Source: ET Tech | Byline: Reuters | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (285w)
   - Canonical URL: https://m.economictimes.com/tech/artificial-intelligence/physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round/articleshow/136809369.cms
   - Feed URL: https://economictimes.indiatimes.com/tech/artificial-intelligence/physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round/articleshow/136809369.cms
-- **`PROD-02` [India | Tier2_Trade_Startup] Dream11 To Begin New Innings With AI Platform For Sports Fans**
-  - Source: Inc42 | Byline: Gaurav Bagur | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (377w) | Corroborated by: YourStory
-  - Canonical URL: https://inc42.com/buzz/dream11-to-begin-new-innings-with-ai-platform-for-sports-fans/
-- **`PROD-03` [India | Tier1_Editorial] Anthropic rolls out dictation tool for desktop, expands language support**
+- **`PROD-02` [India | Tier1_Editorial] Anthropic rolls out dictation tool for desktop, expands language support**
   - Source: ET Tech | Byline: Reuters | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (170w)
   - Canonical URL: https://m.economictimes.com/tech/artificial-intelligence/anthropic-rolls-out-dictation-tool-for-desktop-expands-language-support/articleshow/136832062.cms
   - Feed URL: https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-rolls-out-dictation-tool-for-desktop-expands-language-support/articleshow/136832062.cms
+- **`PROD-03` [India | Tier1_Editorial] Google rolls out Gemini Titanium as AI-driven cyber threats raise security concerns**
+  - Source: ET Tech | Byline: ANI | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (413w)
+  - Canonical URL: https://m.economictimes.com/tech/artificial-intelligence/google-rolls-out-gemini-titanium-as-ai-driven-cyber-threats-raise-security-concerns/articleshow/136810957.cms
+  - Feed URL: https://economictimes.indiatimes.com/tech/artificial-intelligence/google-rolls-out-gemini-titanium-as-ai-driven-cyber-threats-raise-security-concerns/articleshow/136810957.cms
 - **`PROD-04` [Global | Tier2_Trade_Startup] VW spinoff Scout Motors will build an off-road Audi for the US market**
   - Source: TechCrunch | Byline: Kirsten Korosec | Schema: NewsArticle (html-article) | Grounding: FULL-TEXT (539w) | Corroborated by: CNBC World Business
   - Canonical URL: https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/
@@ -104,16 +105,17 @@ Google News Resolved: 3/3 | Region Mix: India 18 (60%) / Global 12 (40%)
 
 ## Strategy_Ops (5 candidates)
 
-- **`OPS-01` [India | Tier1_Editorial] Amazon Pay's India CEO Vikas Bansal resigns: Who is he, why did he step down, and what's next?**
-  - Source: Mint Companies | Byline: Livemint | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (299w) | Corroborated by: YourStory
-  - Canonical URL: https://www.livemint.com/companies/people/amazon-pays-india-ceo-vikas-bansal-resigns-who-is-he-why-did-he-step-down-and-whats-next-11797496958216.html
-- **`OPS-02` [India | Tier1_Editorial] Tata, crucial for India's industrial growth, needs to move on from patriarchs. Here’s how**
+- **`OPS-01` [India | Tier1_Editorial] Tata, crucial for India's industrial growth, needs to move on from patriarchs. Here’s how**
   - Source: ET Corporate Trends | Byline: Srinivasan Sivabalan | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (1036w)
   - Canonical URL: https://m.economictimes.com/news/company/corporate-trends/tata-crucial-for-indias-industrial-growth-needs-to-move-on-from-patriarchs-here-are-four-solutions-noel-tata-chandrasekaran-ratan-tata-tata-group-power-struggle-tata-sons-ipo/articleshow/136807854.cms
   - Feed URL: https://economictimes.indiatimes.com/news/company/corporate-trends/tata-crucial-for-indias-industrial-growth-needs-to-move-on-from-patriarchs-here-are-four-solutions-noel-tata-chandrasekaran-ratan-tata-tata-group-power-struggle-tata-sons-ipo/articleshow/136807854.cms
-- **`OPS-03` [India | Tier1_Editorial] Who is Elizabeth Holmes? Why Theranos founder wants out of prison 5 years after fraud conviction — All about the case**
+- **`OPS-02` [India | Tier1_Editorial] Who is Elizabeth Holmes? Why Theranos founder wants out of prison 5 years after fraud conviction — All about the case**
   - Source: Mint Companies | Byline: Livemint | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (884w)
   - Canonical URL: https://www.livemint.com/companies/people/who-is-elizabeth-holmes-why-theranos-founder-wants-out-of-prison-5-years-after-fraud-conviction-all-about-the-case-11797570547299.html
+- **`OPS-03` [India | Tier1_Editorial] Tata Electronics records over 1.87 lakh hires in Tamil Nadu**
+  - Source: ET Corporate Trends | Byline: PTI | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (402w)
+  - Canonical URL: https://m.economictimes.com/news/company/corporate-trends/tata-electronics-records-over-1-87-lakh-hires-in-tamil-nadu-since-starting-hosur-operations/articleshow/136817896.cms
+  - Feed URL: https://economictimes.indiatimes.com/news/company/corporate-trends/tata-electronics-records-over-1-87-lakh-hires-in-tamil-nadu-since-starting-hosur-operations/articleshow/136817896.cms
 - **`OPS-04` [Global | Tier1_Editorial] Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel**
   - Source: CNBC World Business | Byline: Leslie Josephs, Phil LeBeau, Meghan Reeder | Schema: NewsArticle (html-article) | Grounding: FULL-TEXT (1025w)
   - Canonical URL: https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html
