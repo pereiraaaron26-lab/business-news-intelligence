@@ -1,13 +1,13 @@
 # Grounded Article Candidates & SEO Schema Report (2026-12-18)
-Generated UTC: 2026-12-18T05:42:16.749Z
-Raw Feeds: 533 | Corroborated Clusters: 20 | Retained: 30 | Sponsor-Blocked: 0 | Backfill-Skipped: 5
-Schema (JSON-LD): 28/30 | Full Text: 29/30 | Paywalled: 0 | Bot-Blocked (total tried): 1 | Bylined: 28
+Generated UTC: 2026-12-18T06:37:28.060Z
+Raw Feeds: 536 | Corroborated Clusters: 23 | Retained: 30 | Sponsor-Blocked: 0 | Backfill-Skipped: 6
+Schema (JSON-LD): 28/30 | Full Text: 29/30 | Paywalled: 0 | Bot-Blocked (total tried): 2 | Bylined: 28
 Google News Resolved: 3/3 | Region Mix: India 18 (60%) / Global 12 (40%)
 
 ## Marketing (5 candidates)
 
 - **`MKT-01` [India | Tier1_Editorial] Defender banks on brand experiences and local storytelling as sales rise in India**
-  - Source: ET Brand Equity | Byline: ET BrandEquity | Schema: NewsArticle (next-data) | Grounding: FULL-TEXT (1001w)
+  - Source: ET Brand Equity | Byline: ET BrandEquity | Schema: NewsArticle (next-data) | Grounding: FULL-TEXT (1000w)
   - Canonical URL: https://brandequity.economictimes.indiatimes.com/news/marketing/defender-banks-on-brand-experiences-and-local-storytelling-as-sales-rise-in-india/136829918
 - **`MKT-02` [India | Tier1_Editorial] Denver targets Rs 1,200 crore revenue by 2028; plans Rs 150 crore investment in UAE, new brand**
   - Source: ET Retail | Byline: ET Retail | Schema: NewsArticle (next-data) | Grounding: FULL-TEXT (669w)
@@ -29,14 +29,14 @@ Google News Resolved: 3/3 | Region Mix: India 18 (60%) / Global 12 (40%)
   - Source: Hindu BusinessLine Logistics | Byline: PTI | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (180w)
   - Canonical URL: https://www.thehindubusinessline.com/economy/logistics/lt-exits-hyderabad-metro-rail-as-telangana-government-acquires-entire-stake/article71821462.ece
   - Feed URL: https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZS01dVlzYlE1bWg4S3BSaVR0eDZHOFhLMTQyVHc3UmJRZkxZUTlYd2RqSVNrNFVRY0xxRkxyaWFtOUZnZkgzLWd6VVpTd0R6TDQ2c3ZnVFVjazVtNHBCQ1JMcERFVXEtZlZGa1VXd2RUTjlTZU5Dc2RCYXVhSU9IbFhZMERIWV9LdnJiYlczRjNadUdoNmtnbnYyUDBUZ1ducmpHNFhBVHBkZjlFaWlYQ0Y4MW10a0JKeGc5VDlOQ0pZajdpMkdKU1NaNkhsZ1FxSl9CbGZZYV9fNnBKbmdXQkJsTkjSAesBQVVfeXFMTnZ6TGJ1dnA4TlZXMEZlM3FFX0JzcWRxc24xa3ZtMUNtaUotV2NVYTNpOGwyQWI1aTMteDZNZS1vVThDOGdKYXV6NjhIUVJHU3cwWkQxQmpvME9DTzBmM1FDMExhcU8wdDduNmkzTkRQdTBjS1ZpSnFYQzZVQWFLVGVNOGFfVVJ0bWkyUTdyN2ZjTmhrdEJqYzNkUXRkaUdOQklxSTBoY0dhU3VDWHB6VF81YmhocExvbkFzaDZUWEREekdNUGd5TjQxZHFxWk9kT3QwZGFYbG1CaUp0NmstZzVzX3BUVHhBX1A5bw?oc=5
-- **`DIST-02` [India | Tier1_Editorial] India needs ₹11,400 crore investment to expand dredger fleet, report says**
+- **`DIST-02` [India | Tier1_Editorial] Vijay Deverakonda-backed Unhype sells 75,000 skincare units in two months, launches third routine**
+  - Source: ET Infra & Retail Logistics | Byline: ET Retail | Schema: NewsArticle (next-data) | Grounding: FULL-TEXT (277w)
+  - Canonical URL: https://retail.economictimes.indiatimes.com/news/health-and-beauty/vijay-deverakonda-backed-unhype-sells-75000-skincare-units-in-two-months-launches-third-routine/136827585
+  - Feed URL: https://news.google.com/rss/articles/CBMiggJBVV95cUxQRTZvM1dJam8yY09IVXdIR01qaFZLQUpZNUFKdHZibTBzamsxUDhUcGRBVFN6WjU1SlNfUlg3WFlheFdwbE5ZNzVucElfaDRQTUJqdVJQU1lpSzVYY1VnZHV0Y0pvRlBKZ01BUXgyU3ZaT29UbVJvejh5RE1QTU0wYzBQUnRvQTUtdF9IeHk4U1NWODAzQzlxRkZ4WThZQUw2ZWU3bDZqTXY0c0Rhc0NadWpyUjctN1hrdGFHSV9XVlhqNnFfTUNrRzFkdGVCMnRBejFPdEFaRzZkSnowN0xqRThEa0k0MVJkYlJuNGZFS2RBYWNkUjR3M25jUG80Y2psa3fSAYcCQVVfeXFMTm5MWktBZWRJTTIyU19pWG1OeVR0MGZNYlo4N1lvOXVybjdkQkZDZldZeW9BMUZOVmVCczIxa05FUzFNZ0VJQ25GR0s5ZmdRMElUend2dUNkbUd2LWFtRG5VbVc5TGhZelJ0X2JlcGxUY0k3WEpZTnZ4cDZfZnNOTS1kelo3WWZrVmNMUVpGMVMyM3NYUEFIaUJMY1hnQTNxc1pBc3htVlQxcmEtaUdKb3VYVVQ1emtjcGptU0FYaF9tSHlzcElDYUZHUkpudXRfcTcySkluY0hTQUR4a2I4RzdOYkdOQTZKR0xBWktVbXdnWUtfaDRpTkdINXZaQTVZMzB3bnU1UUU?oc=5
+- **`DIST-03` [India | Tier1_Editorial] India needs ₹11,400 crore investment to expand dredger fleet, report says**
   - Source: Hindu BusinessLine Logistics | Byline: T E Raja Simhan | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (593w)
   - Canonical URL: https://www.thehindubusinessline.com/economy/logistics/dredging-sector-needs-11400-crore-investment-to-meet-rising-demand-niti-aayog-report/article71825532.ece
   - Feed URL: https://news.google.com/rss/articles/CBMi8AFBVV95cUxPM2ZodHlTamN1WlAwT1dhOHVhcVJnbGhTdko5QUdEX2lOdHNZRXdPUXNmaTQzQ09odXlnQUVHYTJPTHJoelJqTGRBcHVTUmZpUEd3ZUE3eWtsdXhtNmpsRTBxNTNQWkVnUmgxTmFrMnh1b0NnUUN5SF9rV3RSQXJoZWd2RnI5Y0g2bEd5c2dTVVJlYVJreVl5TUw5UXdOR2FjQzJsU09WcTBiT0JiX1k5SkJERkJ4MHp0WWE3ZzZvaGxqV0t1ZzJmME1yUmpuQjdGNjJGZHZtNklQR1Naa0JmS0tNNUVMNUdwZ2NZUk0zejfSAfcBQVVfeXFMTWlrbFM3V08tdExwYS1uODk0YlVmdklfOXhCYlZWX1M4eFc1ZjdvNUhuR2RCa3loV1hZM3FjWVE3eFA1a2RkNnZmQUxNZUdyUTZsRWpMUEZrUW9YajhGOVNRYmw1bWdDUHRrZjNlM3FHQTJVX2djZ09lUUpKMTUwX1pDOGZjazI3WEM3UWxpYUtjcGVkNEN5dWRfbVBybldYSGxGUkVTYWsta1J6Nmx1MHJGVmxOeGFqUHo0bGxLVEVtcWtsZ3JudkhFTzRneVlZWmRvTGtoMG1XeXdxdzhIWGhwd2Y5c1NUNzhITUxWYjNGYzN2bHRCcw?oc=5
-- **`DIST-03` [India | Tier1_Editorial] It is the right time to come back to India : Philippine Airlines President Richard Nuttall**
-  - Source: Hindu BusinessLine Logistics | Byline: Aneesh Phadnis | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (276w)
-  - Canonical URL: https://www.thehindubusinessline.com/economy/logistics/it-is-the-right-time-to-come-back-to-india-philippine-airlines-president-richard-nuttall/article71825759.ece
-  - Feed URL: https://news.google.com/rss/articles/CBMi9gFBVV95cUxOa0Y3Yk1LTm5UT2J1NVhNMmNIUnJaSmlqMExOT09xemVCTEQ4V3E2OGdMcUVsS1JoNGc3eWc4Y212Tk1GbjJxZmR0dVZkY2RJMXVPd3FwWU9MR1ZsdG90WURzWFpndUpTcEZzSzV2OEdnTEVENldoNmVpUXNLcXAzVVdveXRleUpaMENWRHc4djZ3YnpyZzBoQm1HaEFoNEMxQ3ZhRW5QY1ZlT1RtU0JDcnhfYUxDSTRKbnBNR1lMU09NWXA1ejJQRDJTY0loS09YTi1mUWItSnJpSkl3NHBGX2s3Y3dTSGxGT0lRWWdkLTJpTF9wN0HSAfwBQVVfeXFMTmRHN2tocGIwNnNrWFluVjB0N01rNXZFdW5VaVN2NEdhRlB0TzFzVWVJbXZ1WnR3V3M4cXhZNzFIU0lwOXI3YXA4YzFxYXdFM2pHX2llcjNLWGlrM2FoSU9fanBqbFpEOVBQdU5HUENqOXBHcVhqWWlKMjdRanNXdVZ5VGhJUkEwOHlVUUNiSkYyQ3Ewb0trM3RqUVNTUUhwcC1ZQXdVUmVyTUlxSndxc0k1Vk1uLWlpa3p2OFhQb2pmMjNWd1ltaXZfamhBbGtTX0p1NlZOT3RiZnlxemtqQjExWnhUVE9pS1Bibnp2b080Rk5GNjhINnV0SDFo?oc=5
 - **`DIST-04` [Global | Tier2_Trade_Startup] Lytx launches AI suite that lets fleets build custom video safety detections**
   - Source: FreightWaves | Byline: Patrick Hatzis | Schema: NewsArticle (html-article) | Grounding: FULL-TEXT (710w)
   - Canonical URL: https://www.freightwaves.com/news/lytx-launches-ai-suite-that-lets-fleets-build-custom-video-safety-detections
@@ -84,18 +84,17 @@ Google News Resolved: 3/3 | Region Mix: India 18 (60%) / Global 12 (40%)
 
 ## Technology (5 candidates)
 
-- **`TECH-01` [India | Tier1_Editorial] Meta plans enterprise version of Muse AI assistant in first half of 2027**
-  - Source: ET Tech | Byline: Reuters | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (161w) | Corroborated by: Reuters Business
-  - Canonical URL: https://m.economictimes.com/tech/artificial-intelligence/meta-plans-enterprise-version-of-muse-ai-assistant-in-first-half-of-2027/articleshow/136838526.cms
-  - Feed URL: https://economictimes.indiatimes.com/tech/artificial-intelligence/meta-plans-enterprise-version-of-muse-ai-assistant-in-first-half-of-2027/articleshow/136838526.cms
-- **`TECH-02` [India | Tier1_Editorial] AI startup Mercor confirms second cyberattack this year after Anthropic pause**
+- **`TECH-01` [India | Tier1_Editorial] AI startup Mercor confirms second cyberattack this year after Anthropic pause**
   - Source: ET Tech | Byline: Reuters | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (241w)
   - Canonical URL: https://m.economictimes.com/tech/artificial-intelligence/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause/articleshow/136837596.cms
   - Feed URL: https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause/articleshow/136837596.cms
-- **`TECH-03` [India | Tier1_Editorial] New York City approves safety bill regulating Amazon package deliveries**
+- **`TECH-02` [India | Tier1_Editorial] New York City approves safety bill regulating Amazon package deliveries**
   - Source: ET Tech | Byline: Reuters | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (772w) | Corroborated by: Mint Companies
   - Canonical URL: https://m.economictimes.com/tech/technology/new-york-city-approves-safety-bill-regulating-amazon-package-deliveries/articleshow/136837520.cms
   - Feed URL: https://economictimes.indiatimes.com/tech/technology/new-york-city-approves-safety-bill-regulating-amazon-package-deliveries/articleshow/136837520.cms
+- **`TECH-03` [India | Tier1_Editorial] India-US trade deal chip math: Indian companies may spend up to $40 billion yearly on Nvidia, other US-made AI chips**
+  - Source: Mint Economy | Byline: Sayantani Biswas | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (494w)
+  - Canonical URL: https://www.livemint.com/economy/indiaus-trade-deal-chip-math-indian-companies-could-spend-up-to-40-billion-a-year-on-nvidia-ai-chips-and-gear-11797432213350.html
 - **`TECH-04` [Global | Tier1_Editorial] Making data security an advantage in the AI era**
   - Source: MIT Technology Review | Byline: MIT Technology Review Insights | Schema: NewsArticle (html-article) | Grounding: FULL-TEXT (1028w) | Corroborated by: OpenAI News
   - Canonical URL: https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/
@@ -112,9 +111,9 @@ Google News Resolved: 3/3 | Region Mix: India 18 (60%) / Global 12 (40%)
   - Source: ET Corporate Trends | Byline: Srinivasan Sivabalan | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (1036w)
   - Canonical URL: https://m.economictimes.com/news/company/corporate-trends/tata-crucial-for-indias-industrial-growth-needs-to-move-on-from-patriarchs-here-are-four-solutions-noel-tata-chandrasekaran-ratan-tata-tata-group-power-struggle-tata-sons-ipo/articleshow/136807854.cms
   - Feed URL: https://economictimes.indiatimes.com/news/company/corporate-trends/tata-crucial-for-indias-industrial-growth-needs-to-move-on-from-patriarchs-here-are-four-solutions-noel-tata-chandrasekaran-ratan-tata-tata-group-power-struggle-tata-sons-ipo/articleshow/136807854.cms
-- **`OPS-03` [India | Tier2_Trade_Startup] “Regulate the Harm, not the Tool!”: What telecom operators want from TRAI’s draft AI guidelines**
-  - Source: MediaNama | Byline: Prabhanu Kumar Das | Schema: Article (html-article) | Grounding: FULL-TEXT (886w)
-  - Canonical URL: https://www.medianama.com/2026/12/223-vodafone-jio-airtel-trai-ai-guidelines/
+- **`OPS-03` [India | Tier1_Editorial] Who is Elizabeth Holmes? Why Theranos founder wants out of prison 5 years after fraud conviction — All about the case**
+  - Source: Mint Companies | Byline: Livemint | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (884w)
+  - Canonical URL: https://www.livemint.com/companies/people/who-is-elizabeth-holmes-why-theranos-founder-wants-out-of-prison-5-years-after-fraud-conviction-all-about-the-case-11797570547299.html
 - **`OPS-04` [Global | Tier1_Editorial] Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel**
   - Source: CNBC World Business | Byline: Leslie Josephs, Phil LeBeau, Meghan Reeder | Schema: NewsArticle (html-article) | Grounding: FULL-TEXT (1025w)
   - Canonical URL: https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html
