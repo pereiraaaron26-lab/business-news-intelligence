@@ -65,8 +65,8 @@ function parseBriefingStories(markdown) {
       let anchorText = '';
       let href = '';
 
-      // Supports both [Source | Date | URL] and [Source | Region | Date | URL], with * or - bullets
-      const metaLineMatch = sChunk.match(/[-*]?\s*\*\*\[?Source[^\]:\r\n]*\]?\*\*:\s*([^\r\n]+)/i);
+      // Supports [Source | Date | URL], [Source | Region | Date | URL], or filled labels like [ET Tech | India | 2026-12-18 | URL]
+      const metaLineMatch = sChunk.match(/(?:^|\r?\n)\s*[-*]?\s*\*\*\[?(?:Source[^\]\r\n]*|[^\]\r\n]*\|[^\]\r\n]*)\]?\*\*:\s*([^\r\n]+)/i);
       if (metaLineMatch) {
         const line = metaLineMatch[1];
         const parts = line.split('|').map(p => p.trim());

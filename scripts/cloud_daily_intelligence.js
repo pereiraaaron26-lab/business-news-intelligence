@@ -505,7 +505,7 @@ function resolveCandidatePlaceholders(markdown, articlesPayload) {
   // First pass: line-aware replacement for double-bracket [[ID]], single-bracket [ID], or bare ID on Source lines
   const lines = markdown.split(/\r?\n/);
   const outLines = lines.map(line => {
-    if (/^\s*[-*]?\s*\*\*\[?Source/i.test(line)) {
+    if (/^\s*[-*]?\s*\*\*\[?(?:Source|[^\]\r\n]*\|[^\]\r\n]*)/i.test(line)) {
       const colonIdx = line.indexOf(':');
       if (colonIdx !== -1) {
         const beforeColon = line.slice(0, colonIdx + 1);

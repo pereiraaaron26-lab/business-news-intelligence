@@ -248,7 +248,7 @@ function parseMarkdownBriefing(filePath, options = {}) {
       let region = '';
       let storyDate = isoDate;
       let url = '#';
-      const sourceLineMatch = sChunk.match(/[-*]?\s*\*\*\[?Source[^\]:\r\n]*\]?\*\*:\s*([^\r\n]+)/i);
+      const sourceLineMatch = sChunk.match(/(?:^|\r?\n)\s*[-*]?\s*\*\*\[?(?:Source[^\]\r\n]*|[^\]\r\n]*\|[^\]\r\n]*)\]?\*\*:\s*([^\r\n]+)/i);
       if (sourceLineMatch) {
         const parsedLine = parseSourceLine(sourceLineMatch[1], isoDate);
         source = parsedLine.source;
