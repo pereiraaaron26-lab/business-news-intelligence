@@ -1,7 +1,7 @@
 # Grounded Article Candidates & SEO Schema Report (2026-12-18)
-Generated UTC: 2026-12-18T08:48:07.588Z
-Raw Feeds: 540 | Corroborated Clusters: 24 | Retained: 30 | Sponsor-Blocked: 0 | Backfill-Skipped: 9
-Schema (JSON-LD): 29/30 | Full Text: 30/30 | Paywalled: 0 | Bot-Blocked (total tried): 5 | Bylined: 29
+Generated UTC: 2026-12-18T10:09:19.078Z
+Raw Feeds: 537 | Corroborated Clusters: 22 | Retained: 30 | Sponsor-Blocked: 0 | Backfill-Skipped: 8
+Schema (JSON-LD): 29/30 | Full Text: 30/30 | Paywalled: 0 | Bot-Blocked (total tried): 4 | Bylined: 29
 Google News Resolved: 1/1 | Region Mix: India 18 (60%) / Global 12 (40%)
 
 ## Marketing (5 candidates)
@@ -46,7 +46,7 @@ Google News Resolved: 1/1 | Region Mix: India 18 (60%) / Global 12 (40%)
 ## Product (5 candidates)
 
 - **`PROD-01` [India | Tier2_Trade_Startup] Dream11 To Begin New Innings With AI Platform For Sports Fans**
-  - Source: Inc42 | Byline: Gaurav Bagur | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (377w) | Corroborated by: YourStory
+  - Source: Inc42 | Byline: Gaurav Bagur | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (377w) | Corroborated by: YourStory, MediaNama
   - Canonical URL: https://inc42.com/buzz/dream11-to-begin-new-innings-with-ai-platform-for-sports-fans/
 - **`PROD-02` [India | Tier2_Trade_Startup] CRED Slashes FY26 Operating Loss 46% To ₹159 Cr, Revenue Up 4%**
   - Source: Inc42 | Byline: Anjali Jain | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (500w) | Corroborated by: Entrackr
@@ -65,15 +65,15 @@ Google News Resolved: 1/1 | Region Mix: India 18 (60%) / Global 12 (40%)
 
 ## Finance (5 candidates)
 
-- **`FIN-01` [India | Tier1_Editorial] SEBI board to consider exchange CEO tenure limits, FPI disclosure relief, SME IPO reforms**
-  - Source: Moneycontrol | Byline: Brajesh Kumar | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (875w)
-  - Canonical URL: https://www.moneycontrol.com/news/business/markets/sebi-board-to-take-up-exchange-ceo-tenure-fpi-disclosure-relief-sme-ipo-framework-review-among-key-proposals-14106782.html
-- **`FIN-02` [India | Tier1_Editorial] APPL Containers IPO subscribed 3.5x so far on Day 2; QIB portion booked over 10 times**
+- **`FIN-01` [India | Tier1_Editorial] APPL Containers IPO subscribed 3.5x so far on Day 2; QIB portion booked over 10 times**
   - Source: Moneycontrol | Byline: Moneycontrol News | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (308w) | Corroborated by: Hindu BusinessLine Markets
   - Canonical URL: https://www.moneycontrol.com/news/business/ipo/appl-containers-ipo-subscribed-3-5x-so-far-on-day-2-qib-portion-booked-over-10-times-14106903.html
-- **`FIN-03` [India | Tier1_Editorial] PSU bank stocks rally up to 3.5% on proposed FDI limit hike to 49%; SBI among top Nifty gainers**
+- **`FIN-02` [India | Tier1_Editorial] PSU bank stocks rally up to 3.5% on proposed FDI limit hike to 49%; SBI among top Nifty gainers**
   - Source: Moneycontrol | Byline: Shaleen Agrawal | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (594w) | Corroborated by: Mint Markets
   - Canonical URL: https://www.moneycontrol.com/news/business/markets/psu-bank-stocks-rally-up-to-3-5-on-proposed-fdi-limit-hike-to-49-sbi-among-top-nifty-gainers-14106894.html
+- **`FIN-03` [India | Tier1_Editorial] Hyderabad-based Plutas.ai raises Rs 12.5 crore in seed funding led by Next Bharat Ventures**
+  - Source: Moneycontrol | Byline: Moneycontrol News | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (325w) | Corroborated by: Entrackr
+  - Canonical URL: https://www.moneycontrol.com/news/business/startup/hyderabad-based-plutas-ai-raises-rs-12-5-crore-in-seed-funding-led-by-next-bharat-ventures-14106876.html
 - **`FIN-04` [Global | Tier1_Editorial] Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat**
   - Source: CNBC Finance & Deals | Byline: Jeff Cox | Schema: NewsArticle (html-article) | Grounding: FULL-TEXT (358w)
   - Canonical URL: https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html
@@ -83,26 +83,25 @@ Google News Resolved: 1/1 | Region Mix: India 18 (60%) / Global 12 (40%)
 
 ## Technology (5 candidates)
 
-- **`TECH-01` [India | Tier1_Editorial] AI agents like Muse a 'different paradigm than chatbots', India 'incredibly important' for adoption:...**
+- **`TECH-01` [India | Tier1_Editorial] ISM 2.0 design scheme accommodating larger firms, OCIs: MeitY Secretary**
+  - Source: Moneycontrol | Byline: Danish Khan | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (532w)
+  - Canonical URL: https://www.moneycontrol.com/news/business/companies/ism-2-0-design-scheme-accommodating-larger-firms-ocis-meity-secretary-14107088.html
+- **`TECH-02` [India | Tier1_Editorial] Two Japanese semiconductor materials firms commit to India entry; Vaishnaw sets 40% global design...**
+  - Source: Moneycontrol | Byline: Danish Khan | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (443w)
+  - Canonical URL: https://www.moneycontrol.com/news/business/two-japanese-semiconductor-materials-firms-commit-to-india-entry-vaishnaw-sets-40-global-design-workforce-target-by-2032-14107049.html
+- **`TECH-03` [India | Tier1_Editorial] AI agents like Muse a 'different paradigm than chatbots', India 'incredibly important' for adoption:...**
   - Source: Moneycontrol | Byline: Vikas SN | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (753w)
   - Canonical URL: https://www.moneycontrol.com/artificial-intelligence/ai-agents-like-muse-a-different-paradigm-than-chatbots-india-incredibly-important-for-adoption-meta-s-vishal-shah-article-14106988.html
-- **`TECH-02` [India | Tier1_Editorial] AI is paying off for businesses, but scaling it is proving expensive**
-  - Source: Moneycontrol | Byline: Reshab Shaw | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (1009w)
-  - Canonical URL: https://www.moneycontrol.com/artificial-intelligence/ai-is-paying-off-for-businesses-but-scaling-it-is-proving-expensive-article-14106977.html
-- **`TECH-03` [India | Tier2_Trade_Startup] Blume Ventures To Close Fifth Fund At ₹2,400 Cr To Back Deeptech, AI Startups**
-  - Source: Inc42 | Byline: Shrishti Bisht | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (537w) | Corroborated by: Entrackr
-  - Canonical URL: https://inc42.com/buzz/blume-ventures-to-close-fifth-fund-at-%E2%82%B92400-cr-to-back-deeptech-ai-startups/
-  - Feed URL: https://inc42.com/buzz/blume-ventures-to-close-fifth-fund-at-%e2%82%b92400-cr-to-back-deeptech-ai-startups/
 - **`TECH-04` [Global | Tier1_Editorial] Making data security an advantage in the AI era**
   - Source: MIT Technology Review | Byline: MIT Technology Review Insights | Schema: NewsArticle (html-article) | Grounding: FULL-TEXT (1028w) | Corroborated by: OpenAI News
   - Canonical URL: https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/
-- **`TECH-05` [Global | Tier2_Trade_Startup] Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it**
-  - Source: TechCrunch | Byline: Connie Loizos | Schema: NewsArticle (html-article) | Grounding: FULL-TEXT (710w) | Corroborated by: Techmeme
-  - Canonical URL: https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/
+- **`TECH-05` [Global | Tier1_Editorial] JPMorgan's bankers for the ultra rich are getting a small army of AI agents**
+  - Source: CNBC Finance & Deals | Byline: Hugh Son | Schema: NewsArticle (html-article) | Grounding: FULL-TEXT (519w)
+  - Canonical URL: https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html
 
 ## Strategy_Ops (5 candidates)
 
-- **`OPS-01` [India | Tier1_Editorial] Mahanagar Gas sees no further CNG, PNG price hikes; targets Rs 1,800-crore capex in FY28, says MD**
+- **`OPS-01` [India | Tier1_Editorial] Mahanagar Gas targets Rs 1,800-crore capex in FY28, eyes bigger clean energy play: MD**
   - Source: Moneycontrol | Byline: Arunima Bharadwaj | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (1079w)
   - Canonical URL: https://www.moneycontrol.com/news/business/mahanagar-gas-sees-no-further-cng-png-price-hikes-targets-rs-1-800-crore-capex-in-fy28-says-md-14107006.html
 - **`OPS-02` [India | Tier1_Editorial] Tata, crucial for India's industrial growth, needs to move on from patriarchs. Here’s how**
@@ -110,7 +109,7 @@ Google News Resolved: 1/1 | Region Mix: India 18 (60%) / Global 12 (40%)
   - Canonical URL: https://m.economictimes.com/news/company/corporate-trends/tata-crucial-for-indias-industrial-growth-needs-to-move-on-from-patriarchs-here-are-four-solutions-noel-tata-chandrasekaran-ratan-tata-tata-group-power-struggle-tata-sons-ipo/articleshow/136807854.cms
   - Feed URL: https://economictimes.indiatimes.com/news/company/corporate-trends/tata-crucial-for-indias-industrial-growth-needs-to-move-on-from-patriarchs-here-are-four-solutions-noel-tata-chandrasekaran-ratan-tata-tata-group-power-struggle-tata-sons-ipo/articleshow/136807854.cms
 - **`OPS-03` [India | Tier1_Editorial] Oracle layoffs: Mike Sicilia explains which jobs the company will cut and add amid AI push**
-  - Source: Mint Companies | Byline: Sanchari Ghosh | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (460w)
+  - Source: Mint Companies | Byline: Sanchari Ghosh | Schema: NewsArticle (json-ld) | Grounding: FULL-TEXT (454w)
   - Canonical URL: https://www.livemint.com/companies/news/oracle-layoffs-mike-sicilia-explains-which-jobs-the-company-will-cut-and-add-amid-ai-push-11797577053583.html
 - **`OPS-04` [Global | Tier1_Editorial] Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel**
   - Source: CNBC World Business | Byline: Leslie Josephs, Phil LeBeau, Meghan Reeder | Schema: NewsArticle (html-article) | Grounding: FULL-TEXT (1025w)

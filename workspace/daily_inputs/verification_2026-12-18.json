@@ -2,15 +2,15 @@
   "passed": true,
   "totalStories": 12,
   "errorCount": 0,
-  "warningCount": 0,
+  "warningCount": 12,
   "exactUrlMatches": 12,
   "canonicalUrlMatches": 0,
   "missingUrls": 0,
   "depthMetrics": {
-    "averageNarrativeWordCount": 262,
-    "averageFullTextWordCount": 262,
+    "averageNarrativeWordCount": 211,
+    "averageFullTextWordCount": 211,
     "fullTextStories": 12,
-    "shallowNarrativeCount": 0
+    "shallowNarrativeCount": 12
   },
   "regionMix": {
     "India": 7,
@@ -19,175 +19,212 @@
     "GlobalPct": 41.7
   },
   "errors": [],
-  "warnings": [],
+  "warnings": [
+    "[SHALLOW_NARRATIVE] Story 1 (JLR India Localizes Defender Production to Drive Pre): Phase A narrative is 249w (< 250w target despite 1000w full text)",
+    "[SHALLOW_NARRATIVE] Story 2 (Brand Asset Omission Threatens Creator-Led Advertisi): Phase A narrative is 214w (< 250w target despite 1018w full text)",
+    "[SHALLOW_NARRATIVE] Story 3 (BigBasket Escalates Losses as Quick-Commerce Competi): Phase A narrative is 210w (< 250w target despite 991w full text)",
+    "[SHALLOW_NARRATIVE] Story 4 (Sysco Finalizes $29 Billion Acquisition of Jetro Res): Phase A narrative is 207w (< 250w target despite 568w full text)",
+    "[SHALLOW_NARRATIVE] Story 5 (CRED Cuts FY26 Operating Losses 46% to Rs 159 Crore): Phase A narrative is 213w (< 250w target despite 500w full text)",
+    "[SHALLOW_NARRATIVE] Story 6 (Scout Motors Commits $800 Million to Build US-Based ): Phase A narrative is 201w (< 250w target despite 539w full text)",
+    "[SHALLOW_NARRATIVE] Story 7 (State-Owned Bank Shares Surge on Proposed FDI Ceilin): Phase A narrative is 206w (< 250w target despite 594w full text)",
+    "[SHALLOW_NARRATIVE] Story 8 (Chicago Fed President Warns AI Data Center Demand Th): Phase A narrative is 208w (< 250w target despite 358w full text)",
+    "[SHALLOW_NARRATIVE] Story 9 (India Semiconductor Mission 2.0 Expands Scope to Inc): Phase A narrative is 210w (< 250w target despite 532w full text)",
+    "[SHALLOW_NARRATIVE] Story 10 (JPMorgan Rolls Out 25-Agent AI Platform to 11,000 We): Phase A narrative is 200w (< 250w target despite 519w full text)",
+    "[SHALLOW_NARRATIVE] Story 11 (Mahanagar Gas Targets Rs 1,800 Crore Capex to Expand): Phase A narrative is 216w (< 250w target despite 1079w full text)",
+    "[SHALLOW_NARRATIVE] Story 12 (Capital Allocation Deadlock Triggers Structural Refo): Phase A narrative is 197w (< 250w target despite 1036w full text)"
+  ],
   "stories": [
     {
       "index": 1,
       "section": "Marketing News",
-      "headline": "JLR India Drives Defender Sales Growth Through Experiential Marketing and Local Pune Manufacturing",
+      "headline": "JLR India Localizes Defender Production to Drive Premium Market Expansion",
       "url": "https://brandequity.economictimes.indiatimes.com/news/marketing/defender-banks-on-brand-experiences-and-local-storytelling-as-sales-rise-in-india/136829918",
       "urlMatchType": "exact",
       "matchedSource": "ET Brand Equity",
       "matchedRegion": "India",
       "fullTextAvailable": true,
-      "narrativeWordCount": 292,
-      "currencyClaimsChecked": 2,
+      "narrativeWordCount": 249,
+      "currencyClaimsChecked": 3,
       "unverifiedNumbers": [],
-      "findings": []
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 1 (JLR India Localizes Defender Production to Drive Pre): Phase A narrative is 249w (< 250w target despite 1000w full text)"
+      ]
     },
     {
       "index": 2,
       "section": "Marketing News",
-      "headline": "Walmart Tests Prestige Beauty Demand via FabFitFun Partnership in 3,000 Stores",
-      "url": "https://www.modernretail.co/marketing/how-walmart-is-testing-the-premium-beauty-proposition/",
+      "headline": "Brand Asset Omission Threatens Creator-Led Advertising Effectiveness",
+      "url": "https://digiday.com/marketing/marketers-seeking-distinctive-ads-mull-limits-of-creator-led-production/",
       "urlMatchType": "exact",
       "matchedSource": "Modern Retail",
       "matchedRegion": "Global",
       "fullTextAvailable": true,
-      "narrativeWordCount": 252,
-      "currencyClaimsChecked": 2,
+      "narrativeWordCount": 214,
+      "currencyClaimsChecked": 1,
       "unverifiedNumbers": [],
-      "findings": []
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 2 (Brand Asset Omission Threatens Creator-Led Advertisi): Phase A narrative is 214w (< 250w target despite 1018w full text)"
+      ]
     },
     {
       "index": 3,
       "section": "Distribution & Sales",
-      "headline": "L Catterton Leads ₹330 Crore Funding Round in Logistics Startup Prozo",
-      "url": "https://www.moneycontrol.com/news/business/startup/l-catterton-leads-rs-330-crore-funding-round-in-logistics-startup-prozo-14106947.html",
+      "headline": "BigBasket Escalates Losses as Quick-Commerce Competitors Expand Market Lead",
+      "url": "https://www.moneycontrol.com/news/business/tata-s-bigbasket-predicament-losses-mount-to-rs-3-073-crore-as-quick-commerce-rivals-race-ahead-14106998.html",
       "urlMatchType": "exact",
       "matchedSource": "Moneycontrol",
       "matchedRegion": "India",
       "fullTextAvailable": true,
-      "narrativeWordCount": 267,
-      "currencyClaimsChecked": 1,
+      "narrativeWordCount": 210,
+      "currencyClaimsChecked": 4,
       "unverifiedNumbers": [],
-      "findings": []
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 3 (BigBasket Escalates Losses as Quick-Commerce Competi): Phase A narrative is 210w (< 250w target despite 991w full text)"
+      ]
     },
     {
       "index": 4,
       "section": "Distribution & Sales",
-      "headline": "Sysco Completes $29 Billion Acquisition of Jetro Restaurant Depot After FTC Clearance",
+      "headline": "Sysco Finalizes $29 Billion Acquisition of Jetro Restaurant Depot",
       "url": "https://www.freightwaves.com/news/sysco-closes-29b-deal-following-8-month-ftc-probe",
       "urlMatchType": "exact",
       "matchedSource": "FreightWaves",
       "matchedRegion": "Global",
       "fullTextAvailable": true,
-      "narrativeWordCount": 269,
+      "narrativeWordCount": 207,
       "currencyClaimsChecked": 6,
       "unverifiedNumbers": [],
-      "findings": []
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 4 (Sysco Finalizes $29 Billion Acquisition of Jetro Res): Phase A narrative is 207w (< 250w target despite 568w full text)"
+      ]
     },
     {
       "index": 5,
       "section": "Product News",
-      "headline": "Dream11 Pivots Away from Real-Money Gaming to Launch AI Platform for Sports Fans",
-      "url": "https://inc42.com/buzz/dream11-to-begin-new-innings-with-ai-platform-for-sports-fans/",
+      "headline": "CRED Cuts FY26 Operating Losses 46% to Rs 159 Crore",
+      "url": "https://inc42.com/buzz/cred-slashes-fy26-operating-loss-46-to-%E2%82%B9159-cr-revenue-up-4/",
       "urlMatchType": "exact",
       "matchedSource": "Inc42",
       "matchedRegion": "India",
       "fullTextAvailable": true,
-      "narrativeWordCount": 257,
-      "currencyClaimsChecked": 0,
+      "narrativeWordCount": 213,
+      "currencyClaimsChecked": 7,
       "unverifiedNumbers": [],
-      "findings": []
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 5 (CRED Cuts FY26 Operating Losses 46% to Rs 159 Crore): Phase A narrative is 213w (< 250w target despite 500w full text)"
+      ]
     },
     {
       "index": 6,
       "section": "Product News",
-      "headline": "Scout Motors Expands South Carolina Plant to Build Off-Road Audi EV for U.S. Market",
+      "headline": "Scout Motors Commits $800 Million to Build US-Based Audi Off-Road Vehicles",
       "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
       "urlMatchType": "exact",
       "matchedSource": "TechCrunch",
       "matchedRegion": "Global",
       "fullTextAvailable": true,
-      "narrativeWordCount": 255,
-      "currencyClaimsChecked": 4,
+      "narrativeWordCount": 201,
+      "currencyClaimsChecked": 3,
       "unverifiedNumbers": [],
-      "findings": []
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 6 (Scout Motors Commits $800 Million to Build US-Based ): Phase A narrative is 201w (< 250w target despite 539w full text)"
+      ]
     },
     {
       "index": 7,
       "section": "Finance",
-      "headline": "SEBI Board Evaluates MII Tenure Limits, FPI Disclosure Relief, and SME IPO Overhaul",
-      "url": "https://www.moneycontrol.com/news/business/markets/sebi-board-to-take-up-exchange-ceo-tenure-fpi-disclosure-relief-sme-ipo-framework-review-among-key-proposals-14106782.html",
+      "headline": "State-Owned Bank Shares Surge on Proposed FDI Ceiling Elevation to 49%",
+      "url": "https://www.moneycontrol.com/news/business/markets/psu-bank-stocks-rally-up-to-3-5-on-proposed-fdi-limit-hike-to-49-sbi-among-top-nifty-gainers-14106894.html",
       "urlMatchType": "exact",
       "matchedSource": "Moneycontrol",
       "matchedRegion": "India",
       "fullTextAvailable": true,
-      "narrativeWordCount": 292,
-      "currencyClaimsChecked": 5,
+      "narrativeWordCount": 206,
+      "currencyClaimsChecked": 2,
       "unverifiedNumbers": [],
-      "findings": []
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 7 (State-Owned Bank Shares Surge on Proposed FDI Ceilin): Phase A narrative is 206w (< 250w target despite 594w full text)"
+      ]
     },
     {
       "index": 8,
       "section": "Finance",
-      "headline": "Small Businesses Deploy Prediction Markets to Hedge Operating Risks Amid Liquidity Constraints",
-      "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+      "headline": "Chicago Fed President Warns AI Data Center Demand Threatens Persistent Inflation",
+      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
       "urlMatchType": "exact",
       "matchedSource": "CNBC Finance & Deals",
       "matchedRegion": "Global",
       "fullTextAvailable": true,
-      "narrativeWordCount": 255,
+      "narrativeWordCount": 208,
       "currencyClaimsChecked": 0,
       "unverifiedNumbers": [],
-      "findings": []
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 8 (Chicago Fed President Warns AI Data Center Demand Th): Phase A narrative is 208w (< 250w target despite 358w full text)"
+      ]
     },
     {
       "index": 9,
       "section": "Technology",
-      "headline": "Meta Launches Personal AI Agent Muse in India with 20 Brand Partners and Poppy Protocol",
-      "url": "https://www.moneycontrol.com/artificial-intelligence/ai-agents-like-muse-a-different-paradigm-than-chatbots-india-incredibly-important-for-adoption-meta-s-vishal-shah-article-14106988.html",
+      "headline": "India Semiconductor Mission 2.0 Expands Scope to Include Large Firms and Co-Investment Models",
+      "url": "https://www.moneycontrol.com/news/business/companies/ism-2-0-design-scheme-accommodating-larger-firms-ocis-meity-secretary-14107088.html",
       "urlMatchType": "exact",
       "matchedSource": "Moneycontrol",
       "matchedRegion": "India",
       "fullTextAvailable": true,
-      "narrativeWordCount": 266,
-      "currencyClaimsChecked": 2,
+      "narrativeWordCount": 210,
+      "currencyClaimsChecked": 0,
       "unverifiedNumbers": [],
-      "findings": []
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 9 (India Semiconductor Mission 2.0 Expands Scope to Inc): Phase A narrative is 210w (< 250w target despite 532w full text)"
+      ]
     },
     {
       "index": 10,
       "section": "Technology",
-      "headline": "Enterprise AI Token Costs Surge 5x to 10x, Prompting Stricter Operational Guardrails",
-      "url": "https://www.moneycontrol.com/artificial-intelligence/ai-is-paying-off-for-businesses-but-scaling-it-is-proving-expensive-article-14106977.html",
+      "headline": "JPMorgan Rolls Out 25-Agent AI Platform to 11,000 Wealth Advisors",
+      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
       "urlMatchType": "exact",
-      "matchedSource": "Moneycontrol",
-      "matchedRegion": "India",
+      "matchedSource": "CNBC Finance & Deals",
+      "matchedRegion": "Global",
       "fullTextAvailable": true,
-      "narrativeWordCount": 260,
-      "currencyClaimsChecked": 3,
+      "narrativeWordCount": 200,
+      "currencyClaimsChecked": 1,
       "unverifiedNumbers": [],
-      "findings": []
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 10 (JPMorgan Rolls Out 25-Agent AI Platform to 11,000 We): Phase A narrative is 200w (< 250w target despite 519w full text)"
+      ]
     },
     {
       "index": 11,
       "section": "Strategy & Business Ops",
-      "headline": "Mahanagar Gas Targets ₹1,800 Crore FY28 Capex, Sees No Further CNG Price Hikes",
+      "headline": "Mahanagar Gas Targets Rs 1,800 Crore Capex to Expand Clean Energy Operations",
       "url": "https://www.moneycontrol.com/news/business/mahanagar-gas-sees-no-further-cng-png-price-hikes-targets-rs-1-800-crore-capex-in-fy28-says-md-14107006.html",
       "urlMatchType": "exact",
       "matchedSource": "Moneycontrol",
       "matchedRegion": "India",
       "fullTextAvailable": true,
-      "narrativeWordCount": 267,
+      "narrativeWordCount": 216,
       "currencyClaimsChecked": 2,
       "unverifiedNumbers": [],
-      "findings": []
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 11 (Mahanagar Gas Targets Rs 1,800 Crore Capex to Expand): Phase A narrative is 216w (< 250w target despite 1079w full text)"
+      ]
     },
     {
       "index": 12,
       "section": "Strategy & Business Ops",
-      "headline": "Stellantis Denies Capital Raise and Supplier Payment Deferrals Amid Stock Lows",
-      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
+      "headline": "Capital Allocation Deadlock Triggers Structural Reform Debates at Tata Group",
+      "url": "https://m.economictimes.com/news/company/corporate-trends/tata-crucial-for-indias-industrial-growth-needs-to-move-on-from-patriarchs-here-are-four-solutions-noel-tata-chandrasekaran-ratan-tata-tata-group-power-struggle-tata-sons-ipo/articleshow/136807854.cms",
       "urlMatchType": "exact",
-      "matchedSource": "CNBC World Business",
-      "matchedRegion": "Global",
+      "matchedSource": "ET Corporate Trends",
+      "matchedRegion": "India",
       "fullTextAvailable": true,
-      "narrativeWordCount": 215,
-      "currencyClaimsChecked": 1,
+      "narrativeWordCount": 197,
+      "currencyClaimsChecked": 2,
       "unverifiedNumbers": [],
-      "findings": []
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 12 (Capital Allocation Deadlock Triggers Structural Refo): Phase A narrative is 197w (< 250w target despite 1036w full text)"
+      ]
     }
   ]
 }

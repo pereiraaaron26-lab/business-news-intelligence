@@ -14,9 +14,9 @@
 
 ## Run Date: 2026-12-18 (Automated Telemetry)
 - **Model**: gemini-3.5-flash
-- **Verification**: PASS (errors=0, warnings=0, exactUrls=12/12)
-- **Narrative Depth**: Avg 262w | Full-Text Avg 262w (0 shallow)
+- **Verification**: PASS (errors=0, warnings=12, exactUrls=12/12)
+- **Narrative Depth**: Avg 211w | Full-Text Avg 211w (12 shallow)
 - **Region Mix**: India 7 (58.3%) / Global 5 (41.7%)
 - **Signal Rating**: Pending human review (1-5)
 - **Auto-Adjustments for Next Run**:
-  1. Expand rich full-text Phase A narratives toward 285-350w across 3 paragraphs (last avg 262w, 0 shallow).
+  1. Expand rich full-text Phase A narratives toward 285-350w across 3 paragraphs (last avg 211w, 12 shallow).
