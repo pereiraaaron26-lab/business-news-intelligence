@@ -5,8 +5,14 @@ param (
 )
 
 if (-not (Test-Path $JsonPath)) {
-    Write-Error "JSON file not found at $JsonPath"
-    exit 1
+    $fallback = Get-ChildItem ".\workspace\daily_inputs\vetted_feeds_*.json" -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 1
+    if ($fallback) {
+        Write-Warning "File not found at $JsonPath. Falling back to most recent: $($fallback.FullName)"
+        $JsonPath = $fallback.FullName
+    } else {
+        Write-Error "JSON file not found at $JsonPath and no fallback found in .\workspace\daily_inputs\"
+        exit 1
+    }
 }
 
 $raw = Get-Content $JsonPath -Raw -Encoding UTF8 | ConvertFrom-Json

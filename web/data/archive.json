@@ -1,13 +1,34 @@
 [
   {
-    "date": "November 8, 2026",
-    "id": "2026-11-08",
+    "id": "2026-11-10",
+    "date": "November 10, 2026",
     "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
-    "totalStories": 5,
+    "totalStories": 10,
+    "averageWordCount": 342,
+    "regionMix": {
+      "India": 0,
+      "Global": 0
+    },
     "macroThemes": [
-      "The FMCG Unit-Economics Battleground (Plumbing & Pricing)",
-      "Capital Allocation Prudence & Hyperscaler Skepticism",
-      "Retail Media & Discovery Disruption"
+      "The Infrastructure Bill Arrives for Generative AI: From SoftBank absorbing a staggering $7 billion quarterly loss on swelling datacenter power tariffs to Anthropic's turbulent $69.3 billion IPO syndicate retraction and JPMorgan offering steep discounts on software buyout debt, the zero-interest capital honeymoon for AI is over. Enterprise CFOs are enforcing hard token FinOps, and lenders are pricing in technological depreciation.",
+      "Liquidity Overhang & Capital Realignment: In emerging markets and public exchanges, a monumental $35 billion in post-IPO shares are unlocking across 116 Indian companies, forcing private equity sponsors and founders to navigate public secondary absorption without crashing trading multiples. Concurrently, top asset managers like Parag Parikh Flexi Cap are methodically de-risking overseas exposure, exiting hyperscaler names to lock in tangible free-cash-flow yield.",
+      "Physical Moats & Channel Defense: In consumer commerce and enterprise mobility, real-economy moats are asserting primacy. Deepinder Goyal’s high-ticket luxury pricing model deliberately caps Indian volume to extract Western export margins, while Azuna and Modern Trade operators bypass traditional distributor margin leakage through integrated manufacturing, and Uber acquires parking platforms to control the physical ground staging necessary for autonomous robotaxis."
+    ]
+  },
+  {
+    "id": "2026-11-08",
+    "date": "November 8, 2026",
+    "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
+    "totalStories": 10,
+    "averageWordCount": 341,
+    "regionMix": {
+      "India": 0,
+      "Global": 0
+    },
+    "macroThemes": [
+      "The FMCG Unit-Economics Battleground (Plumbing & Pricing): Reliance's entry into branded staples/biscuits at the Rs 5 and Rs 10 price point is triggering a defensive price-pack architecture (PPA) response from incumbents like Britannia and Tata Consumer, while Honasa proves that off-balance-sheet D2C momentum must eventually be institutionalized through General Trade (GT) distributor ROIC. Meanwhile, delivery apps are transforming into retail media networks to salvage unit economics.",
+      "Capital Allocation Prudence & Hyperscaler Skepticism: From Berkshire Hathaway's record $325B cash accumulation and buyback freeze to secondary debt yields spiking to 16% on CoreWeave GPU loans, institutional capital is rewarding tangible free cash flows over speculative Capex. Global equity funds are actively rotating out of US datacenter AI capex into Indian/Asian domestic consumption, sovereign infrastructure, and healthcare.",
+      "Sovereign Infrastructure & Cross-Border Antitrust: From Beijing blocking SoftBank's $5.4B ABB Robotics acquisition to Adani deploying Rs 40,000 Cr annual capex into airports and green hydrogen, sovereign states and conglomerates are building fortified physical asset moats protected by regulatory concessions and national security boundaries."
     ]
   }
 ]

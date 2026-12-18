@@ -1,0 +1,1587 @@
+﻿# Verified Daily Business Intelligence Feed Input (2026-12-09)
+Generated UTC: 2026-12-09 06:38
+Total Retained: 523 | Excluded Noise/Sponsored: 134 | Region Mix: India 302 (57.7%) / Global 221 (42.3%)
+
+## Marketing News (Marketing) — 65 items
+
+- **[India | Tier1_Official] [OFFICIAL] [MARKETING_PRICING] [POLICY_REGULATION] [PIB India Policy] MY Bharat’s Week 12 of ‘Nasha Mukt Yuva for Viksit Bharat’ campaign mobilises over 65,900 participants across 36 States/UTs** (2026-12-07 08:36 UTC)
+  - Link: https://news.google.com/rss/articles/CBMifkFVX3lxTFBiOW44RTgwcVI4M2ZodW0zMmNvZlVDX3dCTVUtWkhZZkNYbXlZWG5qY3pFLTZQRlhhb04ybGJGRXpXM3I3cEJqU3V4b0F2SUw3UEZ1ZmNzSnlSc0VUODllTG9xdUJZNUh0NzZiaFJKRVpCbnBQNFBYeHJlTVRuUQ?oc=5
+  - Snippet: MY Bharat’s Week 12 of ‘Nasha Mukt Yuva for Viksit Bharat’ campaign mobilises over 65,900 participants across 36 States/UTs pib.gov.in
+- **[India | Tier1_Editorial] [MARKETING_PRICING] [TECH_IMPL] [ET Brand Equity] We need to make advertising popular again: Les Binet** (2026-12-08 03:58 UTC)
+  - Link: https://brandequity.economictimes.indiatimes.com/news/research/advertising/we-need-to-make-advertising-popular-again-les-binet/136547016
+  - Snippet: The marketing effectiveness expert on why chasing ROI can hurt profitability, the importance of balancing brand building with sales activation, and why AI should raise the creative bar rather than simply make advertising cheaper.
+- **[India | Tier1_Editorial] [MARKETING_PRICING] [TECH_IMPL] [ET Retail] Nestle probes alleged data breach after $80 million ransom demand** (2026-12-08 06:54 UTC)
+  - Link: https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/nestle-probes-alleged-data-breach-after-80-million-ransom-demand/136551219
+  - Snippet: FMCG major Nestle is investigating a potential cybersecurity incident after reports emerged that a hacker group had claimed to have stolen company data and demanded an $80 million ransom, as per multiple reports.
+- **[India | Tier1_Editorial] [MARKETING_PRICING] [CHANNEL_SCM] [ET Retail] Curefoods raises Rs 125 crore from BlackSoil to fund Krispy Kreme expansion** (2026-12-08 06:05 UTC)
+  - Link: https://retail.economictimes.indiatimes.com/news/food-entertainment/food-services/curefoods-raises-rs-125-crore-from-blacksoil-to-fund-krispy-kreme-expansion/136549925
+  - Snippet: Curefoods CFO G S Bhaskar said the funding would strengthen the company’s working capital position and support its Krispy Kreme expansion and other growth initiatives. BlackSoil managing director Ankur Bansal said the investment reflects its confidence in Curefoods’ multi-brand portfolio and focus on financial discipline and profitability.
+- **[India | Tier2_Trade_Startup] [MARKETING_PRICING] [PRODUCT_WHITESPACE] [Indian Retailer] Packaged Cakes Brand Ziggy Unveils Shahid Kapoor-Led Marketing Campaign** (2026-12-08 11:59 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiywFBVV95cUxPUl9Va3Q3V1VEemlDWFcyYUZkNENHMDFIQkJFVVlLazZCU1dEU2p1b3cwX0FRNXhaNWNYemlSOUctM2N2MkNrWjRpenZIa2RpZ1F1ZjBkb0dCY3NtWm4tSXRsdTAtTXdFUnBXbDZCb25UaEpYYTd2aVNUVGFXZmowNFlKSHVmVUxuclNpOTBaV3FESGN6QUJhWFZhZnFYTV9STUVkTG5MbE9rUENvUDlRREtkNkNGUUJ1VkE4YWp5LVcyeGlTRDJub3NNVQ?oc=5
+  - Snippet: Packaged Cakes Brand Ziggy Unveils Shahid Kapoor-Led Marketing Campaign Indian Retailer
+- **[India | Tier2_Trade_Startup] [TECH_IMPL] [Exchange4Media] Octro — Company Profile, News & AI Insights** (2026-12-09 05:31 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qd2pPY0VCal9zdUhYLVhXMFhnbkZab0U2YzI3TzJTWlFBa0ZCb3lmaEVzNW8tdFlFYXVwR25HeUlYWTRBZGM5ajhLVk9XNHZxdktzVzBRV3dBOXRKUzF6Yw?oc=5
+  - Snippet: Octro — Company Profile, News & AI Insights Exchange4Media
+- **[India | Tier2_Trade_Startup] [MARKETING_PRICING] [Campaign India] Blenders Pride won't judge its fashion tour by sales alone: Debasree Dasgupta** (2026-12-09 03:02 UTC)
+  - Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ0FQQ3hlVWRmb0RsekZVZ2MxSlV1S2Z3QmpEVlB4ZEJMbXR2bmRkVGlFSGRhNXFjMF9XU0JrRkdfcVY4S05CeWlHYk0wRkJrbEpzc1gtR1laXzMxQlFCbEZMZmNOcVBiTW55Ui1YNGxoOWswQ2tPOHZHWVJtMThESzQySFI2cFg5aldnaXdqMmlpaW9DUXdGNmpvOW1SLUx1d1JXMm1KV3dXQWpIXzN2NVNabGktRVJNd1M3TEYtNA?oc=5
+  - Snippet: Blenders Pride won't judge its fashion tour by sales alone: Debasree Dasgupta Campaign India
+- **[India | Tier2_Trade_Startup] [MARKETING_PRICING] [Inc42] D2C Lunchbox Brand Basil Raises ₹60 Cr To Expand Into New Categories** (2026-12-09 00:30 UTC)
+  - Link: https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%e2%82%b960-cr-to-expand-into-new-categories/
+  - Snippet: D2C houseware and lunchbox brand Basil has raised ₹60 Cr ($6.5 Mn) in a Series A funding round led by…
+- **[India | Tier2_Trade_Startup] [MARKETING_PRICING] [Campaign India] JSW Motors is selling a national dream** (2026-12-08 08:02 UTC)
+  - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxONGVyVDBpMV9fQmRXb214M1JLYmxVRFhaWHF0bUpPR0RTT1lHOFcyNHQ5VGdlNU9aanM2MXV0LWZtSl9EQ1RhVk5NTXdwUExfNEFiaE9yR2lrN0tmU3c3MXlrOF9MVkd3S2dIeVpFb3ZBaG45djU0TXVJSy1sc29PRXNCN2RUYzYwRmJxV2lDbWg0dFh3LTRHLU0wU1ZJLTB5b0VuUg?oc=5
+  - Snippet: JSW Motors is selling a national dream Campaign India
+- **[India | Tier2_Trade_Startup] [MARKETING_PRICING] [Campaign India] OML’s Hypothesis and Lenovo explore micro-drama with 25-episode series** (2026-12-07 10:24 UTC)
+  - Link: https://news.google.com/rss/articles/CBMizwFBVV95cUxOWV9mLXkyYmJTeDk1NFdEMnVxZEJ3d0JtcnFveGs5NEo5U3g0WmplSWlkZWpFdXVwTUt6eUhyUGpQb2x0VVpoM3R3X0Y5X3F4VWdWdElnVjFRUlRjRVJQM2JwQTVTX1pxX1ZaUDVZQThKWEhpNXczZ0c5aTJha3Y0aFItZ3VSd3ZyTUxnWFhwQUJHalZweVdkWF9mY3o1bkd4aVFlbnNJX1dQMzhCQWJhSnZhOV9Ob002Y3otZEZfM3Y4WVNteUFvRXgweW1xeVE?oc=5
+  - Snippet: OML’s Hypothesis and Lenovo explore micro-drama with 25-episode series Campaign India
+- **[India | Tier2_Trade_Startup] [MARKETING_PRICING] [Campaign India] Zomato spotlights aspirations of delivery partners with disabilities** (2026-12-09 06:03 UTC)
+  - Link: https://news.google.com/rss/articles/CBMizAFBVV95cUxNb2RLMFcxV2FYUGcwb1hLc0QyaWpITTFFRXRMRFBFQnFuaWlmSWtLbnJJNWxaNDlkeGNYcGdNbmVpUlpkaHNQa0N6S291SG9Ca0E0RDdfenZCZDdQY1BHUno0ZjBTOExMU1laZzMtcVF6MXBMb2N0djQ2VXN1QmM0RUF1VUUzNVl5UTh2SkZVcGNfazQ1UFJzYkhFSmg3N0ZubEY2WG4zNl9PUnZLLXRrNC1ld3lXSWp4dVRYV20wdXh5dzVrT1FGQTlDWEI?oc=5
+  - Snippet: Zomato spotlights aspirations of delivery partners with disabilities Campaign India
+- **[India | Tier2_Trade_Startup] [TECH_IMPL] [afaqs!] TAM Media Research partners Sensori.Ai to decode consumer behaviour** (2026-12-08 07:13 UTC)
+  - Link: https://news.google.com/rss/articles/CBMi_wFBVV95cUxQV0FCRlJONFlnZDVzaGdpQVdPa0hibEY1ZUdnUWRYcGI4ZXo3NnhaREwwSnZiSDhpaG5tcWlrY1RXX2pOZ0hSWGVVeGo1Tnk2UzA1UlJHWS04VlpFNXg0RTRIZEg0d0g2aW9GZnE2LVRreDFmekZ1U1NlSGwwSlFsRlpWRGlZNXRjc3AyUDFFNGRhcENCUWFialZwQWxmSFZEQWRlOU50NU5rVU5yVXRVRWpGdDNneHlCZTBBV0ZkR3ZBS1k5ZmNLc1dnX01aSWsyOXBISlRoM3NLaEI1dElZMml2T3JDbm5wdk1sZEJvbXByS0xXZFNMRzZkc2pHa2s?oc=5
+  - Snippet: TAM Media Research partners Sensori.Ai to decode consumer behaviour afaqs!
+- **[India | Tier2_Trade_Startup] [PRODUCT_WHITESPACE] [afaqs!] Nielsen unveils new structure with four businesses under Nielsen Co.** (2026-12-08 05:08 UTC)
+  - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxPZTY4X05UU2h6T1RhbGxCclhnbDQwdHJrQW5nalNPMDR5Sm9DQUwwb19xSzRuLWVvSFRrZTFLSUxXTHItS3FZQjhmSkF4c0V1SHFPb05QTlo3TGtxNGdKeFF6cjRzUjkxTG9CRHZZM3d5OVgwZlZLbjdZLXJzQUtqb1pCbVg5UlFWWDMteHY5cDVrQ0FhTjBuX3ZCWGN2V2xJOWpjWjM2a09LTWFV?oc=5
+  - Snippet: Nielsen unveils new structure with four businesses under Nielsen Co. afaqs!
+- **[India | Tier1_Editorial] [MARKETING_PRICING] [ET Brand Equity] Movie Marketing Moves: The Hits & The Misses** (2026-12-09 03:07 UTC)
+  - Link: https://brandequity.economictimes.indiatimes.com/news/media/movie-marketing-moves-the-hits-the-misses/136578399
+  - Snippet: From Barbie and Spider-Man to Ramayana and Krrish, what separates a successful movie campaign from a lasting merchandising business?
+- **[India | Tier1_Editorial] [MARKETING_PRICING] [Mint Industry] IPL brand value rebounds, but franchise valuations face a monetization test** (2026-12-09 03:34 UTC)
+  - Link: https://www.livemint.com/industry/ipl-brand-value-rebounds-but-franchise-valuations-face-a-monetization-test-11796761658320.html
+  - Snippet: The league's brand value rose 20% to $11.5 billion in 2026, but the combined value of its ten teams fell 8%, even as record ownership deals signal strong investor appetite.
+- **[India | Tier1_Editorial] [MARKETING_PRICING] [ET Brand Equity] Who Owns Your Digital Clone?** (2026-12-09 03:05 UTC)
+  - Link: https://brandequity.economictimes.indiatimes.com/news/digital/who-owns-your-digital-clone/136578321
+  - Snippet: Studios and media companies are assembling a ‘creator universe’ for an artist from scans, voice models, and performance data, usually with three to five years of exclusivity.
+- **[India | Tier1_Editorial] [MARKETING_PRICING] [Mint Industry] From TV dramas to Insta Reels, Pakistani content finds new fans in India** (2026-12-09 05:22 UTC)
+  - Link: https://www.livemint.com/industry/media/pakistani-dramas-in-india-how-viewers-access-content-despite-ott-ban-11796711139221.html
+  - Snippet: Despite restrictions on formal distribution, Pakistani entertainment remains part of Indian digital pop culture. Younger audiences encounter dramas through viral clips and fan pages, while music, memes, fashion and creator content cross borders through social platforms.&nbsp;
+- **[India | Tier1_Editorial] [MARKETING_PRICING] [Mint Companies] Vedanta faces bauxite shortage as OMC cuts Odisha supplies, leaving plant with a day's inventory** (2026-12-08 15:57 UTC)
+  - Link: https://www.livemint.com/companies/vedanta-faces-bauxite-shortage-as-omc-cuts-odisha-supplies-leaving-plant-with-a-days-inventory-11796735429966.html
+  - Snippet: The supply disruption follows a ₹5,600 crore demand raised by OMC after the Orissa High Court rejected Vedanta's plea to continue under an earlier bauxite pricing arrangement. Vedanta challenged the High Court ruling in the Supreme Court on 5 October.
+- **[India | Tier2_Trade_Startup] [MARKETING_PRICING] [YourStory] From 100 bank rejections to the default payments brand: Razorpay’s founders never stopped asking “What’s Missing?”** (2026-12-08 12:59 UTC)
+  - Link: https://yourstory.com/2026/12/100-bank-rejections-default-payments-brand-razorpays-founders-never-stopped-asking-whats-missing
+  - Snippet: Two 23-year-olds, a year of “no”, and a piece of advice from Sam Altman that changed how they walked into a bank — this is the story of Razorpay. Harshil Mathur grew up in Jaipur, studied at IIT Roorkee, and began working at oil-field services company Schlumberger in the Middle East. He lasted a
+- **[India | Tier2_Trade_Startup] [MARKETING_PRICING] [YourStory] Basil raises Rs 60 Cr in Series A round led by Vertex Ventures** (2026-12-09 04:12 UTC)
+  - Link: https://yourstory.com/2026/12/funding-kids-lifestyle-brand-basil-rs-60-cr-series-a-vertex-ventures
+  - Snippet: Bengaluru-based kids’ lifestyle brand Basil has raised Rs 60 crore in a Series A funding round led by Vertex Ventures SEA & India to expand its product portfolio and strengthen its online and offline presence.
+- **[India | Tier1_Editorial] [TECH_IMPL] [Mint Companies] ₹7.6 crore salary and visa sponsorship! Anthropic opens two AI research jobs in US; Check eligibility** (2026-12-08 18:16 UTC)
+  - Link: https://www.livemint.com/companies/news/76-crore-salary-and-visa-sponsorship-anthropic-opens-two-ai-research-jobs-in-us-check-eligibility-11796747975410.html
+  - Snippet: The company said that if it makes an offer, it will make every reasonable effort to secure a visa for the selected candidate. It also retains an immigration lawyer to assist with the process.
+- **[India | Tier1_Editorial] [OPS_TURNAROUND] [ET Brand Equity] Snapdeal’s pivot, repivot and the business it is trying to save** (2026-12-08 04:06 UTC)
+  - Link: https://brandequity.economictimes.indiatimes.com/news/business-of-brands/snapdeals-pivot-repivot-and-the-business-it-is-trying-to-save/136547323
+  - Snippet: Snapdeal CEO Achint Setia says staying focused and resisting the temptation to chase every opportunity has been key to navigating a market dominated by deep-pocketed ecommerce players. As the company moves away from its earlier playbook of expanding across categories, Setia explains why knowing what to say no to has become just as important as deciding what to pursue.
+- **[India | Tier2_Trade_Startup] [MARKETING_PRICING] [Entrackr] Kids’ lifestyle brand Basil raises Rs 60 Cr led by Vertex Ventures** (2026-12-09 04:40 UTC)
+  - Link: https://entrackr.com/news/kids-lifestyle-brand-basil-raises-rs-60-cr-led-by-vertex-ventures-12879174
+  - Snippet: Bengaluru-based kids’ lifestyle brand Basil has raised Rs 60 crore in a Series A funding round led by Vertex Ventures Southeast Asia & India, with participation from existing investor Prime Venture Partners. The round takes the company’s total funding to Rs 81.4 crore. The proceeds will be used to expand its product portfolio into new categories, including school essentials such as lunch boxes, bottles and bags. It will also invest in hiring, ...
+- **[India | Tier2_Trade_Startup] [Indian Retailer] Vojara Opens Luxury Safari Lodge in Ranthambore** (2026-12-08 10:05 UTC)
+  - Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxObzlwMkFTbExOQV9FbjN0akZPbE1iVEV4Z2VjVjlLTk96WFB6YUtEOS1VUlN3WGV0VDMtdU56aV9TRVRqMEZrNFY5R1R5ZlZPWTE3aHVMWDM4VVVyblNKbFBiR3Zfb3NLNm9WSmdDN3NRajM0V1hDczRGaUhFSlJaREFuS2tWcVE?oc=5
+  - Snippet: Vojara Opens Luxury Safari Lodge in Ranthambore Indian Retailer
+- **[India | Tier2_Trade_Startup] [Indian Retailer] Duroflex Targets Wider National Reach with 120 New Stores by FY2029** (2026-12-08 12:41 UTC)
+  - Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxOMnpCOE9IY09qUDJURW9NRnJabWhZNzNpLXdjRHpCcHMydnI4ZE03cXFzWG5kSDRWSmxXWDZadnVwdU9TSENPQjdHZzI0ZDlpR3NGOVRiNGhNemhQbUc2b0NRTHdwdU5Mbm0xa0R2bWhIU2s0MUJ3b2cwOUV3NWp4WlJvQUFnNzJ4U1ZodWM1VFVfSU9ESTFXSm5FZXRQR1ZYS0tJZjl5djBIYUUwMGRNSlVTb3JVeXNZMUQwRzRNcw?oc=5
+  - Snippet: Duroflex Targets Wider National Reach with 120 New Stores by FY2029 Indian Retailer
+- **[India | Tier2_Trade_Startup] [Indian Retailer] Ember Cookware Targets Rs 200 Crore in FY28, Eyes Offline Retail Expansion** (2026-12-08 16:52 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQWxacGZLeEFhOFg5Mlh2d3VYOVB6dGtlSFo0cy1XYUdGdmZDTkdzU25lVW1OVnVDdjlMM2N1UDZZOWZCSHVBT2xLblhValp0a3FlRVBIV0cxWU5pRVlITlhQTXV5aUhZemNVN0dHaXZkX1duQ1h1eUdTcWUwTTlERVVUb1F4MV9ieWg5aUJ2MnRFMTVYWmhsakplN1ROVFNPbzVsTTVCc29yTEdZci0xMEdEN19zQzgwQmJaNGFYR0I?oc=5
+  - Snippet: Ember Cookware Targets Rs 200 Crore in FY28, Eyes Offline Retail Expansion Indian Retailer
+- **[India | Tier2_Trade_Startup] [Indian Retailer] {Funding Alert} Craev Foods Raises Rs 10 Cr in Seed Funding from Ortella Global Capital** (2026-12-08 06:50 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxNeUpyR1FVSWVSQmNwaWk4LTNJQi1wcF90SkZfWVlKT1VoZEE2M1JjRl9yaDJBLVlIZi02MVlCdTMzdzJuckppU3VxYTBVUTVqeEpXY1VZUmZDY0JSOUNfbXBrQ3VrbElJR1VSbV9LdGxHY2tYT1Ftd09jV1B2Zm5YUDJNbV9SeWtuSm5iUlZUQ21RemprdEpFMjZKWWFrZ3NDb3JDOC0zT3g2Sm9nNlpNYlcyNA?oc=5
+  - Snippet: {Funding Alert} Craev Foods Raises Rs 10 Cr in Seed Funding from Ortella Global Capital Indian Retailer
+- **[India | Tier2_Trade_Startup] [Indian Retailer] Retail India News: P&G Names Razane Jamaleddine as CFO for 2027** (2026-12-07 07:50 UTC)
+  - Link: https://news.google.com/rss/articles/CBMilAFBVV95cUxOUzl3VHdZSy1fQ0RhLU5WTVBoM0JBRmdRSGd0LXk5TEtTdUJWMTVJaFk2MGhHNUFHS2s4TnhBWFZqLVdRY09EM0tjNEE0SktRbml2ZmFQaXNYLU5MLS1jWEFtSzRTdHVyMHd2X2JacllDVTRmZTJfYzR2d2oxeEFYQloyZUM0VUREMGc3UVJlclVkc3Yx?oc=5
+  - Snippet: Retail India News: P&G Names Razane Jamaleddine as CFO for 2027 Indian Retailer
+- **[India | Tier1_Editorial] [ET Brand Equity] Reach, impressions and engagement are not the ultimate purpose of marketing: S. Subramanyeswar** (2026-12-08 11:11 UTC)
+  - Link: https://brandequity.economictimes.indiatimes.com/news/research/advertising/reach-impressions-and-engagement-are-not-the-ultimate-purpose-of-marketing-s-subramanyeswar/136558204
+  - Snippet: From understanding India's diverse consumers to proving marketing's business value, Subramanyeswar outlines the road ahead for brands.
+- **[India | Tier1_Editorial] [ET Brand Equity] Digital Influence on Young Adults: Part 3** (2026-12-08 04:17 UTC)
+  - Link: https://brandequity.economictimes.indiatimes.com/news/marketing/digital-influence-on-young-adults-part-3/136547535
+  - Snippet: Digital media significantly shapes the purchasing choices of young adults, with its impact being distinctly different across various products. While online platforms play a crucial role in recognizing needs and exploring options, particularly within investment apps, traditional influences still prevail. The decision-making process is predominantly influenced by online reviews and social network interactions, although high-value items often pro...
+- **[India | Tier1_Editorial] [ET Brand Equity] H&M’s India Bet: Can ‘Fashion for the Many’ Become a Global Advantage?** (2026-12-09 03:01 UTC)
+  - Link: https://brandequity.economictimes.indiatimes.com/news/marketing/hms-india-bet-can-fashion-for-the-many-become-a-global-advantage/136578211
+  - Snippet: BE Interview with John Ehrnst, Global CMO, H&M.
+- **[India | Tier1_Editorial] [ET Brand Equity] Big Brother Is Watching You** (2026-12-09 03:02 UTC)
+  - Link: https://brandequity.economictimes.indiatimes.com/news/research/advertising/big-brother-is-watching-you/136578249
+  - Snippet: Why the message of Apple's Super Bowl commercial '1984' has never been more pertinent.
+- **[India | Tier1_Editorial] [ET Retail] Godrej Consumer appoints Jubilant FoodWorks finance chief Suman Hegde as CFO** (2026-12-09 03:55 UTC)
+  - Link: https://retail.economictimes.indiatimes.com/news/food-entertainment/personal-care-pet-supplies-liquor/godrej-consumer-appoints-jubilant-foodworks-finance-chief-suman-hegde-as-cfo/136579395
+  - Snippet: Kedia will continue in his role as Head- Strategy, FP&A and Investor Relations after Hegde joins. He was appointed interim Chief Financial Officer of GCPL on August 12, 2026, following the elevation of Aasif Malbari, who was then serving as CFO, to the position of Managing Director and Chief Executive Officer of the company.
+- **[India | Tier1_Editorial] [ET Retail] BigBasket's bbDaily service set to go off the menu** (2026-12-08 07:15 UTC)
+  - Link: https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/bigbaskets-bbdaily-service-set-to-go-off-the-menu/136551756
+  - Snippet: BigBasket, operated by Tata Digital, is set to halt its subscription service bbDaily as of December 11. This service, which facilitated regular deliveries of daily essentials such as milk, eggs, and bread, will cease; however, customers can still order these items through other quick delivery options. Current subscriptions will be honored until the specified date, allowing for a seamless transition.
+- **[India | Tier1_Editorial] [ET Brand Equity] How far can marketers go beyond household-level targeting?** (2026-12-08 07:15 UTC)
+  - Link: https://brandequity.economictimes.indiatimes.com/news/media/how-far-can-marketers-go-beyond-household-level-targeting/136551622
+  - Snippet: From device IDs and location signals to content affinity and purchase behaviour, CTV is offering advertisers more sophisticated targeting capabilities. But with shared viewing, fragmented data and limited individual-level measurement, how precise can targeting really get?
+- **[India | Tier1_Editorial] [ET Retail] Diageo India names Crompton’s Kaleeswaran Arunachalam as CFO** (2026-12-09 03:21 UTC)
+  - Link: https://retail.economictimes.indiatimes.com/news/food-entertainment/grocery/diageo-india-names-cromptons-kaleeswaran-arunachalam-as-cfo/136578953
+  - Snippet: Before joining Crompton, Arunachalam was global CFO of Eicher Motors. He has held finance roles for more than 23 years in sectors including consumer durables, retail, fashion and automobiles.
+- **[India | Tier1_Editorial] [ET Brand Equity] Spot the Difference** (2026-12-09 02:58 UTC)
+  - Link: https://brandequity.economictimes.indiatimes.com/news/research/advertising/spot-the-difference/136578130
+  - Snippet: Brands spend millions carving out distinctive identities. On crowded smartphone screens, the lines start to blur
+- **[India | Tier2_Trade_Startup] [afaqs!] Pocket Entertainment elevates Vineet Singh to Chief Corporate Affairs** (2026-12-08 06:54 UTC)
+  - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEdsNGJTaGt4TnEtUFd6THVsNm5NR3IzM2JxdWI0R0pGWDdRUUtvNjBUc19fZk1MNVlDMXhwN1hsTXNuZ0NxSm5rTGhqX3dUVWcyVE5IMjZZYXhaa3QtZ1Rabm5ucWwySmV5Rzg5TGRhWTVqZk01WUFyRXZGSmhaS3JTb3VoREdIVXVSbk1CdkRCZnpyOU9KeWNKQ2xPMkQyZmllYmtoY0dzandOMnA4UTZSV3ViZlU?oc=5
+  - Snippet: Pocket Entertainment elevates Vineet Singh to Chief Corporate Affairs afaqs!
+- **[India | Tier2_Trade_Startup] [afaqs!] Ogilvy Sri Lanka** (2026-12-08 08:11 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnVjIyMW1RS0JMQnpBcE9nZk1MRTZ4aGpkX3NSZ3p6cndjMDByRDBMT1dPQkM5SlAtRUtCaFF5c3c0VURXN1BLX1RBT05DUjNQa2NUMVVn?oc=5
+  - Snippet: Ogilvy Sri Lanka afaqs!
+- **[India | Tier2_Trade_Startup] [afaqs!] Burson to handle McDonald's global communications mandate** (2026-12-08 08:06 UTC)
+  - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxNRWZVMENhbXh4eFhfRl9abENLQ0tHdHdPOHZ0c2NzX2VMUzM4THFBd1N2VlVPRzZkb2F1UmFWb0R1cW5RYkxlMnZYUUZhbEhfZkJHbTUwSTZUaHFKN2VIM1RtUmNXY0dockQ4WjI4cUN0aTkxMW02YlptNS1fUkQta0FCdWRhc3pLQ3pocER0b0Vxcm1NNGNVQ2VuSjBITTlnZzVGMg?oc=5
+  - Snippet: Burson to handle McDonald's global communications mandate afaqs!
+- **[India | Tier2_Trade_Startup] [afaqs!] How a France visa rejection inspired Duolingo's new ad** (2026-12-08 00:00 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxOSjBJREpRRGlNeDc2cmczbElQeTd2dE5xelRnUUQzbjlNX1pFV1lqNzJ3RkhWcTdHUHdpOGR2WnRaWEhhS1BkdW5KZjBLaExZSlJWd2VsZFczQWpRZWN5b1pfc3JFTnNyOXgxa3ZQZ0RLMlNYTXdGRnFmOGVubDV2MUQ2QktMZC1QUjNKa3N5REwzYkxEQWE1YzRGTXplcEF3Tld3?oc=5
+  - Snippet: How a France visa rejection inspired Duolingo's new ad afaqs!
+- **[India | Tier2_Trade_Startup] [afaqs!] Saloni Anand** (2026-12-08 23:37 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiU0FVX3lxTE5palNUVkJlRE1nZU9TWU9EMHlFaHplZnJGMmpGZ0ZPZVdvTXp1VzRnZFF3bnpBOXRCbDR3cG5KcXplblhKaENrLUxrNi1UdG1vRFlr?oc=5
+  - Snippet: Saloni Anand afaqs!
+- **[India | Tier2_Trade_Startup] [afaqs!] Rahul Madanan joins WPP Media as vice president** (2026-12-08 08:56 UTC)
+  - Link: https://news.google.com/rss/articles/CBMimgFBVV95cUxNNFNGSGdUUGREZC04aklHSE9XdHBzS19keE5aUGtzc0RzMU1lQUVVVng5N3kwN25tMWdqWHJrcWtTT1RCX0RnTkd6MnVpN0dvNjJ1Zml1YXpzWWVOZkJwOUUzdTBFVzJtNWZQb3I5RmR0VHJrbzF3TllZdFJvalhkWkY5eFpaSDdTM1lYVkdLTFhWaFhybmZReGdB?oc=5
+  - Snippet: Rahul Madanan joins WPP Media as vice president afaqs!
+- **[India | Tier2_Trade_Startup] [afaqs!] Oriflame appoints Matthias Metternich as chief digital & marketing officer** (2026-12-08 08:31 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX1hIa0lFc0RobjhzUmVCQ1V2YUpRXzdKY0NMWU9Qb1U0TTNfRDBRXy1fYW80cDdvVERnOWIwcXlkOTZWWjg1cDIyR2J3aUpiZ1gxR0pncGhaNmtYN2FFcHVvcG5nUVVYSVViaGZxSzhDdE1YY1dhWWZYbzZSYnNPaUU2M1hGLWpaQXhBRjNKTDVqdlotRUpqd2FzbXV3cU5GWkhQNXM5cmJIckpCSDhSV1JlUWpreDU4MTFV?oc=5
+  - Snippet: Oriflame appoints Matthias Metternich as chief digital & marketing officer afaqs!
+- **[India | Tier2_Trade_Startup] [afaqs!] Jaquar elevates Gaurav Puri to AVP & head- market development** (2026-12-08 08:47 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa1V1QjhRZGlYZ0lXZFFEZWxzdEM5ejVjbjFxc1lEN3VSOVo0STI5a1R6V2wtNUJIN2JlbUhucXBIamt2aGhIM3hKRW5IUjVGLUZMTnlvVENDN05RMzJwNW1DbXFVa1RLUW5RWG16SmFKOGRTVWh1MWlpSEEtQVU3cnltb184b1B6TVdndlk5YU5Va0tOQi1pRHlheEdja1U5UXN2d1dfMHg?oc=5
+  - Snippet: Jaquar elevates Gaurav Puri to AVP & head- market development afaqs!
+- **[Global | Tier2_Trade_Startup] [MARKETING_PRICING] [TECH_IMPL] [OPS_TURNAROUND] [Adweek] How Bel Turned a Silent Cow Into Over 2 Billion Impressions** (2026-12-08 16:05 UTC)
+  - Link: https://www.adweek.com/brand-marketing/how-bel-turned-a-silent-cow-into-over-2-billion-impressions/
+  - Snippet: CEO Peter McGuinness on how culture, snacking trends, and responsible AI use are shaping brand building at Bel North America.
+- **[Global | Tier2_Trade_Startup] [MARKETING_PRICING] [TECH_IMPL] [Adweek] So You Want to Be a Human Brand in the Age of AI?** (2026-12-08 10:02 UTC)
+  - Link: https://www.adweek.com/brand-marketing/so-you-want-to-be-a-human-brand-in-the-age-of-ai/
+  - Snippet: As we head rapidly towards the end of 2026, it’s clear that one theme has dominated marketing discussions this year; the tension between AI and humans. At Cannes and more […]
+- **[Global | Tier2_Trade_Startup] [MARKETING_PRICING] [TECH_IMPL] [Adweek] From First Purchase to Lifelong Brand Loyalty: 7 Creative and Marketing Leaders on Building Communities** (2026-12-08 16:15 UTC)
+  - Link: https://www.adweek.com/brand-marketing/from-first-purchase-to-lifelong-brand-loyalty-7-creative-and-marketing-leaders-on-building-communities/
+  - Snippet: Plus, how data, AI, and audience segmentation are reshaping customer engagement and repeat purchase strategies.
+- **[Global | Tier1_Editorial] [PAYWALLED] [Harvard Business Review] Use Game Theory to Anticipate Your Competitor’s Next Move** (2026-12-07 13:15 UTC)
+  - Link: http://feeds.harvardbusiness.org/2026/12/use-game-theory-to-anticipate-your-competitors-next-move
+  - Snippet: The method can help business leaders think several steps ahead and make smarter strategic decisions.
+- **[Global | Tier1_Editorial] [PAYWALLED] [Harvard Business Review] The “Invisible Anxiety” Fueling Remote Employees’ Communication** (2026-12-07 13:05 UTC)
+  - Link: http://feeds.harvardbusiness.org/2026/12/the-invisible-anxiety-fueling-remote-employees-communication
+  - Snippet: Leaders need to understand why their remote team members are often more responsive—and more exhausted.
+- **[Global | Tier2_Trade_Startup] [MARKETING_PRICING] [FoodNavigator Asia] Heinz, M&M’s, Kraft, Lay’s and Doritos lead YouGov’s CPG food brand rankings** (2026-12-08 13:26 UTC)
+  - Link: https://www.foodnavigator.com/Article/2026/12/08/heinz-mms-kraft-top-yougov-food-brand-rankings/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS
+  - Snippet: Heinz leads YouGov's 2026 ranking of US food brands consumers would consider buying, ahead of M&M's, Kraft, Lay's, Doritos, Land O'Lakes and Cheerios.
+- **[Global | Tier1_Editorial] [PAYWALLED] [Harvard Business Review] What Made Warren Buffett a Trusted Leader** (2026-12-07 13:25 UTC)
+  - Link: http://feeds.harvardbusiness.org/2026/12/what-made-warren-buffett-a-trusted-leader
+  - Snippet: His simple tennis metaphor provides a lasting lesson in how CEOs earn credibility through choices that rarely make headlines.
+- **[Global | Tier1_Editorial] [MARKETING_PRICING] [CNBC World Business] Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video** (2026-12-08 15:48 UTC)
+  - Link: https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html
+  - Snippet: Amazon signs Kai Cenat to a multiyear creator deal spanning Twitch, Prime Video, original shows, livestreams and ad sales.
+- **[Global | Tier2_Trade_Startup] [MARKETING_PRICING] [Adweek] Search Is Footing Retail Media’s Bill in 2027** (2026-12-08 13:00 UTC)
+  - Link: https://www.adweek.com/commerce/search-is-footing-retail-medias-bill-in-2027/
+  - Snippet: 59% of buyers feel pressured to buy retail ads, according to a study by NewtonX.
+- **[Global | Tier2_Trade_Startup] [MARKETING_PRICING] [Marketing Week] Report: The State of Brand in B2B 2026** (2026-12-08 13:38 UTC)
+  - Link: https://news.google.com/rss/articles/CBMickFVX3lxTE1tX3dUandHLUhGcEt4c0VZbkVHSjFYU2RwN040Y0lQZE9JYl9FUVNwLTVvelNsTFByMDRsZGtnRUY5bXF6aEMwUUJfekRtM0lQenFGNlg0WVQ2SXB5d050eXZ4YWxEbVF1OE05ZnB0VDNpZw?oc=5
+  - Snippet: Report: The State of Brand in B2B 2026 Marketing Week
+- **[Global | Tier1_Editorial] [PAYWALLED] [Harvard Business Review] From Functional Expert to Strategic Thinker** (2026-12-08 13:25 UTC)
+  - Link: http://feeds.harvardbusiness.org/2026/12/from-functional-expert-to-strategic-thinker
+  - Snippet: Practical exercises to get you and your team out of a siloed headspace.
+- **[Global | Tier1_Editorial] [PAYWALLED] [Harvard Business Review] How Multinationals Can Compete with a New Generation of Companies in China** (2026-12-08 13:15 UTC)
+  - Link: http://feeds.harvardbusiness.org/2026/12/how-multinationals-can-compete-with-a-new-generation-of-companies-in-china
+  - Snippet: Examples from consumer goods, beauty, and restaurants show how multinationals can compete by adopting three approaches.
+- **[Global | Tier2_Trade_Startup] [Modern Retail] KraveBeauty and Amika’s holiday pop-up helped salvage over $1 million in inventory waste** (2026-12-08 05:00 UTC)
+  - Link: https://www.modernretail.co/operations/kravebeauty-amika-holiday-pop-up-inventory-waste/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss
+  - Snippet: This month, brands including KraveBeauty and Amika turned excess stock into a New York City holiday pop-up to cut waste and offload inventory.
+- **[Global | Tier2_Trade_Startup] [Modern Retail] Unseasonably warm weather hurt Q3 sales — was it preventable?** (2026-12-07 15:00 UTC)
+  - Link: https://www.modernretail.co/operations/unseasonably-warm-weather-hurt-q3-sales-was-it-preventable/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss
+  - Snippet: An unseasonably warm October worldwide — the warmest on record, in fact — has been a hot topic on retailers’ earnings calls over the last month. For many, delayed demand for cold-weather categories weighed on performance, with some resorting to discounting to boost product turnover.
+- **[Global | Tier2_Trade_Startup] [Adweek] How Brands and Agencies Can Survive the Megamerger Era** (2026-12-08 11:15 UTC)
+  - Link: https://www.adweek.com/brand-marketing/how-brands-and-agencies-can-survive-the-megamerger-era/
+  - Snippet: The business environment for global consumer brands has never been more challenging, thanks to the “bigger-is-better ethos” driving the global economy. The relentless wave of corporate megamergers—Paramount Skydance and Warner […]
+- **[Global | Tier2_Trade_Startup] [Modern Retail] Brands Briefing: The biggest BFCM takeaways from Away, Brunt, Thirdlove and more** (2026-12-08 15:00 UTC)
+  - Link: https://www.modernretail.co/marketing/brands-briefing-the-biggest-bfcm-takeaways-from-away-brunt-thirdlove-and-more/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss
+  - Snippet: Retail brands are crediting limited editions, exclusive products and personalization with helping power blockbuster Black Friday and Cyber Monday sales.
+- **[Global | Tier2_Trade_Startup] [Marketing Week] Author: Kyrsten Halley** (2026-12-07 07:20 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EaVowQUdUZXRrWVNINXVpeFQySDlycVlTMDUxYW1YWW5JblgzTHl0QWg0WThOaURVUUItaFcwbUt2YmotRnYzbWVrSy11SkxaSXUxZm93M3lHbHZEa1E3MC13?oc=5
+  - Snippet: Author: Kyrsten Halley Marketing Week
+- **[Global | Tier2_Trade_Startup] [Adweek] Uber’s Quiet Holiday Ad Puts Women Drivers and Riders in the Spotlight** (2026-12-08 09:00 UTC)
+  - Link: https://www.adweek.com/creativity/ubers-quiet-holiday-ad-puts-women-drivers-and-riders-in-the-spotlight/
+  - Snippet: Set to a Billie Eilish track, Uber's ad promotes Women Preferences through a Christmas Eve ride home.
+- **[Global | Tier2_Trade_Startup] [Marketing Week] 5 social media and influencer marketing trends for 2027** (2026-12-08 07:08 UTC)
+  - Link: https://news.google.com/rss/articles/CBMieEFVX3lxTFA5VHoybkhKMHlaWjJWTzRSUG96eXUxdWVZY2plV184VGVkOWJoQlJqaWp1QUZobHBDUmxkdDUybkU5QTl2R3B6LUd6eUxFbjVtNHdJVmdIbjA3OXowekFPN2luRnIyV3picjBMay1vQVdjOXVSbDU5MA?oc=5
+  - Snippet: 5 social media and influencer marketing trends for 2027 Marketing Week
+- **[Global | Tier2_Trade_Startup] [Marketing Week] KFC on making sure its Avengers tie-up is not just another ‘pathetic collaboration’** (2026-12-07 21:04 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MNlVPdVZGaGNDdVNzRWpuQnJIY2hPSmYzVUp3ZlIwWkh4d3lYTnFvUnBjeXFhOHBuQ25paXYwVXdKOGw4SmJqWnhKaWY0cG0xbmFkNDBLcG5Ha3VqMmJ1bF82UnhYRzFo?oc=5
+  - Snippet: KFC on making sure its Avengers tie-up is not just another ‘pathetic collaboration’ Marketing Week
+
+## Distribution & Sales (Distribution_Sales) — 58 items
+
+- **[India | Tier2_Trade_Startup] [CHANNEL_SCM] [MA_CAPITAL] [Logistics Insider] SpiceJet Auditor Resigns, Flags Untested SpiceXpress Stake** (2026-12-08 08:48 UTC)
+  - Link: https://news.google.com/rss/articles/CBMieEFVX3lxTFBsVFZGZmpNODVjbVJFR2ZCZkgtNGJfeHR1ck54b0UxLWFVUDJzV1VQSnJFd09uZVVJZHAzNGhJNmFjQ2wzVGdUdUVRUXFRazdId1BNNzd5RmpoSjFlcVZjRnpqTnpDQVFzRGxhX0xrdERWRElWR2E0Xw?oc=5
+  - Snippet: SpiceJet Auditor Resigns, Flags Untested SpiceXpress Stake Logistics Insider
+- **[India | Tier2_Trade_Startup] [CHANNEL_SCM] [TECH_IMPL] [Entrackr] MGS Ventures invests Rs 3.25 Cr in industrial AI startup CLARC AI** (2026-12-08 06:41 UTC)
+  - Link: https://entrackr.com/snippets/mgs-ventures-invests-rs-325-cr-in-industrial-ai-startup-clarc-ai-12876209
+  - Snippet: MGS Ventures, an early-stage investment firm founded by Mindgate Solutions founders George Sam and Guhan Muthuswamy, has invested Rs 3.25 crore in Bengaluru-based industrial AI startup CLARC AI in a pre-seed funding round. As part of the investment, Guhan Muthuswamy, founding partner at MGS Ventures, will join CLARC AI's board of directors. The startup will use the funds for product development, hiring and working capital as it looks to expand...
+- **[India | Tier2_Trade_Startup] [CHANNEL_SCM] [TECH_IMPL] [Entrackr] Curefoods raises Rs 125 Cr from BlackSoil** (2026-12-08 08:25 UTC)
+  - Link: https://entrackr.com/snippets/curefoods-raises-rs-125-cr-from-blacksoil-12876579
+  - Snippet: Curefoods, the cloud kitchen and food services company founded by Ankit Nagori, has raised Rs 125 crore from BlackSoil Capital to support its working capital requirements and expand its Krispy Kreme outlets across India. As per the press release, the company plans to use the funding to open new Krispy Kreme stores at airports, multiplexes and theatres. The latest financing builds on BlackSoil's existing relationship with Curefoods. The company...
+- **[India | Tier1_Editorial] [MARKETING_PRICING] [CHANNEL_SCM] [ET Retail] Instamart to scale back operations in 10 cities amid quick commerce reset** (2026-12-09 03:49 UTC)
+  - Link: https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/instamart-to-scale-back-operations-in-10-cities-amid-quick-commerce-reset/136579372
+  - Snippet: Swiggy's Instamart, its rapid delivery service, is reassessing its strategy in smaller Indian cities. The brand plans to exit around 10 Tier II and III cities to better focus on areas with higher growth potential. Recently, Instamart has opened 69 new stores in expanding regions, according to a spokesperson who confirmed that they are rigorously evaluating operations in lesser markets.
+- **[India | Tier2_Trade_Startup] [CHANNEL_SCM] [PRODUCT_WHITESPACE] [Logistics Insider] Telangana Unveils New Logistics Policy at Invest Telangana Global Summit** (2026-12-08 05:36 UTC)
+  - Link: https://news.google.com/rss/articles/CBMicEFVX3lxTE95cVpFWWVuT3JHUjZCRmdPa1FpZkM0bFRERE56VnJNU0s5THdfZ3VGOEl6SzFKSlJkQlpwSDhWT3hTekIwM1EyZUVrM1hyRDJZT2VSZ1FCMDgyLWplQmFpb2p2Zzh5UFU5VTZVQUtNRXQ?oc=5
+  - Snippet: Telangana Unveils New Logistics Policy at Invest Telangana Global Summit Logistics Insider
+- **[India | Tier1_Editorial] [MA_CAPITAL] [ET Infra & Retail Logistics] Authentic Brands lines up banks for New York IPO, Sky News reports** (2026-12-07 07:21 UTC)
+  - Link: https://news.google.com/rss/articles/CBMi9wFBVV95cUxPRGFkV2tmWDJFWmhtWU9rWmJYUmo4eVpJcnN1UXc5eVllNEczeU1BX1JRa2hWVm05cE5seWJkWVhzMXFMOGoxNjRkZFZ4NTZTdUpNMXp4cjNKRU42aWZZSFE3OXBnNnB4TG9hU2pxeHkzSTkwUUJTZXVGUUU0UjBTM1p3WkRnM3BfOFZ1VUdtMXNXU05KelRXUkUwSFBOei1QZUNfQjZmNFMyTUI2SHlNTGQ3U2JlQUZELVlabk5sWUtGYnVqTHRORnBnYzQ5Zm9NV2h2U0hvUzlkNkpKZ0tQeHp5RzF1Q3VCa3hYM0lid2NYTi03NVpB?oc=5
+  - Snippet: Authentic Brands lines up banks for New York IPO, Sky News reports ET Retail
+- **[India | Tier1_Editorial] [OPS_TURNAROUND] [ET Infra & Retail Logistics] JSW Group eyes shipping container manufacturing** (2026-12-08 06:55 UTC)
+  - Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxPZks5WmhZRmFZN1FadzVSd2dveEc3bFVESmRwUmMyTEE1a3lVOGN6LTR0NEVkU29lOHJWWmxjZ001QzAwaHZncmcyY1FfbTk5NjFzTTJqODgwSjZScnNSb1NSd0VGSHB2UFdPUkdPeE9XZk1NZW1wN094NC1HT1RDcG9qSS1LeWxzYnI3WVU3VVVhQ1otaUdGNGZoT1NpejN2dHRKeXhoRmdaT3Y1dEhJQmNGR19MUWxxVWVkWtIBwgFBVV95cUxOYUk2Mnd6V0tpQzl1Z1hYV3lNTzI3NkVJYkE4ZGVmWkJ1VFNfRmlPVjZkQVYxVGV5SXhWdlR2UElkMnZpRHA4RU1NZFc1NUYwUDJncmhTMDQwZ0JLNU5DRDQza2QyRmluQzJ0cWg5VmhjcmwtYXhOdGtVMzYxa2cxU3AxT09kazZmNGZCbWZWdjZqUGVKTUNOcHN5am9HUlVIWEZaWHFLa1VCYVMweWx4eGZxUXhEbElMc1cxcXN0cF9BUQ?oc=5
+  - Snippet: JSW Group eyes shipping container manufacturing ET Infra
+- **[India | Tier1_Editorial] [MARKETING_PRICING] [ET Infra & Retail Logistics] FMCG leaders seek Budget push to boost consumption, urge companies to reinvest peak margins** (2026-12-08 16:23 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiqgJBVV95cUxONnNxbldjdjg5ZTZGRVpqbG16dWJBRnhUd0MyQkNHdWN6Y2JSNllrX1RwSVJ0WGdzYkxFb0g3YzN3SWduOFMwdWR2Y2JJMHA2dHh3M2J0bElEWlg3RTRSYzlkTDFyZmhDWVpqXzhvbnJPckhDMnRLNEdta2lkRzNRTFBnVDNfVkxaY2xCaWo5ZF9yUkxTNUxiOTFkSHBwMVRQY2N2T0Ixb1R2ZTd2aWlWelk5dGF1YlgtMmc0dC16bXA1LVJsdmhpOE40NlJMNm50Sk0tYUdkc2dwM2pFdmJTYXFwaGlTb2oxcll1SnpHWDNFVi1ySDViM1Q1SHlfOXhKa1VrWEV2Q2c4NDY2WEJXS2xrX254ek5VbHlWTWxIb0xhcnFhUEJ0X1JR?oc=5
+  - Snippet: FMCG leaders seek Budget push to boost consumption, urge companies to reinvest peak margins ET Retail
+- **[India | Tier2_Trade_Startup] [CHANNEL_SCM] [Inc42] Exclusive: Swiggy Instamart Plans To Exit 10 Cities Amid Business Restructuring** (2026-12-08 11:02 UTC)
+  - Link: https://inc42.com/buzz/swiggy-instamart-plans-to-exit-10-cities-amid-business-restructuring/
+  - Snippet: Swiggy’s quick commerce arm Instamart is planning to exit around 10 cities amid efforts to rationalise its market presence and…
+- **[India | Tier2_Trade_Startup] [CHANNEL_SCM] [Logistics Insider] Why Is Swiggy Instamart Shutting Down Operations in Around 10 Cities?** (2026-12-09 03:17 UTC)
+  - Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxPSmpKNU5ualVGdkVYMVRXY0ZKeVRxQzZtaURNZjVkeG84NFgyNG85NkN6ZW1PVUZmbERpYUpLUk9TQXRLOThEOEFkRjdfZnpycTQ0YjF3QTdtb0ZfZDNXdnNjQTR5Ym1CUTdybFhIdmE0Z1VHT3N6NXdoWmFVc0d4MlJZZw?oc=5
+  - Snippet: Why Is Swiggy Instamart Shutting Down Operations in Around 10 Cities? Logistics Insider
+- **[India | Tier1_Editorial] [CHANNEL_SCM] [ET Retail] Vande Bharat food charges explained: Why IRCTC wants passengers to pay whether they eat or not** (2026-12-08 07:06 UTC)
+  - Link: https://retail.economictimes.indiatimes.com/news/food-entertainment/food-services/vande-bharat-food-charges-explained-why-irctc-wants-passengers-to-pay-whether-they-eat-or-not/136551497
+  - Snippet: Passengers traveling on select Vande Bharat trains will soon find that meal charges are included in their ticket prices. This initiative by Indian Railways is designed to simplify food service logistics while addressing passenger grievances. Catering will now be a requirement on 39 pairs of trains and future Vande Bharat services, with new food quality guidelines set to improve hygiene and meal offerings.
+- **[India | Tier1_Editorial] [Mint Companies] Instamart to scale back in 10 markets amid rising competition, cost pressures** (2026-12-08 15:24 UTC)
+  - Link: https://www.livemint.com/companies/news/instamart-to-scale-back-in-10-markets-amid-rising-competition-cost-pressures-11796740031399.html
+  - Snippet: Last month, Instamart let go of 340 employees from the central operations and customer support teams as part of a restructuring exercise.
+- **[India | Tier2_Trade_Startup] [Inc42] Swiggy Jumps Nearly 10% Amid Instamart’s Plans To Exit 10 Cities** (2026-12-09 05:29 UTC)
+  - Link: https://inc42.com/buzz/swiggy-jumps-nearly-10-amid-instamarts-plans-to-exit-10-cities/
+  - Snippet: Shares of foodtech major Swiggy jumped 9.9% to an intraday high of ₹193.35 on the BSE today, a day after…
+- **[India | Tier1_Editorial] [Hindu BusinessLine Companies] Swiggy Instamart plans to exit 10 smaller cities amid viability review** (2026-12-08 14:06 UTC)
+  - Link: https://www.thehindubusinessline.com/companies/swiggy-instamart-plans-to-exit-10-smaller-cities-amid-viability-review/article71791669.ece
+  - Snippet: Proposed exits follow rising operating losses, workforce cuts and a broader cost rationalisation exercise
+- **[India | Tier1_Editorial] [ET Infra & Retail Logistics] India joins 'Group of Friends for Freedom of Navigation' launched at UN** (2026-12-08 22:30 UTC)
+  - Link: https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSDIxU2tWMTQ4MlY3Nnh0dGlVQjVmUVZGdTlIYzFVU2s2d0RUbExLalM5aTRUTnU2SGZBUGk3azBzYkp3eGQzZThtNFAyY3A1NVpzakViSjJCdzVGVWhYaFNoNDEtLWp1WWVVM2g0SXdkelRzM2t5R2FUdW1oYUI2WmRtSnBhZV9iR2wzbGdmbGQycmNqM3c3c05SOXkzaVk5a1hFZmxCOUxURVNfY1VHeEFCQWlpOTVwZUc1RXZOeFJJVFd4T28xaVJyVTNJemhCYVBzMFp0NTFZQdIB3wFBVV95cUxNbkEwaDgwV29HZHlhTUJOY2hpU3RXRldrcGU1YnZ3OXd1V3NscW9sLTR4V2lDTHNUYlJKbExLalExVDFPdndnVDVNWTZBNG5QU2VhRDk0MWs5SlQ0dm9paXVBOUxqeDZ3Q1VSVTFDanRJYVNZT0hicExYdlpydDR1QXFGcm1PU3R5N2pyTUZScEk2SzlBcGEtZUZqdkVNcEN4RVhCdXhscDAyMzBUVEItYklwOUNKbWwxbDh5T25RY1htcVJrazJOLVJxOExIdjMwbVl3REJmc3V1VXZPRllJ?oc=5
+  - Snippet: India joins 'Group of Friends for Freedom of Navigation' launched at UN ET Infra
+- **[India | Tier1_Editorial] [Hindu BusinessLine Logistics] Air India receives first Airbus A350-1000 aircraft, marks India debut** (2026-12-09 04:58 UTC)
+  - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNczZmZkhPSDlEdjU5RHU4cTZ6amVIUVVPVng2blZIQTB3Q085MGlhUUNmbzZFaUtka2NmSHIyS0lITGdCcm9WaWctYnE5MW1oOGJZLThIbjNJdzFjejRnd0JlcVpkS2pfMGoyNURLMW5oYW5vdXRGcUs1OVZfUXcwTmlzSTc5RUhURnR1WlEzSjFhbmxGSEFUbEhKQURtcXh1MFk0YlpNeDNjMUdKMlMxNUdQVTZEVERuNVVEbGV1dHA0UE5pWUx5UkRNUjNhcnFYenN0VTd1UUhIQWM?oc=5
+  - Snippet: Air India receives first Airbus A350-1000 aircraft, marks India debut BusinessLine
+- **[India | Tier1_Editorial] [Hindu BusinessLine Logistics] Kerala Exporters Forum seek waiver of detention, demurrage charges at Cochin Port** (2026-12-08 10:13 UTC)
+  - Link: https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS3BNM1lfZDUyM21FaF9rek1rRDBRWXh0ckZxa1U3bXhvWl91Z3lFYXQ3Zy1WdExqWlh5WHJUZ1BSX0dyUUNxcHBFOUNQSm1WTGZxTUQwOWhHcHZRZEF1dWxxMkZDQ3B4V0ZRQzlUQkxLYWcyOF8tNFBQVlNMYXNBdlA5VDNhRVQ2d2Jtc3J0SmFVOEQ1TlNFbkVBUEpJTmVMTE9YcWtWRjFCbTNHZWU3c2hnNVNmUUFGVVNnVmp2NG1oWi1SYndZemY5Tk5hRGJTT1B4c1ZDVXlnUTVtZ1hiWnlVQk1rd1VvMTU00gHyAUFVX3lxTE5seWduTHkyek1hNFBSQXlKYTh6UC1GVlBObzA1V2Fna0x1Q3ROMFNJeldEdnE3NkRiblNBSEhUeEpJNVozQVZtRHhDb1FxWURqQlFyalJiMjJGRU1ORWtjOE1rUEFoNGtEbU9zYVE5WTdGckNfeW5lMHVjRVpneWFqbWpibkZyMVJ4T2hWdXpOTGRhYXNkMVZxaFp6OUR5djRrTXlERWNQVUFVWnJDVmZYSDgxczh5WFBDNXVQUTVhMENMdDBwTThYQjJxNHJwMXFmblRVeF9kdk1NdmJUc2hjLVYxbzB3NEJqRl9vWW1EV1Rn?oc=5
+  - Snippet: Kerala Exporters Forum seek waiver of detention, demurrage charges at Cochin Port BusinessLine
+- **[India | Tier1_Editorial] [Hindu BusinessLine Logistics] Second indigenous Diving Support Craft commissioned into Indian Navy** (2026-12-08 05:16 UTC)
+  - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNS1c0aldCUkhWdmdwWGEyNkJpR1NXVmZRMG1jckF2M1RPemRpTy1aakROUE9EbThWU2pqMnBYRGFLNkFpTFRHS1pjTGFuZEYwTk9sU2duN3gzOUF2aXRMZ1psT0hIWm9uMmZmc3gxRFpIRkwwdjczZlNUWTdpUUk2WnVBSE9fQUI5V3R3N2x4ZnhCbVB2NDg1TW5oRVZnd0lTUXhMZ0RER2pyV3E1ZUJIRXJQMllUbmhqTE5Yd21QdzVCa0lUcDhRc3hJQ2U3M1l5aWVhTUNIdVBXQ2_SAeIBQVVfeXFMUHF6ZDRLRWxJUVRDazRUNDhuUGNseXAtMVZpX19QeGR3Yk9DZGhodFp4S2lXY2g2ZmlrS1NhS0dpcVgyT3pTM2p3aF9wSGdFa1pJdXpPUGVlLXdhMHllc0gtdFQ2a3JDRjBfTTlSYWtfNksxbF9JUWJuSHRKUWVjOVNlbFZpVWJSQjJpTERiZ1ZpMXREbzhXNXFDUzdPSU1nUTNLRlM2aHhDOGFrNTROZHg2R1JBODN3N2F5eThQR0plOXo1YkNMODRORTgwbG1KQ3Q5US1wMWs0XzRMNm82ZDJNdw?oc=5
+  - Snippet: Second indigenous Diving Support Craft commissioned into Indian Navy BusinessLine
+- **[India | Tier1_Editorial] [Hindu BusinessLine Logistics] Vietnam eyes 2 million Indian visitors by 2030 amid rising air connectivity: Ambassador Trinh Minh Manh** (2026-12-08 06:27 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiiAJBVV95cUxNV2NYbEt5eHJlVkx0M1NCUGg2ZzQ2Q081S09qeTJINU9ZRE10dlo0b3pBbHJva0g2MzMwWWVXbDhZNVhYd3hJbWhsUm5iak5oNUQ2NzFhTEFWbG5jV1VEYlpZdUlhVW9sNFpvNE1ZcXVFUUFtcnliNGhUT0tPV3BHT1J3SW9xMURaZkpUOEdTZjlLN1pmR3J5YUZ5RDdDdlItTm51QVNIZjlUTDZiLTNsZzhMMlMzd3B4bTNfeEJNdVRxLV9hNHRxUWJETWRITFpRMjBUMXlqWjF3V3cyLVRxWjE2ejR3TF9sd3ZyZUN3TG5fVzFzaHBWdzVOT3h6aEpSbWlfa2pSeXPSAY8CQVVfeXFMUGpLSzRfSFpfWEpuNXltTFNsNmdxc1NOQUh5TGpWNGtBY3Btei1vTEJCdEVubHlUSDUzZjRBZllTeXNvTVJFLTk4bUdWdWlCcFVTZ282RS1xdmJ5ZUlob2M0MTA5VXFFYUpXNjl2UXp0dWZ1NDBHRnJJNEFqaGpkTVlseDh3cm9pQmt1NVpOODZrYjQycTV1dmhDc2loYVNXdkszdEtucGpUWjhpRHJPTWRSOTZHMFdIOTM3a1NSSDRnc3pUNkdxdDZLeTM1ODlXNE1ob3RjN3dtRElpbkRhS0gxdFBabDZfYXcyTFRRSmxkMGVDVG5hNnJ6WWc5ZFZRQmJWZ3h1dWdaTVl0bnRZQQ?oc=5
+  - Snippet: Vietnam eyes 2 million Indian visitors by 2030 amid rising air connectivity: Ambassador Trinh Minh Manh BusinessLine
+- **[India | Tier1_Editorial] [Hindu BusinessLine Logistics] 163 passengers arriving in Chennai from London on British Airways flight find their baggage missing** (2026-12-07 14:46 UTC)
+  - Link: https://news.google.com/rss/articles/CBMihAJBVV95cUxNVlZiUlA0aWZyZGpMekYwMjdKdHZObnhSN0hmeWFoRmdfUUJXWHNESm5ZaDR2OTVIMVpiOW1FWVptNXYzYTlBaWNxZ0VlQ2FGeThEME1la1pvdUEwRk1ld00ybllaaGM2N09ZSi03TzZiYmtFVUpxWEdpS2J3bUI1MWtRU01oNDZrMU5xV19lU3pJTkR2UVNVR283aHFmbVlzNGVwTVhHd29naGNBelFEVWtfSG9fZjhXQnkzRWVuWGxnU0Y2Tk5UbXFrV3RuZWpuNDdzWGcydkN0SGZ6aFM0cGplZk12Yy1zZHpVcGZRYXhTZE1UaFhWdklxcWROZkozaENNbtIBiwJBVV95cUxQaWxMaEVzVXRLd1g4bzEwSzhob1Rpd1Q2QURveGE1d2g2NC1HdExoWTJvUWNLU3JGcUNsdTNldjdyOEFVV3JtWXBDR1I0VXRZUWwxLVQ0cGtwVUhXem9iTnRqUU1Zb3Vfcy1uSUlacjdvVDlDNFRHRjFNNmVwSmlhaE5ub1lNck92Z3d4MnRKVHF1NjFOcWp6RGJRYmxQRGFIeHUyNWpLTGI1WFEwcy1yeVVnX1RkaW1PV1dlNVU0UEg3bWQ2WmJhUWVpOXYtLW9qU2tvNVl5VmY5QnBmWHBKMlpuMkczV0NSYVJMUXVzamFfMGdSM3JTeVktSk15Y1NXLWlxR0hWbzZ6c1k?oc=5
+  - Snippet: 163 passengers arriving in Chennai from London on British Airways flight find their baggage missing BusinessLine
+- **[India | Tier1_Editorial] [Hindu BusinessLine Logistics] Global airline industry's net profit may fall to $13.9 billion in 2027: IATA** (2026-12-08 09:54 UTC)
+  - Link: https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUldmNnZpZkdlaHhPZ1EzS2dtR2FELWM5LWhCQTRCMEVIby1PM2JkalpYLW41RkFoa1dJSTZ5d0h1Q1lSeThRdThWMjhHVG9xdVdaSUVFMEpNNzhGTHBQRnJyeHBSN2M3YzBtMkxOUWF0ZTd1UzhubjAzamQza09tT2ZyNk51Q25ZWHBFUTVSNWY1ZlhrclFMSEtQRWZQdlpZTUtKY0lBaS1UXzhtdzlCUC1ad2h1NFpXYTdyQVNNdkpmbzJPYXN5OXpTZW1maDkxcnQ3WXdPd0ltaXhrSkFWa9IB5wFBVV95cUxONnk2LTZXTG40S1pBMlh1V1NvTFJWSkUwei1YdXZndlJKdTRvWnVubUhkRW5WSUQ2X1pDdC05aXZvc2t4MjgyT0tTVTFCZmZWR3lvTlJDeTRoQ3N6b2dQMy1Ba1kwQzBtRlZ5dE94RWl1bWRwb0tjWjZhZVVQUUs4akhSMC1PVjVzOVBoMnhvUHljQU5MaGsxTXZYTG5aQkdiUmE4elRIX2F6QWc0NGFJZWs1VHNoM0g2ck5OcEFPcDYtR0hCTDk1NTNWMzgxd19jUUNjcnlRUlBYUGVUNHlPM1F5eU9YNkU?oc=5
+  - Snippet: Global airline industry's net profit may fall to $13.9 billion in 2027: IATA BusinessLine
+- **[India | Tier1_Editorial] [Hindu BusinessLine Logistics] SpiceJet board accepts auditors’ resignation over audit evidence gaps** (2026-12-07 15:32 UTC)
+  - Link: https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWXY1VVNyd2dOMmcxWTRqUWN5dXJyanpQZndXeC1pZW1Ta3YxVFBETm5YbHBlU0d4ZjBNN0tqeXcyYWxha1dZOW1pQWJUc1NZQXIxMHJwS0Z6dmprcEgycnJ3S2ZuR0M5R1B0eHkwbXRNdXhldG5tbFM1ODBwdzVzaWpqbFVjMUNJOGFHR1B6RUYzR2VPakxPT2tNaUItTmJ4ZmU5Z3lwYlRpUi1qZzNTNzVHazhhT1hiS3JETnFFUU04SDBMZmtheEZlODRCR0lSa3ROYk1oTFNacEHSAeIBQVVfeXFMT2EycmF3TS1GOFRiYTV3UUlRWHNGVjRObWZFN2wwaEtNS01iVVRrY3E3alhDajFBNTIwWHA4MVdHMldobVd0Mno3V2M5Z195S2hWbk5XX3BXXzVvV1EzT2I5LV9zaEUxLUl6aDM5V1NFZ1JNUS1uS0VtRFpHeXJyM2dtMFlnUHdZSHBKVnpTZTh6RFdJWHJXS1hUWElXTUhxblBBSWl0bVV5aTdTNE9SNVV4Z2t2MG80VjYyV3FxRmxfVUI0RDAwakk3SkY2WmdvTGNlcWpWTmNtb3N5eUsxZkd6QQ?oc=5
+  - Snippet: SpiceJet board accepts auditors’ resignation over audit evidence gaps BusinessLine
+- **[India | Tier1_Editorial] [ET Infra & Retail Logistics] Fashion+supply+chain** (2026-12-07 07:20 UTC)
+  - Link: https://news.google.com/rss/articles/CBMid0FVX3lxTE1vcDFzYzFjZW1iaGU4WWtVaXJUN2pPeDZaSWpIYm10U3pDUFYyZzJ5dHUzYWtMRFZNbFNLWUczelJubXVOZTFLbjBfc243anFOdFJORUVVZmxvLVhwb3VpQlNiZkVtZkF0eU1YaE5VUXhyek9OT0RN?oc=5
+  - Snippet: Fashion+supply+chain ET Retail
+- **[India | Tier1_Editorial] [Hindu BusinessLine Logistics] Air India appoints Balagopal Kunduvara as Group CFO** (2026-12-07 09:21 UTC)
+  - Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxPRUZJQmZ3ODgwWmVJa0x6el9DQndwMVB1Zjc2V0ctMHpMQmdKRG1jS0ZjZFh4Z0dUblBNbS1lUGc4TXFlTFJMN0pSc1JETW5XeWszMmh6YVFPWDVUbU80UHAxTnZBSUZmRkdvQnFNLVh4RFhwZHNWdENCYkNJcjlSRmFCQzVsQ2NuWnQ2T0xEVFFBVkE1Q2dpdi1wTFlXNk15amdpSzkwSjFDZmltZzR4bFJ6MmgxMEhsUWFoZjVrOUp2QUdR0gHLAUFVX3lxTE1OU2RkaDhzNFpHeHZ3VzVzMGZzX01WSXg1aXhWX09sNlNGMUJ2RWJEWTFPSzAxUEs0SkVXVVdWazh3eTQ4WmRESG53azV3U0xVSHBzZEVTNldXM2Jxbmp5RndPbi1RTGtQME9QbUF1UVhmRGg3NWxMdWRvY2I0R29DdzFBVmRMUFRpaGcyVnNIdGlCN29welRBaGszOHRsT1p5VUdhR04zYU5SQUJHRFB1eG9ObmUtRkxjVG90SlIwZFRYY1FoWkdMZ3Br?oc=5
+  - Snippet: Air India appoints Balagopal Kunduvara as Group CFO BusinessLine
+- **[India | Tier1_Editorial] [Hindu BusinessLine Logistics] Maersk resumes India - Saudi Arabia service after three years** (2026-12-07 11:05 UTC)
+  - Link: https://news.google.com/rss/articles/CBMi3AFBVV95cUxONFAycHRmWFJsSG1OZmdKYmJzeXozNEpXX1lQREt4aDhLOUFwNEVERXEzVXl4UWE2dXRVSGpMUjE2a3M4SDQ0MUV4QmdQSU9uNW1iY0pTNlBYeTRubnpDOFBiRGtDOGxHN3prUl8zYnJUcDFGY2xtX09YWGQwMUlXZGYtX08zOUZDOGN2VG5TdURXVklPVENPSGk2OXlNQnFhZWZqN2E2eTJJUUdUbUtwQWlDcmhacG1XS29ORHBHVmZmSlp6SF9TMGhRT240WG11U0VWbFVRYjNEbVFT0gHjAUFVX3lxTE9zRjRTVzFWdWE1aFFZY1YzV3U0YkxKSmppTXRrcEdsYmhjSGF1SkdHX1RpNU1vY3lZejVYTHZrQ1pDVmU4NUUyMnFRQU5hMmNIek95R2w0NDRqbWRQYkZ2Q1BJaE5fX3pFR0l2MFJFWFdiU3BhNnZGSnU1b2hpVUt3aHllSkkxcy1wNUFKVnlqN0pGZnVYY2h3RElpTEtQZDhXSjQ3VVdzSnNwcjBubE15S3g0dldvYldGV28xRUREa1N4R21FVV9vN1gyN19HSWtfRkg3YkoybzdiWmlpYUhRWHgw?oc=5
+  - Snippet: Maersk resumes India - Saudi Arabia service after three years BusinessLine
+- **[Global | Tier2_Trade_Startup] [CHANNEL_SCM] [TECH_IMPL] [FreightWaves] Transfix adds AI tool that turns emailed tenders into shipment drafts for brokers** (2026-12-08 21:08 UTC)
+  - Link: https://www.freightwaves.com/news/transfix-adds-ai-tool-that-turns-emailed-tenders-into-shipment-drafts-for-brokers
+  - Snippet: Transfix has launched Smart Build, an artificial intelligence tool that converts incoming freight tenders into prefilled shipment drafts, aiming to reduce manual data entry for freight brokers. The New York-based freight tech company announced Tuesday, Dec. 1, that Smart Build is now available within its Transfix Transportation Management System (TMS). How Smart Build works Smart […] The post Transfix adds AI tool that turns emailed tenders in...
+- **[Global | Tier2_Trade_Startup] [MARKETING_PRICING] [PRODUCT_WHITESPACE] [FreightWaves] Wabtec launches Forgeworks, targets customers as co-investors in rail innovation platform** (2026-12-08 18:06 UTC)
+  - Link: https://www.freightwaves.com/news/wabtec-launches-forgeworks-targets-customers-as-co-investors-in-rail-innovation-platform
+  - Snippet: Wabtec's new Forgeworks brand pairs its Advanced Technology Group with customers who co-invest in new products. The post Wabtec launches Forgeworks, targets customers as co-investors in rail innovation platform appeared first on FreightWaves .
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [Retail Dive] Gen Z, millennials turn to AI shopping to lower holiday stress** (2026-12-08 16:18 UTC)
+  - Link: https://www.retaildive.com/news/gen-z-millennials-ai-shopping-lower-holiday-stress/876335/
+  - Snippet: Around 40% of both generations are willing to let the technology handle all of their gift buying to avoid the stress of the seasonal gift hunt.
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [Retail Dive] AI agents obscure advertisers’ view into customer journey data** (2026-12-08 14:55 UTC)
+  - Link: https://www.retaildive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data/876402/
+  - Snippet: The window into sales data has been resilient, but everything between first interaction and conversion is growing murkier, the IAB found.
+- **[Global | Tier2_Trade_Startup] [MA_CAPITAL] [Retail Dive] Shoppers have kept debt in check. Will the holidays break that?** (2026-12-08 12:00 UTC)
+  - Link: https://www.retaildive.com/news/us-consumers-debt-credit-holiday-season-bnpl/876206/
+  - Snippet: Many consumers were intentional with credit cards and BNPL this year, but the rising cost of essentials is putting pressure on budgets.
+- **[Global | Tier2_Trade_Startup] [MA_CAPITAL] [Retail Dive] FullBeauty pushes for Destination XL merger** (2026-12-07 17:06 UTC)
+  - Link: https://www.retaildive.com/news/fullbeauty-pushes-destination-xl-merger/876518/
+  - Snippet: FullBeauty, which owns brands like Eloquii and Cuup, is urging shareholders to back the deal. DXL will hold a special meeting regarding the matter on Dec. 21.
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [FreightWaves] Protection Means More Than Stopping Theft** (2026-12-08 18:33 UTC)
+  - Link: https://www.freightwaves.com/news/protection-means-more-than-stopping-theft
+  - Snippet: Fleet cameras have long been sold on safety, but the risks fleets face reach well beyond the road. Lytx’s Brendon Hill explains why protection is an umbrella, and why AI is what makes visibility protective The post Protection Means More Than Stopping Theft appeared first on FreightWaves .
+- **[Global | Tier2_Trade_Startup] [MARKETING_PRICING] [FreightWaves] SONAR Pricing Power Index Rises to 79 as Rail Volume Surges** (2026-12-08 19:51 UTC)
+  - Link: https://www.freightwaves.com/news/sonar-pricing-power-index-rises-to-79-as-rail-volume-surges
+  - Snippet: Rail volume climbed to 37,058 loaded containers, its second-highest reading in its history and within 0.2% of the all-time daily high of 37,117 set on November 25. The spot-to-contract spread narrowed to near breakeven, and spot rates climbed to their highest level since early July. Accepted truckload volume bounced back sharply from last week’s holiday-distorted […] The post SONAR Pricing Power Index Rises to 79 as Rail Volume Surges appeared...
+- **[Global | Tier1_Editorial] [PAYWALLED] [Bloomberg] Container Shipping Windfall Year Set to Give Way to Vessel Glut** (2026-12-09 02:00 UTC)
+  - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxPRk5DdEJLZmdQUmFiSVRJNVc4R1pPVG9CdktoWE9wNE5TTk4tVzdpbzYxMF9qVHh0SW9mVVY0eER3N01vQUo4bHlGSG05MGtlZDMzTWZycl9DajFnbV9MX29wWjNMVGVQTmVlSTQyS3J3VEdka0Y0dkpabUttSzlyN2pqb0JpNGFzR0RvWkI5STVfcEZOMW1weVZjVHdkemxtM0sxTDdyZ25JajNkekhTaEtEUms?oc=5
+  - Snippet: Container Shipping Windfall Year Set to Give Way to Vessel Glut Bloomberg
+- **[Global | Tier2_Trade_Startup] [CHANNEL_SCM] [Supply Chain Dive] Mars inks California solar deal to cut supply chain emissions** (2026-12-07 14:57 UTC)
+  - Link: https://www.supplychaindive.com/news/mars-inks-california-solar-deal-to-cut-supply-chain-emissions/876482/
+  - Snippet: The Snickers maker is backing two solar projects totaling 203 MW through an agreement with renewable energy developer Terra-Gen to help cut its supply chain emissions.
+- **[Global | Tier2_Trade_Startup] [MARKETING_PRICING] [Supply Chain Dive] Amazon Shipping to raise rates, surcharges in 2027** (2026-12-08 14:28 UTC)
+  - Link: https://www.supplychaindive.com/news/amazon-shipping-to-raise-rates-surcharges-in-2027/876583/
+  - Snippet: The parcel carrier's upcoming cost increases will land Jan. 5 and feature some similarities to planned hikes from FedEx and UPS, according to pricing experts.
+- **[Global | Tier2_Trade_Startup] [CHANNEL_SCM] [Supply Chain Dive] NMFTA evaluates potential mixed-freight rule update** (2026-12-08 15:14 UTC)
+  - Link: https://www.supplychaindive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876542/
+  - Snippet: The association rejected previous dockets following industry feedback, but another review could prompt a decision this December.
+- **[Global | Tier2_Trade_Startup] [CHANNEL_SCM] [Supply Chain Dive] 5 trends shaping today’s restaurant supply chains** (2026-12-08 15:00 UTC)
+  - Link: https://www.supplychaindive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876373/
+  - Snippet: As freight costs rise and consumer demand changes, restaurant supply chain leaders are prioritizing supplier relationships and collaboration, among other strategies.
+- **[Global | Tier2_Trade_Startup] [CHANNEL_SCM] [FoodNavigator Asia] China’s grip on food ingredient supply: How vulnerable is Europe?** (2026-12-08 16:15 UTC)
+  - Link: https://www.foodnavigator.com/Article/2026/12/08/eu-china-trade-tension-exposes-ingredient-risks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS
+  - Snippet: Europe's food industry is heavily reliant on Chinese ingredient supplies, leaving manufacturers exposed as EU-China trade tensions escalate and supply chain risks grow
+- **[Global | Tier2_Trade_Startup] [OPS_TURNAROUND] [Retail Dive] Best Buy’s new music, collectibles shops expand experiential strategy** (2026-12-08 17:23 UTC)
+  - Link: https://www.retaildive.com/news/best-buy-new-music-collectibles-shops-expand-experiential-strategy/876685/
+  - Snippet: The retailer — focused on elevating experience under CEO Jason Bonfig — is growing its efforts in trading cards with a WeTheHobby partnership.
+- **[Global | Tier2_Trade_Startup] [MARKETING_PRICING] [Retail Dive] Famous Footwear to close 50 stores by the end of the year** (2026-12-08 17:11 UTC)
+  - Link: https://www.retaildive.com/news/famous-footwear-to-close-50-stores-caleres-q3/876680/
+  - Snippet: Parent company Caleres has been working with an external partner to improve the brand’s financial performance, executives said on an earnings call.
+- **[Global | Tier2_Trade_Startup] [CHANNEL_SCM] [Supply Chain Dive] Earlier Lunar New Year could squeeze supply chains in Q1** (2026-12-07 14:29 UTC)
+  - Link: https://www.supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/
+  - Snippet: A compressed production and shipping timeline may drive shippers to compete for capacity before the Year of the Fire Goat, experts told Supply Chain Dive.
+- **[Global | Tier2_Trade_Startup] [Supply Chain Dive] How goods-to-person automation helps distributors increase throughput without adding space** (2026-12-07 10:00 UTC)
+  - Link: https://www.supplychaindive.com/spons/how-goods-to-person-automation-helps-distributors-increase-throughput-witho/876017/
+  - Snippet: How distributors are boosting throughput, ergonomics and labor efficiency in existing facilities.
+- **[Global | Tier2_Trade_Startup] [FreightWaves] Record November as Port of Savannah container throughput jumps 13.6%** (2026-12-08 18:00 UTC)
+  - Link: https://www.freightwaves.com/news/record-november-as-port-of-savannah-container-throughput-jumps-13-6
+  - Snippet: The Port of Savannah handled record container volume in November as Georgia Ports advances major terminal and infrastructure projects. The post Record November as Port of Savannah container throughput jumps 13.6% appeared first on FreightWaves .
+- **[Global | Tier1_Editorial] [Reuters Business] Oil prices inch up amid shipping risks, even as US crude stocks rise** (2026-12-09 04:36 UTC)
+  - Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5
+  - Snippet: Oil prices inch up amid shipping risks, even as US crude stocks rise Reuters
+- **[Global | Tier2_Trade_Startup] [FreightWaves] Port Watchmen, Driverless Trucks, and the Economics of Labor Supply** (2026-12-08 18:39 UTC)
+  - Link: https://www.freightwaves.com/news/port-watchmen-driverless-trucks-and-the-economics-of-labor-supply
+  - Snippet: In late October 2026, roughly 250 security guards — “watchmen,” in the union’s own term — at six marine terminals across the Ports of Los Angeles and Long Beach authorized a strike. FreightWaves reported that the watchmen, members of Local 26 of the International Longshore and Warehouse Union (ILWU), had been working under a series […] The post Port Watchmen, Driverless Trucks, and the Economics of Labor Supply appeared first on FreightWaves .
+- **[Global | Tier2_Trade_Startup] [Supply Chain Dive] The Children’s Place closing Alabama distribution center amid bankruptcy** (2026-12-07 11:57 UTC)
+  - Link: https://www.supplychaindive.com/news/the-childrens-place-closing-alabama-distribution-center-amid-bankruptcy/876447/
+  - Snippet: Nearly 600 workers will be affected by the closure, which is slated to occur in January, as the retailer explores a sale.
+- **[Global | Tier2_Trade_Startup] [Retail Dive] Lululemon plots footwear exit as revenue plummets 9%** (2026-12-08 21:38 UTC)
+  - Link: https://www.retaildive.com/news/lululemon-exits-footwear-q3-sales-plummet/876752/
+  - Snippet: The activewear retailer slashed its outlook for the year and now expects revenue to fall as much 17% in the critical holiday quarter.
+- **[Global | Tier2_Trade_Startup] [Retail Dive] DSW stumbles as consumers drag their feet** (2026-12-08 17:32 UTC)
+  - Link: https://www.retaildive.com/news/dsw-footwear-sales-stumble-consumers-drag-feet-Q3/876673/
+  - Snippet: At the shoe retailer, a warm autumn cut into normally robust Q3 boot sales, while cautious discretionary spending undermined footwear in general.
+- **[Global | Tier2_Trade_Startup] [Supply Chain Dive] Dollar General’s SKU cuts hit 1,600** (2026-12-08 17:26 UTC)
+  - Link: https://www.supplychaindive.com/news/dollar-generals-sku-cuts-hit-1600/876543/
+  - Snippet: The retailer continues its efforts to slash inventory levels and has begun store-specific initiatives to further cut its assortment.
+- **[Global | Tier2_Trade_Startup] [Supply Chain Dive] FedEx to scale freighter capacity amid MD-11 phase out** (2026-12-08 12:06 UTC)
+  - Link: https://www.supplychaindive.com/news/fedex-to-scale-freighter-capacity-amid-md-11-phase-out/876462/
+  - Snippet: The carrier will acquire 16 Boeing 777F aircraft to support expedited delivery operations, with some aircraft scheduled to be delivered through 2029.
+- **[Global | Tier2_Trade_Startup] [Supply Chain Dive] USPS projects more package shipping revenue in FY27, but a bigger net loss** (2026-12-07 14:23 UTC)
+  - Link: https://www.supplychaindive.com/news/usps-projects-more-package-shipping-revenue-in-fy27-but-a-bigger-net-loss/876276/
+  - Snippet: The agency expects the bulk of its revenue growth will come from package deliveries as it rolls out more price hikes.
+- **[Global | Tier2_Trade_Startup] [FreightWaves] Air cargo executive de Bruijn resurfaces at ATSG** (2026-12-08 21:35 UTC)
+  - Link: https://www.freightwaves.com/news/air-cargo-executive-de-bruijn-resurfaces-at-atsg
+  - Snippet: Air Transport Services Group has named Kirsten de Bruijn to lead commercial strategy. She has experience at several major cargo carriers, but her stint at WestJet didn’t end in success. The post Air cargo executive de Bruijn resurfaces at ATSG appeared first on FreightWaves .
+- **[Global | Tier2_Trade_Startup] [FreightWaves] Asia-West Coast container rates higher on capacity squeeze ahead of Lunar New Year rush** (2026-12-08 18:54 UTC)
+  - Link: https://www.freightwaves.com/news/asia-west-coast-container-rates-higher-on-capacity-squeeze-ahead-of-lunar-new-year-rush
+  - Snippet: Trans-Pacific container prices retreat but remain high for the year ahead of expected early Lunar New Year demand. The post Asia-West Coast container rates higher on capacity squeeze ahead of Lunar New Year rush appeared first on FreightWaves .
+- **[Global | Tier2_Trade_Startup] [FreightWaves] DoorDash and Wing to bring drone delivery to 7 additional cities** (2026-12-08 18:46 UTC)
+  - Link: https://www.freightwaves.com/news/doordash-and-wing-to-bring-drone-delivery-to-7-additional-cities
+  - Snippet: DoorDash is layering drone service onto its existing delivery infrastructure and plans to expand its reach through a bigger partnership with Wing. The post DoorDash and Wing to bring drone delivery to 7 additional cities appeared first on FreightWaves .
+- **[Global | Tier2_Trade_Startup] [Retail Dive] Black Friday and Cyber Monday apparel spending driven by deep discounts** (2026-12-07 18:40 UTC)
+  - Link: https://www.retaildive.com/news/black-friday-cyber-monday-apparel-retailers-deep-discounting-drives-sales/876491/
+  - Snippet: A slow fall season created excess inventory heading into the four-day shopping period, which led to incremental discounts despite an overall year-over-year retail sales increase.
+- **[Global | Tier2_Trade_Startup] [Retail Dive] All Children’s Place stores to close despite $31M bid** (2026-12-07 17:09 UTC)
+  - Link: https://www.retaildive.com/news/childrens-place-stores-close-despite-bankruptcy-bid/876541/
+  - Snippet: As part of the retailer’s bankruptcy, its largest shareholder has offered cash for its intellectual property but not its operations.
+- **[Global | Tier2_Trade_Startup] [FreightWaves] FMCA rejects HOS request, decision awaits on PAMT ask** (2026-12-08 22:32 UTC)
+  - Link: https://www.freightwaves.com/news/fmca-rejects-hos-request-decision-awaits-on-pamt-ask
+  - Snippet: One carrier has been denied a request for an exemption from the Federal Motor Carrier Safety Administration (FMCSA) on an Hours of Service-related petition, while another on issues of training drivers for their CDL recently had its comment period closed. The November 27 denial was to Lone Star Haz Mat Response. It requested an exemption […] The post FMCA rejects HOS request, decision awaits on PAMT ask appeared first on FreightWaves .
+
+## Product News (Product) — 68 items
+
+- **[India | Tier1_Official] [OFFICIAL] [POLICY_REGULATION] [OPS_TURNAROUND] [PIB India Policy] PLI-MD 2.0 Boosts Domestic Medical Device Manufacturing through Flexible Investment and Eligibility Norms** (2026-12-08 11:35 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE54b21pTlNSTEZCWkZNU0NrSkpIZHlCMmo1aVZfcjZjYk43V3BzdllVRVdOZDRhVTBUR0JLUUdpTGVZWlpkWnVSUEJRa184M1lWT2ZQNkk1dWNvczdPUExWdmhQZTNXQzJTRUdrRGRTekxQeWpoUnBPRF9n?oc=5
+  - Snippet: PLI-MD 2.0 Boosts Domestic Medical Device Manufacturing through Flexible Investment and Eligibility Norms www.pib.gov.in
+- **[India | Tier1_Official] [OFFICIAL] [PRODUCT_WHITESPACE] [POLICY_REGULATION] [PIB India Policy] Union Health Minister Shri Jagat Prakash Nadda launches ‘Swasthya Sangam’ digital system for registration of Allied and Healthcare Professionals** (2026-12-07 11:27 UTC)
+  - Link: https://news.google.com/rss/articles/CBMifEFVX3lxTFBzSEF5MnFrenpqTmItUXF1SENaVFg3MGhzWUtqQXQ2LXZLY0FLcmZSVVVLTmttNHJYREQ4elFYY2NzUlhoYm1tbVJjVDhsSHRoMmxNMHFuRU43U3B1c2s4X3A4emI3T2VzSUdwZTlWOGMyNjJKcGw0X1RLTVM?oc=5
+  - Snippet: Union Health Minister Shri Jagat Prakash Nadda launches ‘Swasthya Sangam’ digital system for registration of Allied and Healthcare Professionals www.pib.gov.in
+- **[India | Tier2_Trade_Startup] [MARKETING_PRICING] [PRODUCT_WHITESPACE] [TECH_IMPL] [Entrackr] Emergent launches AI agents for video creation and social media management** (2026-12-09 05:29 UTC)
+  - Link: https://entrackr.com/snippets/emergent-launches-ai-agents-for-video-creation-and-social-media-management-12879319
+  - Snippet: Bengaluru-based AI startup Emergent has launched two AI agents to help small and medium businesses create video advertisements and manage their social media accounts. The new products include Video Agent and Social Media Manager. Video Agent converts text prompts into video advertisements through an integrated workflow covering scripting, visual development and video production. Users can choose from over 300 templates, upload brand assets and...
+- **[India | Tier2_Trade_Startup] [PRODUCT_WHITESPACE] [POLICY_REGULATION] [Entrackr] Venture Catalysts launches Rs 300 Cr fund, enters listed equities** (2026-12-08 07:36 UTC)
+  - Link: https://entrackr.com/snippets/venture-catalysts-launches-rs-300-cr-fund-enters-listed-equities-12876440
+  - Snippet: Venture Catalysts has launched Ashv Holdings, a SEBI-registered Category III Alternative Investment Fund (AIF), in partnership with investor Hem Shah and InVed Research. The fund is targeting an initial corpus of Rs 300 crore and will invest in listed small and micro-cap companies. The launch marks Venture Catalysts' entry into listed equities after a decade of investing in private markets. Ashv Holdings is the group's sixth fund and will buil...
+- **[India | Tier2_Trade_Startup] [OPS_TURNAROUND] [Entrackr] EarthEn Energy raises $4.2 Mn in seed round led by Transition VC** (2026-12-08 14:52 UTC)
+  - Link: https://entrackr.com/snippets/earthen-energy-raises-42-mn-in-seed-round-led-by-transition-vc-12878137
+  - Snippet: Energy storage startup EarthEn Energy has raised $4.2 million in a seed funding round led by Transition VC, with participation from industrial families and family offices. The company will use the fresh capital to accelerate commercial deployments, advance its product portfolio and expand manufacturing operations in India and overseas markets, it said in a press release. Founded in 2021 by Manas Pathak and Palash Panja, EarthEn develops therma...
+- **[India | Tier2_Trade_Startup] [PRODUCT_WHITESPACE] [Entrackr] Peak XV launches Future Founders Fellowship for student entrepreneurs** (2026-12-08 04:27 UTC)
+  - Link: https://entrackr.com/snippets/peak-xv-launches-future-founders-fellowship-for-student-entrepreneurs-12875696
+  - Snippet: Peak XV Partners has launched the Future Founders Fellowship, an eight-week programme aimed at identifying and supporting students interested in building startups. The inaugural cohort includes 12 students selected from hundreds of applicants across six institutions: IIT Delhi, IIT Bombay, IIT Madras, IIT Kanpur, IIT Kharagpur and BITS Pilani. The programme is open to students in their second to fourth year of college. As part of the fellowshi...
+- **[India | Tier2_Trade_Startup] [OPS_TURNAROUND] [Entrackr] OG Capital leads Rs 10 Cr seed round in Craev Foods** (2026-12-08 05:50 UTC)
+  - Link: https://entrackr.com/snippets/og-capital-leads-rs-10-cr-seed-round-in-craev-foods-12875965
+  - Snippet: Bengaluru-based bakery innovation and manufacturing startup Craev Foods has raised Rs 10 crore in a seed funding round led by Ortella Global Capital (OG Capital). The fresh funds will be used to expand manufacturing capacity, strengthen R&D, scale sales operations and introduce automation across key product lines, Craev said in a press release. Founded in 2025 by Rakesh Chandrashekar, Chinmaya Muralidhar and Nivedan K N, Craev operates as a B2...
+- **[India | Tier2_Trade_Startup] [PRODUCT_WHITESPACE] [Entrackr] India Accelerator launches Guwahati hub, announces Rs 100 Cr investment** (2026-12-08 08:55 UTC)
+  - Link: https://entrackr.com/snippets/india-accelerator-launches-guwahati-hub-announces-rs-100-cr-investment-12876703
+  - Snippet: India Accelerator (IA), a fund-led startup acceleration platform, has launched a hub in Guwahati to support entrepreneurs across the Northeast. Alongside the launch, it has announced a Rs 100 crore investment pool in partnership with Startup Assam to back startups from the region. The investment pool will be deployed through Finvolve, India Accelerator's venture capital arm, and aims to improve access to institutional capital, mentorship and b...
+- **[India | Tier2_Trade_Startup] [OPS_TURNAROUND] [Entrackr] Former OfBusiness co-founder Nitin Jain joins Nurture Aerospace as co-founder** (2026-12-08 09:44 UTC)
+  - Link: https://entrackr.com/snippets/ofbusiness-co-founder-nitin-jain-joins-nurture-aerospace-as-co-founder-12876937
+  - Snippet: Nitin Jain, former co-founder of OfBusiness and Oxyzo, has joined Indian defence and aerospace company Nurture Aerospace as co-founder. Jain, who was previously associated with the company as a strategic advisor and investor, will oversee operations, strategy and fundraising. In his new role, Jain will focus on expanding the company's manufacturing capabilities and scaling its unmanned ground vehicles (UGVs) and unmanned aerial vehicles (UAVs)...
+- **[India | Tier2_Trade_Startup] [TECH_IMPL] [YourStory] AI applications are opening new doors. Is security ready for what's inside?** (2026-12-08 08:24 UTC)
+  - Link: https://yourstory.com/2026/12/ai-applications-opening-new-doors-is-security-ready-whats-inside
+  - Snippet: There is a lot of AI in your applications. Join Shilpa Raghunathan of Wiz in a webinar to learn how to spot the risks hiding in your stack, trace the attack paths, and stop threats at runtime.
+- **[India | Tier2_Trade_Startup] [TECH_IMPL] [Inc42] Indian Startups Chasing Enterprise AI Gold** (2026-12-09 05:30 UTC)
+  - Link: https://inc42.com/features/indian-startups-chasing-enterprise-ai-gold/
+  - Snippet: For years, India’s consumer internet companies were customers of enterprise software vendors. Now, with AI, some are striking gold in…
+- **[India | Tier2_Trade_Startup] [PRODUCT_WHITESPACE] [Inc42] The Mega Funding Feast, 2026’s New Fund Launches & More** (2026-12-09 02:30 UTC)
+  - Link: https://inc42.com/buzz/the-mega-funding-feast-2026s-new-fund-launches-more/
+  - Snippet: Return Of The Big Cheques Mega deals are lighting up the Indian startup ecosystem. slice and Navi raised $100 Mn…
+- **[India | Tier2_Trade_Startup] [PRODUCT_WHITESPACE] [Inc42] Ladakh Launches ₹100 Cr Startup Fund To Support Local Entrepreneurship Ecosystem** (2026-12-08 12:11 UTC)
+  - Link: https://inc42.com/buzz/ladakh-launches-%e2%82%b9100-cr-startup-fund-to-support-local-entrepreneurship-ecosystem/
+  - Snippet: The Ladakh administration has launched a new startup policy with a proposed ₹100 Cr fund to support early-stage entrepreneurs and…
+- **[India | Tier2_Trade_Startup] [YourStory] 5 lessons to learn from Jatin Varma’s book Can Do Better** (2026-12-08 12:00 UTC)
+  - Link: https://yourstory.com/2026/12/5-lessons-to-learn-from-jatin-varmas-book-can-do-better
+  - Snippet: Comic Con India founder Jatin Varma’s debut book, Can Do Better, explores five lessons on success, failure, ambition and embracing an ordinary life.
+- **[India | Tier2_Trade_Startup] [YourStory] Circulate Capital to invest $31M in Sree Sumangala Metals** (2026-12-08 08:46 UTC)
+  - Link: https://yourstory.com/2026/12/circulate-capital-to-invest-usd-31m-in-sree-sumangala-metals
+  - Snippet: Chennai-based Sree Sumangala will use the funds to strengthen its scrap metal processing capacity and expand domestic scrap collection networks across India.
+- **[India | Tier2_Trade_Startup] [YourStory] IIT Bombay E-Summit 2026: Big startup ideas, investors and opportunities** (2026-12-08 10:12 UTC)
+  - Link: https://yourstory.com/2026/12/iit-bombay-e-summit-2026-big-startup-ideas-investors-and-opportunities
+  - Snippet: IIT Bombay’s E-Cell will host E-Summit 2026 on December 12 and 13, bringing together entrepreneurs, investors and students for startup pitches, funding opportunities, workshops and networking.
+- **[India | Tier2_Trade_Startup] [YourStory] Startup news and updates: Daily roundup (December 8, 2026)** (2026-12-08 11:20 UTC)
+  - Link: https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-8-2026
+  - Snippet: YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Tuesday, December 8, 2026.
+- **[India | Tier2_Trade_Startup] [YourStory] Sachin Bansal-backed Navi raises additional $100M from Elevation Capital, Prosus** (2026-12-08 07:12 UTC)
+  - Link: https://yourstory.com/2026/12/navi-raises-additional-usd-100m-from-elevation-capital-prosus
+  - Snippet: The round comes after the initial investment of $100 million in August, Navi's first institutional capital raise.
+- **[India | Tier2_Trade_Startup] [YourStory] 8 Indian authors whose books deserve international recognition** (2026-12-08 11:15 UTC)
+  - Link: https://yourstory.com/2026/12/8-indian-authors-whose-books-deserve-international-recognition
+  - Snippet: Discover eight Indian authors whose remarkable books explore identity, culture, history and society and deserve wider international recognition.
+- **[India | Tier1_Editorial] [Hindu BusinessLine Companies] Mamaearth rolls out anti-smog trucks across Gurugram** (2026-12-08 13:04 UTC)
+  - Link: https://www.thehindubusinessline.com/companies/mamaearth-rolls-out-anti-smog-trucks-across-gurugram/article71791292.ece
+  - Snippet: The 11-day deployment covers 10 zones, travels over 1,000 km, and serves six schools, six hospitals, and more than 15 major corporate sites
+- **[India | Tier2_Trade_Startup] [Inc42] Confirmtkt Cofounders Exit ixigo As Company Unifies Bus, Train Businesses** (2026-12-08 15:18 UTC)
+  - Link: https://inc42.com/buzz/confirmtkt-cofounders-exit-ixigo-as-company-unifies-bus-train-businesses/
+  - Snippet: Travel tech company ixigo is set to undergo a leadership reshuffle, with ConfirmTkt cofounders Dinesh Kumar Kotha and Sripad Vaidya…
+- **[India | Tier2_Trade_Startup] [Inc42] Eternal CFO Calls Food Delivery Growth A Subsidy-Fuelled ‘Sugar Rush’** (2026-12-08 13:48 UTC)
+  - Link: https://inc42.com/buzz/eternal-cfo-calls-food-delivery-growth-a-subsidy-fuelled-sugar-rush/
+  - Snippet: Zomato parent Eternal CFO Akshant Goyal has questioned the sustainability of the recent acceleration in India’s food delivery market, describing…
+- **[India | Tier2_Trade_Startup] [Inc42] Apple Outage Hits App Store, Music, TV In India And Other Countries** (2026-12-09 05:48 UTC)
+  - Link: https://inc42.com/buzz/apple-outage-hits-app-store-music-tv-in-india-and-other-countries/
+  - Snippet: Apple’s App Store, Apple Music, Apple TV, iTunes Store, and Podcasts faced disruptions today, affecting users across multiple countries, including…
+- **[India | Tier2_Trade_Startup] [Inc42] EarthEn Raises $4.2 Mn Seed Funding To Scale Thermal Energy Storage Solutions** (2026-12-09 04:53 UTC)
+  - Link: https://inc42.com/buzz/earthen-raises-4-2-mn-seed-funding-to-scale-thermal-energy-storage-solutions/
+  - Snippet: Thermal energy storage startup EarthEn Energy has raised $4.2 Mn (about ₹38.87 Cr) in a seed funding round led by…
+- **[India | Tier2_Trade_Startup] [Inc42] Warmup Ventures Partially Exits Boba Bhai With 6.3X Return** (2026-12-08 10:01 UTC)
+  - Link: https://inc42.com/buzz/warmup-ventures-partially-exits-boba-bhai-with-6-3x-return/
+  - Snippet: Early stage investor Warmup Ventures partially exited QSR chain Boba Bhai, generating a 6.3X return on the investment sold. The…
+- **[India | Tier2_Trade_Startup] [Entrackr] Mela Ventures raises Rs 440 Cr in first close of second fund, targets Rs 1,000 Cr corpus** (2026-12-08 04:49 UTC)
+  - Link: https://entrackr.com/snippets/mela-ventures-raises-rs-440-cr-in-first-close-of-second-fund-targets-rs-1000-cr-corpus-12875768
+  - Snippet: Mela Ventures, an operator-led early-stage venture capital firm, has raised Rs 440 crore in the first close of its second fund, MV Core Tech Fund II, against a target corpus of Rs 1,000 crore. The fund has secured signed commitments worth Rs 523 crore so far, subject to milestones. The target corpus is nearly three times the size of its maiden fund, while the first close is around 1.5 times larger than Fund I. Mela Ventures will continue to fo...
+- **[India | Tier2_Trade_Startup] [Inc42] Info Edge Ventures’ Partner Kitty Agarwal Joins Shark Tank India Season 6 As A Judge** (2026-12-08 11:08 UTC)
+  - Link: https://inc42.com/buzz/info-edge-ventures-partner-kitty-agarwal-joins-shark-tank-india-season-6-as-a-judge/
+  - Snippet: Kitty Agarwal, a partner at Info Edge Ventures, is set to join the sixth season of Shark Tank India as…
+- **[India | Tier2_Trade_Startup] [Inc42] Venture Catalysts Enters Listed Equities Space With Launch Of ₹300 Cr Fund** (2026-12-08 11:56 UTC)
+  - Link: https://inc42.com/buzz/venture-catalysts-enters-listed-equities-space-with-launch-of-%e2%82%b9300-cr-fund/
+  - Snippet: VC firm Venture Catalysts has forayed into listed equities with the launch of Ashv Holdings, a SEB I-registered Cat III…
+- **[Global | Tier2_Trade_Startup] [PRODUCT_WHITESPACE] [TECH_IMPL] [TechCrunch] Nori launches an AI agent to help families manage their everyday lives** (2026-12-08 16:00 UTC)
+  - Link: https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/
+  - Snippet: SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.
+- **[Global | Tier2_Trade_Startup] [POLICY_REGULATION] [TECH_IMPL] [TechCrunch] Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers** (2026-12-08 23:06 UTC)
+  - Link: https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/
+  - Snippet: Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.
+- **[Global | Tier2_Trade_Startup] [PRODUCT_WHITESPACE] [TECH_IMPL] [TechCrunch] Canva launches Cora, a new AI assistant, after layoffs and slowing growth** (2026-12-08 18:00 UTC)
+  - Link: https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/
+  - Snippet: Canva is hoping to attract more users with its Cora assistant after growth slowdown
+- **[Global | Tier2_Trade_Startup] [PRODUCT_WHITESPACE] [TECH_IMPL] [Techmeme] Nikita Bier unveils Foil, a startup he co-founded to detect AI agents committing fraud, launching with an agent browser and an agent detection tool (Carmen Arroyo/Bloomberg)** (2026-12-09 00:25 UTC)
+  - Link: https://www.techmeme.com/261208/p62#a261208p62
+  - Snippet: Carmen Arroyo / Bloomberg : Nikita Bier unveils Foil, a startup he co-founded to detect AI agents committing fraud, launching with an agent browser and an agent detection tool — Nikita Bier, former head of product at Elon Musk's X, is building a new startup focused on detecting AI agents committing fraud.
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [TechCrunch] Quiver debuts a newsreader that uses AI to organize articles by topic** (2026-12-08 18:04 UTC)
+  - Link: https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/
+  - Snippet: Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [Product Hunt] Reflex Workflows** (2026-12-08 00:01 UTC)
+  - Link: https://www.producthunt.com/products/reflex-5
+  - Snippet: Build AI workflows into the software that runs your business Discussion | Link
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [Fast Company] Canva is relaunching its AI ambitions with a new agent named Cora** (2026-12-08 12:30 UTC)
+  - Link: https://www.fastcompany.com/91652729/canva-ai-ambitions-new-agent-cora
+  - Snippet: Canva has a new AI engine called Cora. It fully replaces Canva AI 2.0 , which was only introduced eight months ago and, at the time, was its biggest release ever. After its April launch, Canva AI’s usage tripled practically overnight, according to the company. With a user base above 250 million, Canva said the cost of delivering the experience was too high to scale, hitting their bottom line hard. They decided to halt it in August. In November...
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [TechCrunch] Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity** (2026-12-08 16:00 UTC)
+  - Link: https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/
+  - Snippet: Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [Fast Company] What is ARTEX, the AI hacking tool believed to be behind the U.K. government cyberattack?** (2026-12-08 15:59 UTC)
+  - Link: https://www.fastcompany.com/91655107/artex-cybersecurity-explained
+  - Snippet: A cyberattack that knocked some of the U.K. government’s benefits systems offline for five days is believed to have been carried out using a piece of software that didn’t exist six months ago. U.K. government insiders suspect ARTEX , a Chinese-developed AI -powered hacking tool, was behind the attack on the Department for Work and Pensions (DWP) in late November, according to The Times of London. But what is this tool that’s increasingly being...
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [Fast Company] Everyone on Instagram seems to be posing in the same sweater. Here’s what’s going on** (2026-12-08 15:15 UTC)
+  - Link: https://www.fastcompany.com/91654571/everyone-on-instagram-seems-to-be-posing-in-the-same-sweater-heres-whats-going-on
+  - Snippet: The internet’s latest holiday photo trend doesn’t require a festive backdrop, a trip to a photography studio, or even an actual sweater. Across TikTok and Instagram, social media users are turning to AI to create cozy, stylized portraits of themselves wearing oversize, brightly colored knitwear. The images have a strikingly similar aesthetic: Everything from the subject’s face to the background is rendered in black and white, with the exceptio...
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [TechCrunch] Roblox brings its AI game-creation tool Build to the US** (2026-12-08 15:41 UTC)
+  - Link: https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/
+  - Snippet: Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [Fast Company] Here’s when Mark Cuban wants ‘an intern in the loop’** (2026-12-08 13:00 UTC)
+  - Link: https://www.fastcompany.com/91655046/heres-when-mark-cuban-wants-an-intern-in-the-loop
+  - Snippet: AI agents are intended to free knowledge workers from menial tasks like sorting emails, scheduling meetings, and compiling reports. But what if delegating work to agents simply creates a new set of headaches? That’s the predicament billionaire entrepreneur Mark Cuban finds himself in, as Fortune reports . In a post on X on Sunday , Cuban described how his initial enthusiasm for AI agents has given way to a new kind of stress: “agent anxiety.” ...
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [Product Hunt] Trigger.dev: Agent observability** (2026-12-07 20:39 UTC)
+  - Link: https://www.producthunt.com/products/trigger-dev
+  - Snippet: See why your AI agent runs fail, then fix and replay them Discussion | Link
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [FoodNavigator Asia] Walmart tests 3 strategies to win more of consumers’ grocery spending** (2026-12-08 13:27 UTC)
+  - Link: https://www.foodnavigator.com/Article/2026/12/08/walmart-seeks-to-grow-its-grocery-market-share/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS
+  - Snippet: Walmart is targeting grocery market share growth with lower prices, faster delivery, its AI shopping assistant Sparky and a bundled Walmart+ and Sam’s Club Plus membership.
+- **[Global | Tier2_Trade_Startup] [OPS_TURNAROUND] [FoodNavigator Asia] Sweet proteins show promise, but the path to sugar parity remains long** (2026-12-08 13:26 UTC)
+  - Link: https://www.foodnavigator.com/Article/2026/12/08/sweet-proteins-gain-regulatory-wins-but-scale-and-cost-remain-hurdles/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS
+  - Snippet: Backed by recent regulatory wins and growing manufacturing capacity, sweet proteins are edging toward the mainstream, but their success will depend on whether producers can scale quickly enough to compete with established sweeteners.
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [Product Hunt] redu.cloud Sandboxes** (2026-12-07 15:18 UTC)
+  - Link: https://www.producthunt.com/products/redu-cloud
+  - Snippet: Open-source performance sandboxes Discussion | Link
+- **[Global | Tier2_Trade_Startup] [CHANNEL_SCM] [Fast Company] Looking for a local theater show to watch? A24 and TodayTix launched a platform spanning over 1,600 cities** (2026-12-08 14:30 UTC)
+  - Link: https://www.fastcompany.com/91654985/local-theater-shows-a24-todaytix-platform-spans-1600-cities
+  - Snippet: Jesse Eisenberg’s new movie The Debut is all about the magic of community theater—and a new platform he created brings that message off the screen and into theatergoers’ hands. Working with The Debut ’s distributor A24 and theater-ticketing platform TodayTix, Eisenberg created LocalStages , a website that lets users see what’s onstage at local theaters in more than 1,600 cities across the United States. As of the site’s launch this week, Local...
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [TechCrunch] Concept raises $18M to teach AI agents how to be good coworkers** (2026-12-08 20:32 UTC)
+  - Link: https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/
+  - Snippet: “When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [Product Hunt] Evals by Agnost AI** (2026-12-07 10:34 UTC)
+  - Link: https://www.producthunt.com/products/agnost-ai
+  - Snippet: Self-maintaining evals for your AI agents Discussion | Link
+- **[Global | Tier2_Trade_Startup] [Modern Retail] Grand Theft Auto VI’s in-game fashion is sparking real-life influence** (2026-12-09 05:00 UTC)
+  - Link: https://www.modernretail.co/retailers/grand-theft-auto-vis-in-game-fashion-is-sparking-real-life-influence/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss
+  - Snippet: In the weeks since the game launched, social media has been flooded with in-game outfit pics, with users dressing the two protagonists, Jason and Lucia, in a wide array of realistic clothing. The game includes hundreds of clothing items for both characters, spanning styles from camo shorts and vintage band T-shirts to luxurious linen suits, sequined dresses, athleisure unitards and leather biker jackets.
+- **[Global | Tier2_Trade_Startup] [Fast Company] How grad school can launch your startup** (2026-12-08 14:04 UTC)
+  - Link: https://www.fastcompany.com/91653171/how-grad-school-can-launch-your-startup
+  - Snippet: My cofounder Vivek H V and I started our company as classmates in Harvard’s Master in Design Engineering program. We learned many lessons the hard way and hope these seven insights are helpful if you’re in grad school working on a thesis or capstone project you may want to eventually turn into a business. 1. CHOOSE YOUR “WHY” The wonderful parallel between a startup and a thesis is that both require deep domain expertise and passion. You need ...
+- **[Global | Tier2_Trade_Startup] [Fast Company] These are the 5 investment types experts say you don’t really need** (2026-12-08 11:31 UTC)
+  - Link: https://www.fastcompany.com/91654838/these-are-5-investment-types-experts-say-you-dont-really-need
+  - Snippet: Certain investments are important building blocks for a successful portfolio , but there are also investment types that most investors can do without. Here are some common questions and answers about core portfolio holdings and those that can readily be skipped. Investments everyone should have in their portfolio Q: What are the essential ingredients that every investor should have in their portfolio? A: The key ingredients would be equity exp...
+- **[Global | Tier2_Trade_Startup] [Product Hunt] MagicOS by Magic Patterns** (2026-12-07 21:22 UTC)
+  - Link: https://www.producthunt.com/products/magicpatterns
+  - Snippet: Claude Design alternative Discussion | Link
+- **[Global | Tier2_Trade_Startup] [Product Hunt] Mo for Pull Requests** (2026-12-07 17:36 UTC)
+  - Link: https://www.producthunt.com/products/momentic-3
+  - Snippet: Catch bugs before you merge with automated PR testing Discussion | Link
+- **[Global | Tier2_Trade_Startup] [Product Hunt] Weave Code Max** (2026-12-07 17:50 UTC)
+  - Link: https://www.producthunt.com/products/weave
+  - Snippet: High-quality coding agent work for $10 / month Discussion | Link
+- **[Global | Tier2_Trade_Startup] [FoodNavigator Asia] Barry Callebaut appoints industry heavyweight as cocoa pressures mount** (2026-12-08 14:02 UTC)
+  - Link: https://www.confectionerynews.com/Article/2026/12/08/barry-callebaut-appoints-philippe-huet-to-lead-global-cocoa-amid-market-turmoil/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS
+  - Snippet: Barry Callebaut appoints Philippe Huet to lead global cocoa business as the industry grapples with supply constraints, record price volatility and mounting sustainability pressures across the cocoa value chain.
+- **[Global | Tier2_Trade_Startup] [FoodNavigator Asia] Costly branding rethink: US bakery braces for January Red No 3 ban** (2026-12-08 05:51 UTC)
+  - Link: https://www.bakeryandsnacks.com/Article/2026/12/08/us-red-no-3-ban-bakerys-reformulation-and-packaging-costs/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS
+  - Snippet: The US Red No 3 ban takes effect on 15 January 2027. Sotdesign research reveals bakery’s reliance on synthetic dyes and the costly implications for branding and packaging.
+- **[Global | Tier2_Trade_Startup] [TechCrunch] Vevo is shutting down in 2027** (2026-12-08 21:26 UTC)
+  - Link: https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/
+  - Snippet: Artists’ music videos will continue to be accessible through their official YouTube channels.
+- **[Global | Tier2_Trade_Startup] [FoodNavigator Asia] Danone USA, Mars launch regenerative dairy partnership** (2026-12-08 15:19 UTC)
+  - Link: https://www.foodnavigator.com/Article/2026/12/08/danone-usa-mars-launch-5-year-regenerative-dairy-partnership/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS
+  - Snippet: Danone USA and Mars' five-year pilot program will implement regenerative agriculture practices across two farms that supply milk and cream for its products.
+- **[Global | Tier2_Trade_Startup] [FoodNavigator Asia] Iran war fallout: 10 stories that shaped the global food sector this year** (2026-12-09 01:34 UTC)
+  - Link: https://www.foodnavigator.com/Article/2026/12/09/a-look-back-our-top-10-stories-on-the-iran-war-this-year/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS
+  - Snippet: We take a look back at the impacts that the Iran war has had on the food industry since Day 1.
+- **[Global | Tier2_Trade_Startup] [FoodNavigator Asia] 2025–26 review II: Five forces reshaping the food operating landscape** (2026-12-09 01:33 UTC)
+  - Link: https://www.foodnavigator.com/Article/2026/12/09/202526-review-ii-five-forces-reshaping-the-food-operating-landscape/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS
+  - Snippet: Climate risks, regulatory changes and new technologies are pushing food manufacturers to rethink how they source ingredients, develop products and run their businesses.
+- **[Global | Tier2_Trade_Startup] [FoodNavigator Asia] Can early Christmas food cause festive fatigue?** (2026-12-08 17:11 UTC)
+  - Link: https://www.foodnavigator.com/Article/2026/12/08/early-christmas-food-does-it-pay-off/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS
+  - Snippet: Many supermarkets release Christmas food long before the Christmas season itself begins. Does this pay off for retailers and food companies?
+- **[Global | Tier2_Trade_Startup] [TechCrunch] Making sense of Silicon Valley’s fears of broken web encryption** (2026-12-08 21:20 UTC)
+  - Link: https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/
+  - Snippet: Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.
+- **[Global | Tier2_Trade_Startup] [TechCrunch] Google’s Nano Banana 3 adds layers to take on pro image editing** (2026-12-08 17:00 UTC)
+  - Link: https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/
+  - Snippet: The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.
+- **[Global | Tier2_Trade_Startup] [Fast Company] The little-known Israeli company caught up in the Nvidia scandal** (2026-12-08 16:32 UTC)
+  - Link: https://www.fastcompany.com/91655199/mellanox-nvidia-china-scandal
+  - Snippet: The fallout from Nvidia’s rocky testimony before Congress last week continues. In a closed-door session on Wednesday, December 2, Nvidia general counsel Tim Teter told leaders of the House Foreign Affairs Committee and the House Select Committee on China that, to win Beijing’s approval of its 2020 purchase of an Israeli company called Mellanox Technologies, Nvidia accepted conditions set by the Chinese government and never made them public. (B...
+- **[Global | Tier2_Trade_Startup] [Fast Company] A big change is coming to the DoorDash app for millions of Americans** (2026-12-08 14:31 UTC)
+  - Link: https://www.fastcompany.com/91655024/a-big-change-is-coming-to-the-doordash-app-for-millions-of-americans
+  - Snippet: It’s a bird. It’s a plane. Nope. It’s your DoorDash order. In partnership with Wing, DoorDash just announced it will expand drone deliveries to kick off the new year. The rollout means 50 communities across 10 major U.S. metro areas will soon have access to the service. The new locations include Cincinnati, Detroit, Houston, Kansas City, Orlando, Philadelphia, and Phoenix. Those metros join Atlanta; Charlotte, North Carolina; and Dallas-Forth ...
+- **[Global | Tier2_Trade_Startup] [TechCrunch] US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed** (2026-12-08 17:00 UTC)
+  - Link: https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/
+  - Snippet: The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.
+- **[Global | Tier2_Trade_Startup] [TechCrunch] Interesting fact: Nvidia took Enron’s place on the S&P 500** (2026-12-08 20:08 UTC)
+  - Link: https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/
+  - Snippet: For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.
+- **[Global | Tier2_Trade_Startup] [TechCrunch] Anthropic bans use of Claude to research vulnerabilities in widely used encryption** (2026-12-08 19:45 UTC)
+  - Link: https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/
+  - Snippet: Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.
+- **[Global | Tier2_Trade_Startup] [TechCrunch] Uber backs Brazil’s newest unicorn Mottu in $125M deal** (2026-12-08 18:00 UTC)
+  - Link: https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/
+  - Snippet: The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.
+
+## Finance (Finance) — 189 items
+
+- **[India | Tier1_Editorial] [MONEYCONTROL] [POLICY_REGULATION] [TECH_IMPL] [Moneycontrol] ADB raises India's FY26 GDP growth forecast to 7.1%, flags AI slowdown and rising inflation risks** (2026-12-09 05:28 UTC)
+  - Link: https://www.moneycontrol.com/news/business/adb-raises-india-s-fy26-gdp-growth-forecast-to-7-1-flags-ai-slowdown-and-rising-inflation-risks-14099547.html
+  - Snippet: Keywords: ADB India GDP forecast, India GDP growth forecast 2026, Asian Development Bank, ADB growth forecast, Indian economy, India GDP growth FY27, Asian Development Outlook, India inflation, AI investment slowdown, RBI repo rate
+- **[India | Tier1_Editorial] [MONEYCONTROL] [MA_CAPITAL] [OPS_TURNAROUND] [Moneycontrol] Who is Laxmi Prasad Palaypu, the US-based investor looking to acquire a significant stake in SpiceJet?** (2026-12-09 05:18 UTC)
+  - Link: https://www.moneycontrol.com/news/business/companies/who-is-laxmi-prasad-palaypu-us-based-investor-looking-to-acquire-significant-stake-in-spicejet-14099488.html
+  - Snippet: Keywords: SpiceJet acquisition, Laxmi Prasad Palaypu, Cow Group Inc, Cow Group SpiceJet deal, SpiceJet investor, SpiceJet financial crisis, Vision 180 plan, MyCow.io, Interups Inc, Air India disinvestment, SpiceJet turnaround, Indian aviation sector
+- **[India | Tier1_Official] [OFFICIAL] [PRODUCT_WHITESPACE] [POLICY_REGULATION] [SEBI Circulars & Orders] SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert** (2026-12-07 18:30 UTC)
+  - Link: https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html
+  - Snippet: SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert
+- **[India | Tier1_Editorial] [MONEYCONTROL] [MA_CAPITAL] [Moneycontrol] InCred IPO: Attractive valuation, but credit risks remain high** (2026-12-09 04:04 UTC)
+  - Link: https://www.moneycontrol.com/news/business/moneycontrol-research/incred-ipo-attractive-valuation-but-credit-risks-remain-high-14099369.html
+  - Snippet: Keywords: MCPro, Moneycontrol, Research NBFC, stock recommendation, IPO Calls, InCred Holdings
+- **[India | Tier1_Editorial] [MONEYCONTROL] [POLICY_REGULATION] [Moneycontrol] Cut from 91 to 15 days, but SEBI court still says no to Ketan Parekh for overseas holiday trip** (2026-12-09 04:29 UTC)
+  - Link: https://www.moneycontrol.com/news/business/markets/cut-from-91-to-15-days-but-sebi-court-still-says-no-to-ketan-parekh-for-overseas-holiday-trip-14099451.html
+  - Snippet: Keywords: Ketan Parekh Holiday Trip, SEBI Special Court, Judge Ravi M Jadhav, Prosecution against Ketan Parekh
+- **[India | Tier1_Editorial] [MONEYCONTROL] [MA_CAPITAL] [Moneycontrol] Paytm shares fall 3% after Rs 2,000 crore block deal; Elevation Capital funds likely sellers** (2026-12-09 04:25 UTC)
+  - Link: https://www.moneycontrol.com/news/business/markets/paytm-shares-fall-3-after-rs-2-000-crore-block-deal-elevation-capital-funds-likely-sellers-14099434.html
+  - Snippet: Keywords: Paytm share price, Paytm stock, Paytm block deal, One 97 Communications share price, Paytm shares, Elevation Capital, Paytm stake sale, SAIF Partners, Paytm stock news, Paytm block deal today, Paytm share price today
+- **[India | Tier1_Editorial] [MONEYCONTROL] [MA_CAPITAL] [Moneycontrol] Monomark Engineering shares list at 24% premium on BSE — should you buy, sell or hold?** (2026-12-09 04:22 UTC)
+  - Link: https://www.moneycontrol.com/news/business/ipo/monomark-engineering-shares-list-at-24-premium-on-bse-should-you-buy-sell-or-hold-14099422.html
+  - Snippet: Keywords: Monomark Engineering listing, Monomark Engineering share price, Monomark Engineering shares, Monomark listing, Monomark share price
+- **[India | Tier1_Editorial] [MONEYCONTROL] [MA_CAPITAL] [Moneycontrol] Indonesia's stock market is down 39% this year, but its first IPO in five months surged 25% on debut** (2026-12-09 04:03 UTC)
+  - Link: https://www.moneycontrol.com/news/business/ipo/indonesia-s-stock-market-is-down-39-this-year-but-its-first-ipo-in-five-months-surged-25-on-debut-14099389.html
+  - Snippet: Keywords: Indonesia stock market, Bumi Atsiri Prima IPO, Indonesia IPO market, MSCI Indonesia downgrade, Jakarta Composite Index, Indonesia stock market crash, Bumi Atsiri share price, IPO listing gains, Indonesia capital market, foreign investor outflows
+- **[India | Tier1_Editorial] [MONEYCONTROL] [TECH_IMPL] [Moneycontrol] Citi cuts Korea's Kospi target by 25% on earnings uncertainty** (2026-12-09 03:56 UTC)
+  - Link: https://www.moneycontrol.com/news/business/markets/citi-cuts-korea-s-kospi-target-by-25-on-earnings-uncertainty-14099315.html
+  - Snippet: Keywords: Kospi, Citi cuts Kospi target, AI boom, Kospi forecast, lower Kospi target, artificial intelligence, South Korea stocks
+- **[India | Tier1_Editorial] [MONEYCONTROL] [OPS_TURNAROUND] [Moneycontrol] India's push to cut reliance on Chinese rare earth magnets gets a Rs 250-crore boost in Hyderabad** (2026-12-09 03:37 UTC)
+  - Link: https://www.moneycontrol.com/news/business/india-s-push-to-cut-reliance-on-chinese-rare-earth-magnets-gets-a-rs-250-crore-boost-in-hyderabad-14099359.html
+  - Snippet: Keywords: India rare earth magnets, rare earth permanent magnets, China rare earth magnets, Hyderabad rare earth magnet plant, Midwest Energy, G Kishan Reddy, critical minerals, rare earth magnet manufacturing scheme, neodymium magnets, IREL India, NFTDC, India Mining Week 2027
+- **[India | Tier1_Official] [OFFICIAL] [POLICY_REGULATION] [PIB India Policy] National Council for Cement and Building Materials Concludes Six-Month Online Certification Programme on Advanced Concrete Technology** (2026-12-07 12:50 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjNTQ5ZzRsN0JsSTZfaTc4cGpjUjJ6blBkc1QwMEpvVl94Vi1SU1hsMkRCdWpTbjZNU3I5NWxxQUNCdUMxOXlqUjg0clpvWW1CYXp3LTlJSEJOZUJ6dHRDVHpZMWo0WTJm?oc=5
+  - Snippet: National Council for Cement and Building Materials Concludes Six-Month Online Certification Programme on Advanced Concrete Technology www.pib.gov.in
+- **[India | Tier1_Editorial] [MONEYCONTROL] [TECH_IMPL] [Moneycontrol] LTM: Can it lead in the AI era?** (2026-12-09 04:01 UTC)
+  - Link: https://www.moneycontrol.com/news/business/moneycontrol-research/ltm-can-it-lead-in-the-ai-era-14099379.html
+  - Snippet: Keywords: MCPro, Moneycontrol Research, Stock Recommendation, LTM
+- **[India | Tier1_Editorial] [MONEYCONTROL] [CHANNEL_SCM] [Moneycontrol] Swiggy shares surge nearly 10% as Instamart prepares to exit 10 cities amid cost-cutting push** (2026-12-09 03:59 UTC)
+  - Link: https://www.moneycontrol.com/news/business/markets/swiggy-shares-rise-over-2-as-instamart-prepares-to-exit-10-cities-amid-cost-cutting-push-14099332.html
+  - Snippet: Keywords: Swiggy, Swiggy share price, Swiggy stock, Swiggy shares today, Swiggy Instamart, Instamart city exits, Instamart layoffs, Swiggy cost cutting, Swiggy losses, quick commerce, Nandita Sinha, Instamart profitability, Swiggy stock news
+- **[India | Tier1_Editorial] [MONEYCONTROL] [MA_CAPITAL] [Moneycontrol] Atomberg IPO: A91, Jungle Ventures, Inflexor set for up to 14x returns in Rs 905-crore OFS** (2026-12-09 03:58 UTC)
+  - Link: https://www.moneycontrol.com/news/business/startup/atomberg-ipo-a91-jungle-ventures-inflexor-set-for-up-to-14x-returns-in-rs-905-crore-ofs-14099367.html
+  - Snippet: Keywords: Atomberg IPO, A91 Partners, Jungle Ventures, Inflexor Ventures, Temasek, Investor Returns
+- **[India | Tier1_Editorial] [MONEYCONTROL] [MA_CAPITAL] [Moneycontrol] Swara Baby Products shares make muted debut on NSE, BSE** (2026-12-09 04:33 UTC)
+  - Link: https://www.moneycontrol.com/news/business/ipo/swara-baby-products-shares-make-muted-debut-on-nse-bse-14099403.html
+  - Snippet: Keywords: Swara Baby Products IPO listing today, Swara Baby Products listing, Swara Baby Products IPO, Swara Baby Products IPO details
+- **[India | Tier1_Editorial] [MONEYCONTROL] [MA_CAPITAL] [Moneycontrol] India's largest hospital chain Manipal eyes fresh acquisitions, 2,600-bed expansion** (2026-12-09 06:20 UTC)
+  - Link: https://www.moneycontrol.com/news/business/india-s-largest-hospital-chain-manipal-eyes-fresh-acquisitions-2-600-bed-expansion-14099538.html
+  - Snippet: Keywords: Manipal Hospitals, Sahyadri Hospitals, Dilip Jose, hospital chain, expansion,M&A
+- **[India | Tier1_Editorial] [MONEYCONTROL] [MA_CAPITAL] [Moneycontrol] Mehta Hitech Industries IPO booked over 2x so far on Day 2; NIIs, retail investors drive demand** (2026-12-09 06:06 UTC)
+  - Link: https://www.moneycontrol.com/news/business/ipo/mehta-hitech-industries-ipo-booked-over-2x-so-far-on-day-2-niis-retail-investors-drive-demand-14099604.html
+  - Snippet: Keywords: Mehta Hitech Industries IPO, Mehta Hitech Industries IPO subscription status, Mehta Hitech Industries IPO Day 2, Mehta Hitech Industries IPO GMP, Mehta Hitech Industries IPO price band, Mehta Hitech Industries IPO allotment date, Mehta Hitech Industries IPO listing date, Mehta Hitech Industries IPO review, Mehta Hitech Industries IPO should you apply, Mehta Hitech Industries IPO financials, Mehta Hitech Industries IPO latest news, Mehta Hitech Industries share price, Mehta Hitech Industries IPO NSE, Mehta Hitech Industries IPO BSE, Mehta Hitech Industries IPO NII subscription, Mehta Hitech Industries IPO retail subscription
+- **[India | Tier1_Editorial] [MONEYCONTROL] [MA_CAPITAL] [Moneycontrol] UPL shares fall 2% even as brokerages raise target prices after revised restructuring plan, eye up to 20% upside** (2026-12-09 06:03 UTC)
+  - Link: https://www.moneycontrol.com/news/business/markets/upl-shares-fall-2-even-as-brokerages-raise-target-prices-after-revised-restructuring-plan-eye-up-to-20-upside-14099602.html
+  - Snippet: Keywords: UPL, UPL share price, UPL stock, UPL stock outlook, UPL share price target, UPL restructuring, UPL crop protection business, UPL HSBC, UPL Jefferies, UPL private equity investors, UPL Upswing Trust, UPL TPG, agrochemical stocks, UPL news today
+- **[India | Tier1_Editorial] [MONEYCONTROL] [POLICY_REGULATION] [Moneycontrol] SAT grants partial relief to Jane Street in SEBI case, directs regulator to share select documents** (2026-12-09 06:34 UTC)
+  - Link: https://www.moneycontrol.com/news/business/markets/sat-grants-partial-relief-to-jane-street-in-sebi-case-directs-regulator-to-share-select-documents-14099654.html
+  - Snippet: Keywords: SAT, Jane Street, SEBI
+- **[India | Tier1_Editorial] [MONEYCONTROL] [MA_CAPITAL] [Moneycontrol] InCred Holdings IPO subscribed 2% so far on Day 1** (2026-12-09 06:25 UTC)
+  - Link: https://www.moneycontrol.com/news/business/ipo/incred-holdings-ipo-subscribed-2-so-far-on-day-1-14099623.html
+  - Snippet: Keywords: InCred Holdings IPO subscription status, InCred Holdings IPO Day 1, InCred Holdings IPO GMP, InCred Holdings IPO price band, InCred Holdings IPO allotment date, InCred Holdings IPO details, InCred Holdings IPO news, InCred Holdings financial results, InCred Holdings IPO listing date, InCred Financial Services IPO
+- **[India | Tier1_Editorial] [MONEYCONTROL] [POLICY_REGULATION] [Moneycontrol] 'Not sure of your own MPs?': FCRA Bill panel chief questions KC Venugopal over extension demand** (2026-12-09 06:21 UTC)
+  - Link: https://www.moneycontrol.com/news/business/not-sure-of-congress-mps-fcra-bill-panel-chief-questions-kc-venugopal-s-extension-demand-14099637.html
+  - Snippet: Keywords: FCRA Amendment Bill 2026, Sanjay Jaiswal, KC Venugopal, FCRA Bill JPC, Joint Parliamentary Committee, foreign contribution regulation act, Parliament Winter Session 2026, Om Birla, NGO foreign funding, FCRA registration, BJP Congress row, FCRA Bill provisions
+- **[India | Tier1_Editorial] [MONEYCONTROL] [MA_CAPITAL] [Moneycontrol] Integris Medtech IPO allotment today on BSE, NSE and registrar; here's how to check** (2026-12-09 05:06 UTC)
+  - Link: https://www.moneycontrol.com/news/business/ipo/integris-medtech-ipo-allotment-today-on-bse-nse-and-registrar-here-s-how-to-check-14099492.html
+  - Snippet: Keywords: Integris Medtech IPO allotment status, Integris Medtech IPO allotment date, Integris Medtech IPO allotment status check, Integris Medtech IPO share allotment, Integris Medtech IPO registrar KFin Technologies, Integris Medtech IPO listing date, Integris Medtech IPO subscription status, Integris Medtech IPO BSE allotment status, Integris Medtech IPO NSE allotment status, Integris Medtech IPO refund date, Integris Medtech IPO share credit date, Integris Medtech IPO price band, Integris Medtech IPO details, Integris Medtech IPO allotment link
+- **[India | Tier1_Editorial] [MONEYCONTROL] [MA_CAPITAL] [Moneycontrol] TMC Transformers IPO allotment today; check status on BSE, NSE and registrar** (2026-12-09 04:51 UTC)
+  - Link: https://www.moneycontrol.com/news/business/ipo/tmc-transformers-ipo-allotment-today-check-status-on-bse-nse-and-registrar-14099472.html
+  - Snippet: Keywords: TMC Transformers IPO allotment status, TMC Transformers IPO allotment date, TMC Transformers IPO allotment status check, TMC Transformers IPO share allotment, TMC Transformers IPO registrar MUFG Intime, TMC Transformers IPO listing date, TMC Transformers IPO subscription status, TMC Transformers IPO BSE allotment status, TMC Transformers IPO NSE allotment status, TMC Transformers IPO refund date, TMC Transformers IPO share credit date, TMC Transformers IPO price band, TMC Transformers IPO details, TMC Transformers IPO allotment link
+- **[India | Tier1_Editorial] [MONEYCONTROL] [POLICY_REGULATION] [Moneycontrol] SEBI pitches Social Stock Exchange to CSR heads of 15 top companies, highlights new funding route** (2026-12-09 04:42 UTC)
+  - Link: https://www.moneycontrol.com/news/business/markets/sebi-pitches-social-stock-exchange-to-csr-heads-of-15-top-companies-highlights-new-funding-route-14099462.html
+  - Snippet: Keywords: SEBI, Social Stock Exchange, Non-Profit Organisations, SEBI Outreach
+- **[India | Tier1_Editorial] [MONEYCONTROL] [MA_CAPITAL] [Moneycontrol] Gujarat Victory Forgings IPO subscribed over 1.5x so far on Day 3; NIIs, retail investors lead demand** (2026-12-09 05:47 UTC)
+  - Link: https://www.moneycontrol.com/news/business/ipo/gujarat-victory-forgings-ipo-subscribed-over-1-5x-so-far-on-day-3-niis-retail-investors-lead-demand-14099578.html
+  - Snippet: Keywords: Gujarat Victory Forgings IPO, Gujarat Victory Forgings IPO subscription status, Gujarat Victory Forgings IPO Day 1, Gujarat Victory Forgings IPO price band, Gujarat Victory Forgings IPO GMP, Gujarat Victory Forgings IPO allotment date, Gujarat Victory Forgings IPO listing date
+- **[India | Tier1_Editorial] [MONEYCONTROL] [MA_CAPITAL] [Moneycontrol] Travelstack Tech IPO allotment today; check status on BSE, NSE and registrar** (2026-12-09 05:38 UTC)
+  - Link: https://www.moneycontrol.com/news/business/ipo/travelstack-tech-ipo-allotment-today-check-status-on-bse-nse-and-registrar-14099561.html
+  - Snippet: Keywords: Travelstack Tech IPO allotment status, Travelstack Tech IPO allotment date, Travelstack Tech IPO allotment status check, Travelstack Tech IPO share allotment, Travelstack Tech IPO registrar MUFG Intime, Travelstack Tech IPO listing date, Travelstack Tech IPO subscription status, Travelstack Tech IPO BSE allotment status, Travelstack Tech IPO NSE allotment status, Travelstack Tech IPO refund date, Travelstack Tech IPO share credit date, Travelstack Tech IPO price band, Travelstack Tech IPO details, Travelstack Tech IPO allotment link
+- **[India | Tier1_Editorial] [MONEYCONTROL] [MA_CAPITAL] [Moneycontrol] Atomberg founders waive Rs 192 crore bonuses ahead of IPO** (2026-12-09 05:34 UTC)
+  - Link: https://www.moneycontrol.com/news/business/ipo/atomberg-founders-waive-rs-192-crore-bonuses-ahead-of-ipo-14099516.html
+  - Snippet: Keywords: Atomberg Technologies, IPO - News, IPO, Manoj Kumar Meena, Sibabrata Das
+- **[India | Tier1_Official] [OFFICIAL] [POLICY_REGULATION] [PIB India Policy] IICA and IIIPI-ICAI to Organise National Conference on "Insolvency Resolution in Transition” on 8-December 2026** (2026-12-07 09:48 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EbHJNSm45bUNyRzFGd19YUWVzOFBTUmhfNnNXSWN5SVN3ZjZ6eEVmY2c4Q0U3ZWN3M3dXczhvRm9Id3g2UXN3aEJNZEtWQWhtRVNqOTVrSFZQdFpENXpzakhPMFlHMlRf?oc=5
+  - Snippet: IICA and IIIPI-ICAI to Organise National Conference on "Insolvency Resolution in Transition” on 8-December 2026 www.pib.gov.in
+- **[India | Tier1_Editorial] [MONEYCONTROL] [TECH_IMPL] [Moneycontrol] Keralam MLAs use AI to spot loopholes in Bills, triggering thousands of amendments** (2026-12-09 03:25 UTC)
+  - Link: https://www.moneycontrol.com/news/business/keralam-mlas-use-ai-to-spot-loopholes-in-bills-triggering-thousands-of-amendments-14099337.html
+  - Snippet: Keywords: Keralam, bills, MLA, amendments, state, assembly, bills, artificial, intelligence
+- **[India | Tier1_Editorial] [MONEYCONTROL] [POLICY_REGULATION] [Moneycontrol] Supreme Court defers hearing of Yes Bank AT-1 bonds case to January 2027** (2026-12-09 02:50 UTC)
+  - Link: https://www.moneycontrol.com/news/business/supreme-court-defers-hearing-of-yes-bank-at-1-bonds-case-to-january-2027-14099314.html
+  - Snippet: Keywords: Yes Bank, Yes Bank AT1 bonds, Supreme Court, Yes Bank AT1 bonds case, Axis Trustee Services, Yes Bank contempt petition, AT1 bonds write-off, RBI, Yes Bank bondholders, Yes Bank AT1 bonds restoration
+- **[India | Tier1_Editorial] [MONEYCONTROL] [POLICY_REGULATION] [Moneycontrol] Currency Check | Rupee opens lower by 14 paise at 92.67 per dollar** (2026-12-09 03:32 UTC)
+  - Link: https://www.moneycontrol.com/news/business/markets/currency-check-rupee-opens-lower-by-14-paise-at-92-67-per-dollar-14099278.html
+  - Snippet: Keywords: rupee,dollar,INR,USD,asian currency,Indonesian Rupiah, South Korean Won, Japanese Yen, Philippines Peso, Thai Baht, Taiwan Dollar, China Renminbi, Malaysian Ringgit, Singapore Dollar,RBI,USD,INR
+- **[India | Tier2_Trade_Startup] [MA_CAPITAL] [OPS_TURNAROUND] [Entrackr] Ecozen raises over $10 Mn in debt to set up solar manufacturing facility** (2026-12-08 11:41 UTC)
+  - Link: https://entrackr.com/snippets/ecozen-raises-over-10-mn-in-debt-to-set-up-solar-manufacturing-facility-12877454
+  - Snippet: Indian energy technology company Ecozen Solutions has raised over $10 million in debt funding to set up a solar power electronics manufacturing facility with an annual production capacity of 3-4 GW. The 150,000 sq. ft. facility is being established in Talegaon, Maharashtra, and will manufacture on-grid and hybrid rooftop solar inverters. The facility will also produce Ecozen's flagship Ecotron solar pump controllers. The company has deployed o...
+- **[India | Tier2_Trade_Startup] [MA_CAPITAL] [TECH_IMPL] [Inc42] slice Raises $100 Mn At $570 Mn Valuation To Build AI-Native Bank** (2026-12-08 10:52 UTC)
+  - Link: https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/
+  - Snippet: Small finance bank (SFB) slice has raised $100 Mn (about ₹925.6 Cr) in a round led by Goodwater Capital and…
+- **[India | Tier2_Trade_Startup] [TECH_IMPL] [OPS_TURNAROUND] [Inc42] Ex-Zetwerk Executive’s Startup CBCatalyst Acquired By Xometry** (2026-12-08 15:22 UTC)
+  - Link: https://inc42.com/buzz/ex-zetwerk-executives-startup-cbcatalyst-acquired-by-xometry/
+  - Snippet: US manufacturing marketplace Xometry has acquired Bengaluru-based CBCatalyst, a startup that uses AI to match buyers with manufacturers capable of…
+- **[India | Tier1_Editorial] [MONEYCONTROL] [POLICY_REGULATION] [Moneycontrol] Nvidia faces a crucial December 9 deadline, and missing it could complicate its ability to raise money** (2026-12-09 03:09 UTC)
+  - Link: https://www.moneycontrol.com/news/business/nvidia-faces-a-crucial-december-9-deadline-and-missing-it-could-complicate-its-ability-to-raise-money-14099325.html
+  - Snippet: Keywords: Nvidia, Jensen Huang, Nvidia SEC filing deadline, Nvidia quarterly results, Nvidia financial statements, Nvidia China chip smuggling, Nvidia 10-Q filing, SEC shelf registration, Nvidia fundraising, Nvidia investigation
+- **[India | Tier1_Official] [OFFICIAL] [POLICY_REGULATION] [RBI Press Releases] RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’** (2026-12-08 10:35 UTC)
+  - Link: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64150
+  - Snippet: Reserve Bank has issued certain instructions on matters related to disclosure of interest rates on loans extended by banks. Further, certain instructions on disclosure of interest rates have been issued specifically in microfinance loans to all regulated entities (REs). It has been decided to review these existing instructions and issue a harmonised regulatory framework on disclosure of interest rates on loans by REs. 2. Accordingly, the Reser...
+- **[India | Tier1_Editorial] [MONEYCONTROL] [MA_CAPITAL] [Moneycontrol] Trump Media's $2.5 billion Bitcoin bet unravels as crypto crash erases billions in market value** (2026-12-09 05:21 UTC)
+  - Link: https://www.moneycontrol.com/news/business/markets/trump-media-s-2-5-billion-bitcoin-bet-unravels-as-crypto-crash-erases-billions-in-market-value-14099521.html
+  - Snippet: Keywords: Donald Trump, Trump Media, Trump Media Bitcoin investment, Bitcoin crash, Trump Media stock, DJT stock, Truth Social, cryptocurrency crash, Bitcoin margin calls, TAE Technologies merger, Trump crypto investments, Bitcoin price
+- **[India | Tier1_Official] [OFFICIAL] [POLICY_REGULATION] [RBI Press Releases] Reserve Bank of India imposes monetary penalty on Himachal Pradesh Grameen Bank, Mandi** (2026-12-07 11:55 UTC)
+  - Link: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64143
+  - Snippet: The Reserve Bank of India (RBI) has, by an order dated December 2, 2026, imposed a monetary penalty of ₹58 lakh (Rupees Fifty Eight Lakh only) on Himachal Pradesh Grameen Bank, Mandi (the bank) for contravention of the provisions of Section 26A and Section 35 read with Section 51 of the Banking Regulation Act, 1949 (BR Act). This penalty has been imposed in exercise of powers conferred on RBI under the provisions of Sections 47A(1)(c) and 47A(...
+- **[India | Tier1_Official] [OFFICIAL] [POLICY_REGULATION] [SEBI Circulars & Orders] SEBI holds interaction with CSR Heads to promote participation in the SSE Framework** (2026-12-07 18:30 UTC)
+  - Link: https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html
+  - Snippet: SEBI holds interaction with CSR Heads to promote participation in the SSE Framework
+- **[India | Tier2_Trade_Startup] [MARKETING_PRICING] [MA_CAPITAL] [MediaNama] OYO sets IPO price brand at Rs 12-13, eyes Rs 23,000 cr valuation** (2026-12-08 09:44 UTC)
+  - Link: https://www.medianama.com/2026/12/223-oyo-ipo-price-band-rs-12-13-valuation/
+  - Snippet: OYO parent PRISM Life has set a price band of Rs 12-13 per share for its Rs 3,350 crore IPO, valuing the company at Rs 23,000 crore. The post OYO sets IPO price brand at Rs 12-13, eyes Rs 23,000 cr valuation appeared first on MEDIANAMA .
+- **[India | Tier1_Official] [OFFICIAL] [POLICY_REGULATION] [RBI Press Releases] Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Mogaveera Co-operative Bank Ltd., Bombay – Extension of Period** (2026-12-08 09:55 UTC)
+  - Link: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64149
+  - Snippet: The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to Mogaveera Co-operative Bank Ltd., Bombay vide Directive No. CO.DOS.SED.No.S1887/12-22-144/2026-2027 dated June 11, 2026, for a period of six months up to close of business on December 12, 2026. The Reserve Bank of India is satisfied that in the public interest, it is necessary to further extend the period of operation of th...
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] Buy Healthcare Global Enterprises; target of Rs 800: Choice Institutional Equities** (2026-12-09 05:47 UTC)
+  - Link: https://www.moneycontrol.com/news/business/stocks/buy-healthcare-global-enterprises-target-of-rs-800-choice-institutional-equities-14099583.html
+  - Snippet: Keywords: Choice Institutional Equities, Healthcare Global Enterprises, buy, Recommendations
+- **[India | Tier2_Trade_Startup] [MA_CAPITAL] [Indian Retailer] Atomberg Sets Rs 127 Upper Price Band for IPO, Targets Rs 6,969 Cr Valuation** (2026-12-08 10:25 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQlBMU1RITlJwUjh5NHBVdEItTDF0T3dSZVRjLWstc1ZSWUZqM01JdGZ6QjZQYzBURE94cHM2WDJVTEJ2RkYzSHgxSm0zUEpmb05NTzNMbzRQZ3o1RC0yQjk5VldOWWRsemtDR3dId3hpOS1MWEo0eXZrMGhGNzZNRFBaMW0tQTFCN3BPUWhqajVvUXJrMHdKQkRGNnZQZTduamhSMzJJeFp5UQ?oc=5
+  - Snippet: Atomberg Sets Rs 127 Upper Price Band for IPO, Targets Rs 6,969 Cr Valuation Indian Retailer
+- **[India | Tier1_Editorial] [POLICY_REGULATION] [Mint Industry] RBI proposes a common disclosure framework for loan interest rates** (2026-12-08 14:52 UTC)
+  - Link: https://www.livemint.com/industry/banking/rbi-proposes-a-common-disclosure-framework-for-loan-interest-rates-11796734825772.html
+  - Snippet: RBI proposal seeks greater transparency on loan interest rates, requiring banks to disclose rates, benchmarks, reset frequency and spreads.
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] Hold Gujarat Energy; target of Rs 240: Prabhudas Lilladher** (2026-12-09 05:23 UTC)
+  - Link: https://www.moneycontrol.com/news/business/stocks/hold-gujarat-energy-target-of-rs-240-prabhudas-lilladher-14099541.html
+  - Snippet: Keywords: Prabhudas Lilladher, hold, Gujarat Energy, Recommendations
+- **[India | Tier1_Editorial] [MA_CAPITAL] [Mint Industry] Arnya RealEstates plans second debt fund of up to ₹1,500 crore** (2026-12-08 14:30 UTC)
+  - Link: https://www.livemint.com/industry/real-estate/arnya-realestates-plans-second-debt-fund-of-up-to-1-500-crore-11796725048954.html
+  - Snippet: The proposed fund will have a base corpus of ₹750 crore, with a ₹750-crore greenshoe option; Arnya’s ₹760 crore maiden debt fund has already committed capital across 12 transactions in five cities.
+- **[India | Tier1_Editorial] [MA_CAPITAL] [Hindu BusinessLine Companies] PhonePe turns profitable in H1 FY27 with ₹201 crore profit as IPO process resumes** (2026-12-09 05:15 UTC)
+  - Link: https://www.thehindubusinessline.com/money-and-banking/phonepe-turns-profitable-for-first-time-at-group-level-posts-201-crore-profit-in-h1-fy27/article71794108.ece
+  - Snippet: Revenue for the first half stood at ₹4,889 crore, growing 24.9% y-o-y; Excluding incentives, revenue growth stood at 32.5%
+- **[India | Tier1_Editorial] [POLICY_REGULATION] [Mint Industry] Mint Explainer | When can a bank block your account?** (2026-12-08 08:36 UTC)
+  - Link: https://www.livemint.com/industry/banking/rbi-debit-hold-rules-bank-account-fraud-mule-accounts-11796707096467.html
+  - Snippet: RBI's new framework on mule accounts would encourage banks to take a more proactive approach to fraud prevention. What do the rules mean for banks and customers?
+- **[India | Tier1_Editorial] [MA_CAPITAL] [Hindu BusinessLine Markets] GIC, LIC set to lead anchor investment in SoftBank-backed Oyo parent's IPO** (2026-12-09 01:35 UTC)
+  - Link: https://www.thehindubusinessline.com/markets/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo/article71792670.ece
+  - Snippet: PRISM plans to raise ₹1,507 crore from anchor investors ahead of the IPO’s ‌public launch on December 11, sources say
+- **[India | Tier1_Editorial] [MA_CAPITAL] [Hindu BusinessLine Companies] Auto-tech funding shifts to late-stage firms as IPO market gains traction** (2026-12-08 13:40 UTC)
+  - Link: https://www.thehindubusinessline.com/companies/auto-tech-funding-shifts-to-late-stage-firms-as-ipo-market-gains-traction/article71791802.ece
+  - Snippet: Late-stage deals dominate funding, while IPOs and acquisitions gain traction across India’s auto-tech sector
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] Aster DM Quality Care to open Rs 555-crore hospital in Thiruvananthapuram, create over 2,000 jobs** (2026-12-09 06:17 UTC)
+  - Link: https://www.moneycontrol.com/news/business/aster-dm-quality-care-to-open-rs-555-crore-hospital-in-thiruvananthapuram-create-over-2-000-jobs-14099612.html
+  - Snippet: Keywords: Aster DM Healthcare, Blackstone, KIMS, Thiruvananthapuram hospital, Azad Moopen, Care Hospitals
+- **[India | Tier1_Editorial] [POLICY_REGULATION] [Mint Industry] RBI plans field trial of ₹10 and ₹20 polymer banknotes from 2027: How are they better than paper currency?** (2026-12-08 13:09 UTC)
+  - Link: https://www.livemint.com/industry/banking/rbi-plans-field-trial-of-rs-10-and-rs-20-polymer-banknotes-from-2027-how-are-they-better-than-paper-currency-11796734031085.html
+  - Snippet: India plans to begin field trials of polymer banknotes in 2027, with the RBI expected to release two billion notes in denominations of ₹10 and ₹20. More durable and recyclable than paper notes, polymer currency could reduce replacement needs and printing costs.
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] Dixon Technologies shares fall 2% as JM Financial downgrades stock to ‘Reduce’; sees 9% downside – check revised target price** (2026-12-09 05:53 UTC)
+  - Link: https://www.moneycontrol.com/news/business/markets/dixon-technologies-shares-fall-2-as-jm-financial-downgrades-stock-to-reduce-sees-9-downside-check-revised-target-price-14099504.html
+  - Snippet: Keywords: Dixon Technologies share price today, Dixon Technologies share price, JM Financial on Dixon Technologies share, Dixon Technologies shar price target
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] Buy Fortis Healthcare; target of Rs 1030: Choice Institutional Equities** (2026-12-09 06:10 UTC)
+  - Link: https://www.moneycontrol.com/news/business/stocks/buy-fortis-healthcare-target-of-rs-1030-choice-institutional-equities-14099622.html
+  - Snippet: Keywords: Choice Institutional Equities, Fortis Healthcare, buy, Recommendations
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] Delhi govt approves new excise policy: United Spirits, other liquor stocks fall up to 2%** (2026-12-09 06:06 UTC)
+  - Link: https://www.moneycontrol.com/news/business/markets/delhi-govt-approves-new-excise-policy-united-spirits-other-liquor-stocks-fall-up-to-2-14099616.html
+  - Snippet: Keywords: United Spirits, Tilaknagar, liquor stocks, Radico Khaitan
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] Buy Fortis Healthcare; target of Rs 1000: Prabhudas Lilladher** (2026-12-09 05:19 UTC)
+  - Link: https://www.moneycontrol.com/news/business/stocks/buy-fortis-healthcare-target-of-rs-1000-prabhudas-lilladher-14099525.html
+  - Snippet: Keywords: Prabhudas Lilladher, Fortis Healthcare, buy, Recommendations
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] Sensex rises 500 pts, Nifty above 26,000: Key reasons behind market gain** (2026-12-09 04:21 UTC)
+  - Link: https://www.moneycontrol.com/news/business/markets/sensex-rises-500-pts-nifty-above-26-000-key-reasons-behind-market-gain-14099445.html
+  - Snippet: Keywords: Sensex, Nifty, stock market
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] Urban Company: When will growth translate into profits?** (2026-12-09 04:20 UTC)
+  - Link: https://www.moneycontrol.com/news/business/moneycontrol-research/urban-company-when-will-growth-translate-into-profits-14099409.html
+  - Snippet: Keywords: MCPro, Moneycontrol Research, Stock Recommendation, home services, instahelp
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] Price Action: Godrej Properties gains on Telangana MoU; Trident jumps 5% after securing US patent** (2026-12-09 04:29 UTC)
+  - Link: https://www.moneycontrol.com/news/business/stocks/price-action-godrej-properties-gains-on-telangana-mou-trident-jumps-5-after-securing-us-patent-14098329.html
+  - Snippet: Keywords: Buzzing Stocks,Buzzing Stocks Today
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] Gold trades in narrow range ahead of Fed interest-rate decision** (2026-12-09 03:15 UTC)
+  - Link: https://www.moneycontrol.com/news/business/gold-trades-in-narrow-range-ahead-of-fed-interest-rate-decision-2-14099330.html
+  - Snippet: Keywords: Gold trades in narrow range, Fed interest-rate decision, fed rate hike, fed meeting today, fed news, gold prices today
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] Buy Data Patterns; target of Rs 5340: Choice Institutional Equities** (2026-12-09 03:30 UTC)
+  - Link: https://www.moneycontrol.com/news/business/stocks/buy-data-patterns-target-of-rs-5340-choice-institutional-equities-14099364.html
+  - Snippet: Keywords: Choice Institutional Equities, Data Patterns, buy, Recommendations
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] From $95 to $75 a barrel: Morgan Stanley sees Brent crude prices falling through 2027, here's why** (2026-12-09 03:40 UTC)
+  - Link: https://www.moneycontrol.com/news/business/from-95-to-75-a-barrel-morgan-stanley-sees-brent-crude-prices-falling-through-2027-here-s-why-14099378.html
+  - Snippet: Keywords: Brent crude oil price, Morgan Stanley oil forecast, crude oil price forecast 2027, Brent crude forecast, global oil supply surplus, oil prices today, US Iran war, OPEC+, Middle East oil supply, global crude oil demand
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] GIFT City moves closer to allowing overseas ETFs to list** (2026-12-09 03:38 UTC)
+  - Link: https://www.moneycontrol.com/news/business/markets/gift-city-moves-closer-to-allowing-overseas-etfs-to-list-14099355.html
+  - Snippet: Keywords: GIFT City, overseas ETFs, exchange-traded funds, International Financial Services Centre
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] From oil barrels to uranium: What's on India's energy wishlist ahead of PM Modi's Canada visit** (2026-12-09 03:57 UTC)
+  - Link: https://www.moneycontrol.com/news/business/from-oil-barrels-to-uranium-what-s-on-india-s-energy-wishlist-ahead-of-pm-modi-s-canada-visit-14099380.html
+  - Snippet: Keywords: India Canada relations, PM Modi Canada visit, India Canada energy partnership, India Canada trade deal, LNG imports India, Canada crude oil, Hardeep Singh Puri, Mark Carney, Samudra Manthan scheme, India Canada CEPA, uranium supply agreement, critical minerals
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] Bharat Forge stock: Nomura raises target price after AMCA win; defence opportunity strengthens growth outlook** (2026-12-09 03:35 UTC)
+  - Link: https://www.moneycontrol.com/news/business/markets/bharat-forge-stock-nomura-raises-target-price-after-amca-win-defence-opportunity-strengthens-growth-outlook-14099352.html
+  - Snippet: Keywords: Bharat Forge share price, Bharat Forge stock outlook, Bharat Forge target price, Nomura on Bharat Forge, Bharat Forge stock recommendation, AMCA project, Advanced Medium Combat Aircraft, Bharat Forge defence business, fifth-generation fighter aircraft, Rs 15000 crore defence project, Bharat Forge BEML Data Patterns consortium, Indian defence stocks, defence sector
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] Momentum Stocks: Emami Realty, Nandan Denim, NIIT jump up to 15% on sheer momentum** (2026-12-09 05:07 UTC)
+  - Link: https://www.moneycontrol.com/news/business/stocks/momentum-stocks-emami-realty-nandan-denim-niit-jump-up-to-15-on-sheer-momentum-14098327.html
+  - Snippet: Keywords: Buzzing Stocks,Buzzing Stocks Today
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] Sensex falls 450 pts from day's high, Nifty near 25,900: Key reasons behind sharp market reversal** (2026-12-09 05:03 UTC)
+  - Link: https://www.moneycontrol.com/news/business/markets/sensex-falls-400-pts-from-day-s-high-nifty-below-25-950-key-reasons-behind-markets-paring-gains-14099500.html
+  - Snippet: Keywords: Sensex, Nifty, stock market
+- **[India | Tier1_Editorial] [TECH_IMPL] [ET Tech] Create, Build and Grow Online with Hostinger’s AI-powered tools** (2026-12-08 07:45 UTC)
+  - Link: https://economictimes.indiatimes.com/tech/artificial-intelligence/create-build-and-grow-online-with-hostingers-ai-powered-tools/articleshow/136551874.cms
+  - Snippet: Building a website, creating an app, or starting an online business no longer needs a team of experts and a budget that sometimes blows out of proportion. With AI-powered tools from Hostinger, individuals and small businesses can bring their ideas online, start a blog, or even set up a personal AI assistant with fewer technical hurdles-all without having the expertise
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] Buy Gokaldas Exports; target of Rs 1000: Prabhudas Lilladher** (2026-12-09 05:14 UTC)
+  - Link: https://www.moneycontrol.com/news/business/stocks/buy-gokaldas-exports-target-of-rs-1000-prabhudas-lilladher-14099513.html
+  - Snippet: Keywords: Prabhudas Lilladher, Gokaldas Exports, buy, Recommendations
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] Largecaps steal the show in recent two-month rally, but smallcaps lead FY27 gains** (2026-12-09 02:50 UTC)
+  - Link: https://www.moneycontrol.com/news/business/markets/largecaps-steal-the-show-in-recent-two-month-rally-but-smallcaps-lead-fy27-gains-14099198.html
+  - Snippet: Keywords: Nifty 50, Smallcap, midcap
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] Buzzing Stocks: UPL shares fall 2% despite Jefferies' Buy rating; SML Mahindra declines as November sales drop** (2026-12-09 04:33 UTC)
+  - Link: https://www.moneycontrol.com/news/business/buzzing-stocks-upl-shares-fall-2-despite-jefferies-buy-rating-sml-mahindra-declines-as-november-sales-drop-14098326.html
+  - Snippet: Keywords: Buzzing Stocks,Buzzing Stocks Today
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] Copper rises as market eyes demand signals from US Fed meeting** (2026-12-09 03:07 UTC)
+  - Link: https://www.moneycontrol.com/news/business/commodities/copper-rises-as-market-eyes-demand-signals-from-us-fed-meeting-14099317.html
+  - Snippet: Keywords: Copper, Copper news, Copper rates
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] Ayodhya's hospitality boom: Hotel chains plan nearly 1,000 rooms but can demand keep up?** (2026-12-09 04:40 UTC)
+  - Link: https://www.moneycontrol.com/news/business/ayodhya-s-hospitality-boom-hotel-chains-plan-nearly-1-000-rooms-but-can-demand-keep-up-14099436.html
+  - Snippet: Keywords: Ayodhya, Ram Temple, religious tourism destination, ITC, The Leela, Taj properties, Ram Temple consecration
+- **[India | Tier1_Editorial] [MONEYCONTROL] [Moneycontrol] GIFT Nifty flat, signals muted start for Sensex, Nifty ahead of US Fed rate decision; Asian markets fall** (2026-12-09 03:07 UTC)
+  - Link: https://www.moneycontrol.com/news/business/markets/gift-nifty-flat-signals-muted-start-for-sensex-nifty-ahead-of-us-fed-rate-decision-asian-markets-fall-14099303.html
+  - Snippet: Keywords: gift nifty today, gift nifty updates, sensex nifty today, sensex nifty updates, share markets today, share markets updates, stock market today, stock market updates
+- **[India | Tier1_Editorial] [MA_CAPITAL] [Hindu BusinessLine Markets] InCred Holdings IPO opens today: Here’s all you need to know** (2026-12-09 03:27 UTC)
+  - Link: https://www.thehindubusinessline.com/markets/incred-holdings-ipo-opens-today-heres-all-you-need-to-know/article71794052.ece
+  - Snippet: The offer comprises a fresh issue aggregating up to ₹750 crore and an offer for sale of up to 5,72,34,563 equity shares worth of face value of ₹10 each worth ₹744.05 crore
+- **[India | Tier2_Trade_Startup] [MA_CAPITAL] [Entrackr] Atomberg sets IPO price band at Rs 120-127; eyes Rs 6,969 Cr valuation** (2026-12-08 07:20 UTC)
+  - Link: https://entrackr.com/news/atomberg-sets-ipo-price-band-at-rs-120-127-eyes-rs-6969-cr-valuation-12876353
+  - Snippet: Consumer appliances maker Atomberg Technologies has fixed the price band for its upcoming initial public offering (IPO) at Rs 120-127 per share, valuing the company at around Rs 6,969 crore at the upper end of the band. The Rs 1,329.56 crore IPO will open for subscription on December 11 and close on December 15. The company will raise Rs 425 crore through a fresh issue, while existing investors will offload 7.12 crore shares worth Rs 904.56 cr...
+- **[India | Tier1_Editorial] [OPS_TURNAROUND] [Mint Markets] Lululemon share price crashes 7% after CEO warns 2027 will be a ‘reset year’ amid prolonged slump; will it rebound?** (2026-12-09 03:13 UTC)
+  - Link: https://www.livemint.com/market/stock-market-news/lululemon-share-price-crashes-7-after-ceo-warns-2027-will-be-a-reset-year-amid-prolonged-slump-will-it-rebound-11796784650158.html
+  - Snippet: Lululemon shares fell 7.1% in extended trading after CEO Heidi O’Neill warned that recovery would take another year. The company cut its sales and profit outlook after its steepest comparable-sales decline since the pandemic and plans to streamline products, exit footwear and reduce costs.
+- **[India | Tier2_Trade_Startup] [POLICY_REGULATION] [YourStory] Venture Catalysts forays into listed equities with launch of Ashv Holdings, in partnership with investor Hem Shah and InVed Research** (2026-12-08 07:39 UTC)
+  - Link: https://yourstory.com/2026/12/venture-catalysts-forays-into-listed-equities-launch-ashv-holdings-partnership-investor-hem-shah-inved-research
+  - Snippet: It is a SEBI-registered Category III AIF targeting an initial corpus of Rs300 crore for small- and micro-cap equities. Venture Catalysts, along with investor Hem Shah and InVed Research, has launched Ashv Holdings, a SEBI-registered Category III Alternative Investment Fund investing in listed sm
+- **[India | Tier2_Trade_Startup] [MA_CAPITAL] [YourStory] How Pratilipi built for India’s evolving storytelling landscape** (2026-12-09 03:47 UTC)
+  - Link: https://yourstory.com/2026/12/pratilipi-storytelling-platform-regional-languages-ipo
+  - Snippet: Pratilipi, the Bengaluru storytelling platform with over 21 million stories in 12 languages, plans an IPO and expects profitability from January 2027.
+- **[India | Tier1_Editorial] [POLICY_REGULATION] [Mint Markets] Dr Reddy's, Infosys, UNO Minda shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar** (2026-12-09 01:48 UTC)
+  - Link: https://www.livemint.com/market/stock-market-news/dr-reddys-infosys-uno-minda-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11796778761244.html
+  - Snippet: Indian stocks were poised for a muted Wednesday open as investors awaited the US Federal Reserve’s decision. Sensex slipped on Tuesday while Nifty edged higher. Jay Thakkar recommended futures trades in Dr Reddy’s, Infosys and UNO Minda, with Nifty support at 25,500 and resistance near 26,000.
+- **[India | Tier1_Editorial] [POLICY_REGULATION] [Mint Economy] India likely to conclude trade deal negotiations with US soon: Is New Delhi seeking a discounted tariff? | What we know** (2026-12-09 03:42 UTC)
+  - Link: https://www.livemint.com/economy/india-likely-to-conclude-trade-deal-negotiations-with-us-soon-is-new-delhi-seeking-a-discounted-tariff-what-we-know-11796786856726.html
+  - Snippet: Foreign Secretary Vikram Misri says India and the US are working to conclude trade negotiations in the coming days. A proposed 17% tariff rate could give Indian exporters an edge over Asian rivals, but key issues remain unresolved.
+- **[India | Tier1_Editorial] [POLICY_REGULATION] [Mint Markets] Indian shares set for positive start ahead of Fed rate decision** (2026-12-09 02:33 UTC)
+  - Link: https://www.livemint.com/market/stock-market-news/indian-shares-set-for-positive-start-ahead-of-fed-rate-decision-11796783328743.html
+  - Snippet: The US Federal Reserve is widely expected to raise rates by 25 basis points early Thursday India time and again in the first quarter of 2027, as it aims to rein in inflation that is nearly twice its 2% target.
+- **[India | Tier1_Editorial] [MA_CAPITAL] [Mint Markets] Top stocks to watch today: Aster DM, Adani Power, Britannia, Godrej Properties, HUDCO, Sky Gold, and 7 others in focus** (2026-12-09 02:32 UTC)
+  - Link: https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-aster-dm-adani-power-britannia-godrej-properties-hudco-sky-gold-and-7-others-in-focus-11796782212991.html
+  - Snippet: Mixed global signals point to a cautious start for the Sensex and Nifty. Business updates include Aster Hospitals’ planned Kerala facility, GQG Partners’ Adani Power stake sale, major real estate and infrastructure investments, and corporate fundraising, leadership and production developments.
+- **[India | Tier1_Official] [OFFICIAL] [RBI Press Releases] Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series III due on December 08, 2026** (2026-12-07 12:10 UTC)
+  - Link: https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64144
+  - Snippet: In terms of GOI notification F.No. 4(5)-B(W&M)/2021 dated May 12, 2021 (SGB 2021-22 Series III - Issue date June 08, 2021) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of issue of such Gold Bond on the date on which interest is payable. Accordingly, the next due date of premature redemption of the above tranche shall be on December 08, 2026. 2. Further, the redemption price of...
+- **[India | Tier1_Editorial] [OPS_TURNAROUND] [Mint Companies] Lululemon to Phase Out Footwear in New CEO’s First Major Shift** (2026-12-08 18:36 UTC)
+  - Link: https://www.livemint.com/companies/lululemon-to-phase-out-footwear-in-new-ceo-s-first-major-shift-11796754976133.html
+  - Snippet: Lululemon Athletica Inc. is pulling out of footwear, marking the yogawear maker’s first strategic shift under new Chief Executive Officer Heidi O’Neill.
+- **[India | Tier1_Editorial] [TECH_IMPL] [Mint Companies] Adani Group's big AI infrastructure bet: ₹1 lakh cr investment planned in Telangana over 5 years: What Jeet Adani said** (2026-12-08 15:20 UTC)
+  - Link: https://www.livemint.com/companies/news/adani-groups-big-ai-infrastructure-bet-1-lakh-cr-investment-planned-in-telangana-over-5-years-what-jeet-adani-said-11796741300655.html
+  - Snippet: Adani Group plans to invest nearly ₹1 lakh crore in Telangana’s data centre sector over five years, developing infrastructure with about 1.5 GW of capacity through AdaniConneX. Renewable energy will be central to expansion, though project-level investment details &amp; timelines have not been disclosed.
+- **[India | Tier1_Editorial] [MA_CAPITAL] [Mint Companies] Eternal, DMart to Meesho: India’s top 10 self-made companies and their valuations in 2026** (2026-12-08 17:35 UTC)
+  - Link: https://www.livemint.com/companies/news/eternal-dmart-to-meesho-india-s-top-10-self-made-companies-and-their-valuations-in-2026-11796750034369.html
+  - Snippet: Eternal topped the 2026 Indulge Global Hurun India Self-made 500 for the second year, valued at ₹3.23 lakh crore. DMart and InterGlobe Aviation followed. Lenskart and Groww recorded strong valuation gains, while Meesho rose to ninth place.
+- **[India | Tier1_Editorial] [MA_CAPITAL] [Mint Companies] Navi raises $100 million led by Elevation and Prosus as IPO plans gather pace** (2026-12-08 16:36 UTC)
+  - Link: https://www.livemint.com/companies/news/navi-raises-100-million-led-by-elevation-and-prosus-as-ipo-plans-gather-pace-11796734819276.html
+  - Snippet: The latest fundraise values Navi at $1.5 billion and comes ahead of its planned FY27 IPO, as the fintech firm expands its lending and payments businesses.
+- **[India | Tier1_Editorial] [POLICY_REGULATION] [Mint Companies] Vietnam fast-tracks $920 million Trump Tower in Hanoi as US tariff talks continue** (2026-12-09 02:31 UTC)
+  - Link: https://www.livemint.com/companies/vietnam-fast-tracks-920-million-trump-tower-in-hanoi-as-us-tariff-talks-continue-11796783516235.html
+  - Snippet: Vietnam fast-tracks $920 million Trump Tower in Hanoi as US tariff talks continue
+- **[India | Tier1_Editorial] [POLICY_REGULATION] [Mint Markets] US Fed Meeting Today Live Update: FOMC interest rate hike decision tonight; time in India, impact on Gold, Sensex, Nifty** (2026-12-09 05:37 UTC)
+  - Link: https://www.livemint.com/market/stock-market-news/us-fed-meeting-live-updates-fomc-interest-rate-decision-today-fed-chair-kevin-warsh-dow-jones-stock-markets-latestupdate-11796791962600.html
+  - Snippet: US Fed Meeting Live Updates: The US Fed meeting today is in focus as investors await the Fed interest rate decision today. The FOMC meeting today will offer clues on the Federal Reserve’s 2027 policy outlook, including the possibility of rate hikes. Check FOMC meeting today live updates for cues.
+- **[India | Tier1_Editorial] [MA_CAPITAL] [Mint Companies] Richemont is reviewing its involvement in De Beers acquisition, source says** (2026-12-08 21:00 UTC)
+  - Link: https://www.livemint.com/companies/richemont-is-reviewing-its-involvement-in-de-beers-acquisition-source-says-11796763638941.html
+  - Snippet: DE BEERS-M
+- **[India | Tier1_Editorial] [TECH_IMPL] [Mint Markets] Small-cap IT stock with history of 1:5 stock split, 1:1 bonus share jumps 19% after this AI update; do you own?** (2026-12-09 06:15 UTC)
+  - Link: https://www.livemint.com/market/stock-market-news/smallcap-it-stock-with-history-of-1-5-stock-split-1-1-bonus-share-jumps-19-after-this-ai-update-do-you-own-11796794424039.html
+  - Snippet: Small-cap IT stock under ₹50: Kellton Tech Solutions share price today opnened upside at ₹12 and touched an intraday high of ₹13.86 within a few minutes of the Opening Bell
+- **[India | Tier1_Editorial] [MA_CAPITAL] [Hindu BusinessLine Markets] FirstCry parent Brainbees’ arm Swara Baby Products lists largely flat on NSE, BSE** (2026-12-09 05:06 UTC)
+  - Link: https://www.thehindubusinessline.com/markets/firstcry-parent-brainbees-arm-swara-baby-products-lists-largely-flat-on-nse-bse/article71794175.ece
+  - Snippet: Swara Baby Products’ IPO was subscribed 66% on the final day of bidding, with demand driven by qualified institutional buyers
+- **[India | Tier2_Trade_Startup] [MA_CAPITAL] [Entrackr] InCred Holdings secures Rs 445 Cr from anchor investors ahead of Rs 1,494 Cr IPO** (2026-12-08 17:31 UTC)
+  - Link: https://entrackr.com/news/incred-holdings-secures-rs-445-cr-from-anchor-investors-ahead-of-rs-1494-cr-ipo-12878512
+  - Snippet: KKR-backed InCred Holdings has raised Rs 445.21 crore from anchor investors ahead of its initial public offering (IPO), which is set to open on December 9. The company allotted 3.42 crore equity shares to 19 anchor investors at Rs 130 per share, the upper end of its price band, according to its exchange filing. The anchor allocation saw participation from marquee investors, including SBI Mutual Fund, Quant Mutual Fund, BlackRock Global Funds, ...
+- **[India | Tier2_Trade_Startup] [MA_CAPITAL] [Entrackr] PhonePe to acquire Flipkart’s lending arm for Rs 56.7 Cr ahead of IPO** (2026-12-09 06:20 UTC)
+  - Link: https://entrackr.com/news/phonepe-to-acquire-flipkarts-lending-arm-for-rs-567-cr-ahead-of-ipo-12879645
+  - Snippet: Fintech major PhonePe is set to acquire Flipkart’s lending arm, Flipkart Finance Private Limited (FFPL), for an initial consideration of Rs 56.7 crore, ahead of its proposed initial public offering (IPO), according to an addendum to PhonePe’s updated draft red herring prospectus (UDRHP). PhonePe has signed a share purchase agreement dated December 3, 2026, with Flipkart Internet and Instakart Services to acquire 100% of FFPL. The transaction i...
+- **[India | Tier2_Trade_Startup] [MA_CAPITAL] [Inc42] [Update] Travelstack IPO Falls Short Of Full Subscription, Closes At 96%** (2026-12-08 14:25 UTC)
+  - Link: https://inc42.com/buzz/travelstack-ipo-issue-subscribed-65-on-day-3-so-far/
+  - Snippet: Update | December 8, 2026, 19:55 IST Traveltech company Travelstack’s IPO closed today after receiving muted interest. The public issue…
+- **[India | Tier1_Editorial] [MA_CAPITAL] [Hindu BusinessLine Markets] Veritas Finance IPO opens today in ₹333-351 price band** (2026-12-09 03:58 UTC)
+  - Link: https://www.thehindubusinessline.com/markets/veritas-finance-ipo-opens-today-in-333-351-price-band/article71794079.ece
+  - Snippet: Bids can be made for a minimum of 42 equity shares
+- **[India | Tier2_Trade_Startup] [MA_CAPITAL] [Inc42] PhonePe Turns Profitable, Posts Profit Of ₹201 Cr In H1 FY27** (2026-12-09 03:48 UTC)
+  - Link: https://inc42.com/buzz/phonepe-turns-profitable-posts-profit-of-%e2%82%b9201-cr-in-h1-fy27/
+  - Snippet: IPO-bound digital payments major PhonePe reported its first consolidated net profit of ₹201.2 Cr in the six months ended September…
+- **[India | Tier2_Trade_Startup] [MA_CAPITAL] [Inc42] InCred Raises ₹445 Cr From Anchor Investors Ahead Of IPO** (2026-12-08 15:49 UTC)
+  - Link: https://inc42.com/buzz/incred-raises-%e2%82%b9445-cr-from-anchor-investors-ahead-of-ipo/
+  - Snippet: Ahead of opening its IPO, fintech unicorn InCred Holdings has raised ₹445.2 Cr from anchor investors by allotting 3.43 Cr…
+- **[India | Tier2_Trade_Startup] [MA_CAPITAL] [Entrackr] Swara Baby Products makes flat debut on bourses after weak IPO response** (2026-12-09 05:45 UTC)
+  - Link: https://entrackr.com/news/swara-baby-products-makes-flat-debut-on-bourses-after-weak-ipo-response-12879384
+  - Snippet: Swara Baby Products made a muted stock market debut on Wednesday, with its shares listing at Rs 111 on the BSE, at par with the IPO price of Rs 111. On the NSE, the stock opened at Rs 112.10, a premium of around 1%. The listing comes after the company's downsized Rs 631.69 crore initial public offering (IPO) received a tepid response from investors, with the issue subscribed just 0.66 times. The company had initially planned to raise Rs 1,000 ...
+- **[India | Tier1_Editorial] [POLICY_REGULATION] [Hindu BusinessLine Markets] Sensex today | Stock Market Live: Sensex up 100 pts, Nifty near 25,900; Eternal shares up 6%** (2026-12-09 06:34 UTC)
+  - Link: https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-9-december-2026/article71791091.ece
+  - Snippet: Sensex, Nifty, Share Prices Live: Equity benchmarks Sensex and Nifty traded higher on Wednesday morning, ahead of the US Federal Reserve's policy decision due after market hours.
+- **[India | Tier2_Trade_Startup] [MA_CAPITAL] [Entrackr] A91 Partners to make 14X returns as Atomberg investors line up Rs 905 Cr IPO sell-off** (2026-12-08 08:36 UTC)
+  - Link: https://entrackr.com/news-analysis/a91-partners-to-make-14x-returns-as-atomberg-investors-line-up-rs-905-cr-ipo-sell-off-12876639
+  - Snippet: Consumer appliances maker Atomberg Technologies is set to deliver returns of up to 19X to some of its early investors through its upcoming initial public offering (IPO). Existing investors, including A91 Partners, Temasek, Jungle Ventures and Inflexor Ventures, are looking to offload shares worth Rs 904.56 crore through the offer for sale (OFS). Survam Partners is set to generate the highest returns at 19X on its investment. The investor is of...
+- **[India | Tier1_Editorial] [MA_CAPITAL] [Mint Economy] India may extend government bond tax benefits to foreign corporate debt investors, report says: What’s in the works?** (2026-12-08 10:57 UTC)
+  - Link: https://www.livemint.com/economy/india-may-extend-government-bond-tax-benefits-to-foreign-corporate-debt-investors-report-says-what-s-in-the-works-11796725839211.html
+  - Snippet: India is considering tax breaks for foreign investors in corporate bonds, including removing capital gains and withholding taxes, as it seeks to attract overseas funds. The proposal follow broader reforms to open debt markets and ease investment rules amid foreign outflows and pressure on the rupee.
+- **[India | Tier2_Trade_Startup] [MA_CAPITAL] [Entrackr] slice announces $100 Mn funding at $570 Mn valuation** (2026-12-08 11:00 UTC)
+  - Link: https://entrackr.com/news/slice-announces-100-mn-funding-at-570-mn-valuation-12877260
+  - Snippet: Digital banking startup slice has officially announced a $100 million funding round led by Goodwater Capital and Neo Group Private Equity Fund. The round was structured in two tranches. The first tranche closed in September 2026 at a post-money valuation of approximately Rs 4,200 crore ($450 million), while the second tranche values the company at Rs 5,300 crore ($570 million). New investor Kado Global also participated in the round, alongside...
+- **[India | Tier2_Trade_Startup] [POLICY_REGULATION] [Entrackr] PhonePe posts Rs 201 Cr net profit in H1 FY27; revenue grows 25%** (2026-12-09 05:13 UTC)
+  - Link: https://entrackr.com/fintrackr/phonepe-posts-rs-201-cr-net-profit-in-h1-fy27-revenue-grows-25-12879242
+  - Snippet: Walmart-backed digital payments platform PhonePe has turned profitable for the first time at the consolidated level, reporting a profit of Rs 201.2 crore in the first half of FY27, against a loss of Rs 1,249.7 crore in the corresponding period last year, according to documents filed by the company with SEBI. The company's revenue from operations grew 24.89% year-on-year to Rs 4,889 crore in H1 FY27 from Rs 3,914.5 crore in H1 FY26. Notably, th...
+- **[India | Tier1_Editorial] [POLICY_REGULATION] [Hindu BusinessLine Markets] SAT orders SEBI to share documents with Jane Street** (2026-12-09 06:32 UTC)
+  - Link: https://www.thehindubusinessline.com/markets/court-orders-markets-regulator-to-share-documents-with-jane-street/article71794363.ece
+  - Snippet: Jane Street approached SAT seeking documents from SEBI, which it said were crucial to its defence
+- **[India | Tier2_Trade_Startup] [Inc42] PhonePe To Acquire Flipkart’s Lending Arm For ₹56.7 Cr** (2026-12-09 06:08 UTC)
+  - Link: https://inc42.com/buzz/phonepe-to-acquire-flipkarts-lending-arm-for-%e2%82%b956-7-cr/
+  - Snippet: Fintech major PhonePe is set to acquire Flipkart’s lending arm, Flipkart Finance Pvt Ltd (FFPL), for ₹56.7 Cr, subject to…
+- **[India | Tier1_Editorial] [Mint Companies] Warren Buffett’s son recalls how the billionaire was like a father, says he always returned home in time for dinner** (2026-12-09 05:05 UTC)
+  - Link: https://www.livemint.com/companies/people/warren-buffett-s-son-recalls-how-the-billionaire-was-like-a-father-says-he-always-returned-home-in-time-for-dinner-11796791584774.html
+  - Snippet: In a New York Times essay, Peter Buffett recalls growing up with the billionaire investor, describing a childhood shaped by family, modest living, and values rather than wealth, while reflecting on his father's philosophy of philanthropy.
+- **[India | Tier1_Editorial] [Mint Companies] ALTÉRRA looks to deepen India bets, expand climate co-investments** (2026-12-09 03:29 UTC)
+  - Link: https://www.livemint.com/companies/news/altrra-looks-to-deepen-india-bets-expand-climate-coinvestments-11796783119543.html
+  - Snippet: The $30 billion Abu Dhabi-backed climate investment vehicle is seeking more global fund managers and a wider pool of institutional investors as it scales its clean-energy portfolio.
+- **[India | Tier1_Editorial] [Mint Companies] Microsoft: Manager convinces employee to quit with 8 months’ pay; Reddit says, ‘You are a flight risk’** (2026-12-09 05:41 UTC)
+  - Link: https://www.livemint.com/companies/news/microsoft-manager-convinces-employee-to-quit-with-8-months-pay-reddit-says-you-are-a-flight-risk-11796793841343.html
+  - Snippet: A Microsoft employee who accepted a voluntary exit offer worth eight months’ pay reconsidered before the withdrawal deadline. Their manager cited performance pressure and a bell-curve review system, leaving the employee unsure whether to stay.&nbsp;
+- **[India | Tier2_Trade_Startup] [Inc42] Ex-OfBusiness CBO Nitin Jain Joins Nurture Aerospace As Cofounder** (2026-12-08 10:13 UTC)
+  - Link: https://inc42.com/buzz/ex-ofbusiness-cbo-nitin-jain-joins-nurture-aerospace-as-cofounder/
+  - Snippet: Nitin Jain, cofounder of OfBusiness and its lending arm Oxyzo, has joined defence tech startup Nurture Aerospace as a cofounder. …
+- **[India | Tier1_Editorial] [Mint Companies] JSW seeks up to $300 million for electric fleet business** (2026-12-09 00:31 UTC)
+  - Link: https://www.livemint.com/companies/news/jsw-eco-mobility-electric-bus-business-funding-11796726491337.html
+  - Snippet: JSW Eco Mobility plans its first external funding round, targeting $250-300 million to finance fleet expansion. The company has contracts to deploy 1,200 electric buses in Karnataka and Haryana and may partner with manufacturers beyond JSW Greentech.
+- **[India | Tier1_Editorial] [Hindu BusinessLine Markets] Gift Nifty points to a steady start for Indian stocks despite weak Asian markets** (2026-12-09 02:54 UTC)
+  - Link: https://www.thehindubusinessline.com/markets/gift-nifty-points-to-a-steady-start-for-indian-stocks-despite-weak-asian-markets/article71794031.ece
+  - Snippet: Gift Nifty rules at 26,080 as against Nifty futures close of 26,095
+- **[India | Tier1_Editorial] [Mint Companies] Adani Green doubles down on battery storage at Khavda, takes capacity to 10.14 GWh: What it means for India** (2026-12-08 17:22 UTC)
+  - Link: https://www.livemint.com/companies/news/adani-green-doubles-down-on-battery-storage-at-khavda-takes-capacity-to-10-14-gwh-what-it-means-for-india-11796744073458.html
+  - Snippet: Adani Green said its Khavda's battery system can store 1 crore units of electricity, equivalent to the battery capacity of 2.5 lakh mid-sized electric cars.
+- **[India | Tier1_Editorial] [Mint Economy] India’s CSR directed over ₹2 trillion into social spending—has it worked?** (2026-12-08 05:05 UTC)
+  - Link: https://www.livemint.com/economy/india-csr-spending-poor-states-regional-inequality-maharashtra-bihar-11796648577307.html
+  - Snippet: Under India’s mandatory CSR law, corporate spending has grown past ₹2 trillion since 2014, yet funds remain disproportionately concentrated in prosperous, highly industrialized states rather than regions with acute developmental needs.
+- **[India | Tier1_Editorial] [Mint Economy] E-way bill generation falls 17.7% in November after hitting four-month high in October** (2026-12-07 16:08 UTC)
+  - Link: https://www.livemint.com/economy/e-way-bill-generation-falls-17-7-november-four-month-high-october-diwali-festive-season-11796655143378.html
+  - Snippet: November's decline followed a festive-season surge in October, when e-way bill generation rose 10.4% month-on-month to a four-month high; tax experts attribute the fall to Diwali-related timing rather than a slowdown in goods movement.
+- **[India | Tier1_Editorial] [Hindu BusinessLine Markets] Indian bonds bolted in place as Fed decision looms** (2026-12-09 06:07 UTC)
+  - Link: https://www.thehindubusinessline.com/markets/indian-bonds-bolted-in-place-as-fed-decision-looms/article71794285.ece
+  - Snippet: Benchmark 6.94% ​2036 India bond yield little changed ⁠from Tuesday’s close at 7.288%
+- **[India | Tier1_Editorial] [Mint Markets] Gold, silver rates today, 9 December: Can MCX gold price hit ₹1.50 lakh, silver price ₹2 lakh after US Fed meeting?** (2026-12-09 03:29 UTC)
+  - Link: https://www.livemint.com/market/commodities/gold-silver-rates-today-9-december-can-mcx-gold-price-hit-rs-1-50-lakh-silver-price-rs-2-lakh-after-us-fed-meeting-11796782276995.html
+  - Snippet: Gold, silver rates today, 9 December: Experts predict high volatility in gold, silver prices today as investor are expected to wait for the final outcome of the US Fed meeting
+- **[India | Tier1_Editorial] [Mint Markets] Adani Power share price falls 5.5% after block deals; should you buy, sell or hold? Stock up 32% in 1 year** (2026-12-09 03:25 UTC)
+  - Link: https://www.livemint.com/market/stock-market-news/adani-power-share-price-falls-5-5-after-block-deals-should-you-buy-sell-or-hold-stock-up-32-in-1-year-11796786141923.html
+  - Snippet: Adani Power share price: According to NSE data, GQG Partners and Goldman Sacha Trust II sold Adani Power shares via block trades on Tuesday. Post this, Adani Power stock came under heavy selling pressure and closed 5.5 per cent lower at ₹186.94.
+- **[India | Tier1_Editorial] [Mint Economy] UP contributes 3.2% of direct taxes despite 17% population; Telangana emerges as sixth-largest contributor: Deloitte** (2026-12-09 00:30 UTC)
+  - Link: https://www.livemint.com/economy/uttar-pradesh-3-2-direct-taxes-telangana-sixth-largest-contributor-deloitte-11796717845690.html
+  - Snippet: Experts said UP’s low direct tax contribution despite its large population underscores the need to expand its industrial and services base and create more formal and higher-paying jobs.
+- **[India | Tier1_Editorial] [Hindu BusinessLine Markets] Stocks in focus, Dec 9: Godrej Consumer, SpiceJet, Godrej Properties, Dhampur Bio, HUDCO, DCM Shriram, TTK Prestige, Tonbo Imaging, KPI Green Energy** (2026-12-09 02:30 UTC)
+  - Link: https://www.thehindubusinessline.com/markets/stocks-in-focus-dec-9-godrej-consumer-spicejet-godrej-properties-dhampur-bio-hudco-dcm-shriram-ttk-prestige-tonbo-imaging-kpi-green-energy/article71793998.ece
+  - Snippet: Here are the stocks that are likely to see significant action today
+- **[India | Tier1_Editorial] [Hindu BusinessLine Markets] Crude oil prices edge higher on reports of continued attacks on vessels, energy infrastructure** (2026-12-09 04:40 UTC)
+  - Link: https://www.thehindubusinessline.com/markets/commodities/crude-oil-prices-edge-higher-on-reports-of-continued-attacks-on-vessels-energy-infra/article71794145.ece
+  - Snippet: Brent crude trades at $90.85 and WTI at $82.37, while MCX crude oil futures gain up to 0.54% amid escalating tensions in West Asia.
+- **[India | Tier1_Editorial] [Hindu BusinessLine Markets] Monomark Engineering shares make strong debut, trade 30% higher on BSE** (2026-12-09 05:13 UTC)
+  - Link: https://www.thehindubusinessline.com/markets/monomark-engineering-shares-make-strong-debut-trade-30-higher-on-bse/article71794220.ece
+  - Snippet: The stock listed at a 24% premium of ₹80.60 on the BSE, against its issue price of ₹65
+- **[India | Tier1_Editorial] [Hindu BusinessLine Markets] Britannia invests ₹200 crore in NIIF Infrastructure Finance through preference shares** (2026-12-09 05:32 UTC)
+  - Link: https://www.thehindubusinessline.com/companies/britannia-invests-200-crore-in-niif-infrastructure-finance-through-preference-shares/article71794236.ece
+  - Snippet: The company has been allotted 20,000 NCRPS of face value and issue price of ₹1 lakh each on a private placement basis
+- **[India | Tier1_Editorial] [Hindu BusinessLine Markets] Sensex up 301 points at 84,708 in early trade, markets eye Fed policy announcement** (2026-12-09 04:14 UTC)
+  - Link: https://www.thehindubusinessline.com/markets/sensex-up-301-points-at-84708-markets-eye-fed-policy-announcement/article71794124.ece
+  - Snippet: SBI Life was the top loser on the Nifty50, falling 1.37% to ₹1,796
+- **[India | Tier1_Editorial] [Hindu BusinessLine Markets] SP Apparels to invest ₹25 crore in retail subsidiary** (2026-12-09 04:25 UTC)
+  - Link: https://www.thehindubusinessline.com/companies/sp-apparels-to-invest-25-crore-in-retail-subsidiary/article71794043.ece
+  - Snippet: SP Apparels currently holds 72.99 lakh equity shares in SPRVL, which is engaged in apparel retailing and distribution
+- **[India | Tier1_Editorial] [Hindu BusinessLine Markets] Rupee rises 3 paise to 92.61 against US dollar in early trade** (2026-12-09 04:25 UTC)
+  - Link: https://www.thehindubusinessline.com/markets/forex/rupee-rises-3-paise-to-9261-against-us-dollar-in-early-trade/article71794142.ece
+  - Snippet: Rupee lifted by easing crude oil prices and decline in US Treasury yields
+- **[India | Tier1_Editorial] [Mint Markets] Eternal shares hit new 52-week high; stock up 60% in 6 months: What's driving the rally? Should you buy, sell or hold?** (2026-12-09 05:01 UTC)
+  - Link: https://www.livemint.com/market/stock-market-news/eternal-shares-hit-new-52-week-high-stock-up-60-in-6-months-whats-driving-the-rally-should-you-buy-sell-or-hold-11796791800820.html
+  - Snippet: Eternal share price target: Eternal shares have outperformed the markets, surging 60 per cent in the past six months. Analyst has recommended buy rating on Eternal stock for a target price of ₹475.
+- **[India | Tier1_Editorial] [Mint Companies] Who is Rakesh Singh? Meet top executive who has quit HDFC Bank in first major senior management exit under Anup Bagchi** (2026-12-08 16:38 UTC)
+  - Link: https://www.livemint.com/companies/people/who-is-rakesh-singh-meet-top-executive-who-has-quit-hdfc-bank-in-first-major-senior-management-exit-under-anup-bagchi-11796745468874.html
+  - Snippet: Rakesh Singh, HDFC Bank’s group head of private banking, international banking and financial institutions, has resigned to pursue other interests. His departure takes effect on February 28, 2027, after nearly 16 years at the bank. HDFC has not announced his replacement.
+- **[India | Tier1_Editorial] [Mint Markets] Fortis Healthcare bets on Gleneagles’ profitability improvement to unlock value** (2026-12-09 05:39 UTC)
+  - Link: https://www.livemint.com/market/mark-to-market/fortis-healthcare-gleneagles-deal-fortis-healthcare-share-price-health-industry-11796790933236.html
+  - Snippet: Fortis expects to benefit from higher patient referrals between hospitals, better access to specialized treatments and higher retention of doctors.
+- **[India | Tier1_Editorial] [Mint Markets] LIC, SBI Life, HDFC Life, Niva Bupa to ICICI Pru: Best insurance stock to buy after IRDAI's crackdown on mis-selling** (2026-12-09 05:24 UTC)
+  - Link: https://www.livemint.com/market/stock-market-news/lic-sbi-life-hdfc-life-niva-bupa-to-icici-pru-best-insurance-stock-to-buy-after-irdais-crackdown-on-misselling-11796790797357.html
+  - Snippet: IRDAI’s biggest focus is overhauling insurance distribution and commissions to curb mis-selling and lower costs for buyers
+- **[India | Tier1_Editorial] [Mint Markets] Swiggy shares crash to record low, before bouncing 10%: What's happening? Instamart's 10-city exit sparks jitters | Buy?** (2026-12-09 05:32 UTC)
+  - Link: https://www.livemint.com/market/stock-market-news/swiggy-shares-crash-to-record-low-before-bouncing-10-whats-happening-instamarts-10-city-exit-sparks-jitters-buy-11796793929450.html
+  - Snippet: Swiggy shares rebounded as much as 10% after hitting a record low, despite remaining sharply below their 52-week high. The recovery followed reports that Instamart plans to exit 10 smaller markets amid intensifying competition and pressure to curb losses.
+- **[India | Tier1_Editorial] [Mint Companies] Godrej Consumer Products Taps Unilever, Jubilant Veteran Suman Hegde as CFO** (2026-12-08 16:06 UTC)
+  - Link: https://www.livemint.com/companies/godrej-consumer-products-taps-unilever-jubilant-veteran-suman-hegde-cfo-gcpl-sudhir-sitapati-vishal-kedia-11796737544612.html
+  - Snippet: Hegde, who recently resigned as CFO of Jubilant FoodWorks, will take over from interim CFO Vishal Kedia as GCPL navigates a broader leadership transition following the exit of former chief executive Sudhir Sitapati.
+- **[India | Tier1_Editorial] [Mint Markets] PhysicsWallah share price surges 8% today, nears 52-week high: What's driving rally in edutech stock? | Check target** (2026-12-09 06:16 UTC)
+  - Link: https://www.livemint.com/market/stock-market-news/physicswallah-share-price-surges-8-today-nears-52-week-high-whats-driving-rally-in-edutech-stock-check-target-11796795979668.html
+  - Snippet: PhysicsWallah shares rose 8% to ₹149, nearing their 52-week high, as acquisitions, a new technology chief and ambitious FY30 targets lifted investor interest.&nbsp;
+- **[India | Tier1_Editorial] [Mint Markets] Why Trident shares surged 9% today? What's boosting small-cap stock under ₹50 post over 50% wealth erosion in 5 years** (2026-12-09 04:12 UTC)
+  - Link: https://www.livemint.com/market/stock-market-news/why-trident-shares-surged-9-today-whats-boosting-small-cap-stock-under-rs-50-post-over-50-wealth-erosion-in-5-years-11796788994811.html
+  - Snippet: Trident shares rose as much as 8.7% after the company received a US patent for a fitted-sheet design. Its elastic retention and tightening mechanism is intended to prevent sheets from wrinkling, loosening or bunching. Trident said the patent strengthens its intellectual property portfolio.
+- **[India | Tier1_Editorial] [Mint Markets] Ola Electric shares jump 8% after brutal losing streak: Can this EV stock recover from its 80% crash from record high?** (2026-12-09 04:45 UTC)
+  - Link: https://www.livemint.com/market/stock-market-news/ola-electric-shares-jump-8-after-brutal-losing-streak-can-this-ev-stock-recover-from-its-80-crash-from-record-high-11796790740918.html
+  - Snippet: Ola Electric shares rebounded more than 8% after two sessions of losses, but the company faces falling registrations and market share, strong competition, and concerns about cash generation.&nbsp;
+- **[India | Tier1_Editorial] [Mint Companies] Nuvama, Cushman & Wakefield real estate platform eyes larger deals with new ₹5,000 crore fund** (2026-12-08 15:15 UTC)
+  - Link: https://www.livemint.com/companies/news/nuvama-cushman-wakefield-real-estate-platform-eyes-larger-deals-with-new-5-000-crore-fund-11796732826388.html
+  - Snippet: Nuvama Asset Management and Cushman &amp; Wakefield's real estate platform is launching a ₹5,000-crore second fund to invest in premium office assets across six major cities, building on strong investor demand for its first fund.&nbsp;
+- **[Global | Tier1_Editorial] [PAYWALLED] [MA_CAPITAL] [WSJ US Business] A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour** (2026-12-08 02:00 UTC)
+  - Link: https://www.wsj.com/business/deals/spacex-tesla-merger-talks-valuation-9f34f42c?mod=pls_whats_news_us_business_f
+  - Snippet: Many investors saw a merger as a foregone conclusion until the companies announced deal talks were off.
+- **[Global | Tier1_Editorial] [PAYWALLED] [MA_CAPITAL] [Nikkei Asia] Musk's Tesla, SpaceX end merger talks as China, Terafab questions linger** (2026-12-07 19:39 UTC)
+  - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxQNFZTV0oxVWtzeE1uMmVycmtUbl9YeFZKeF8ycmlZQ2RzY29DcDFnN3piaGdNWkpuZkE3bXpFaXBnWjNVWC1TN2FqUVQ4dkhUY1liZlhHYXFSYm9KX2ZDQlc0d3dvVmtYY1hTRFZITzlXR1NNVWtHVXhtUml0Q3BNV1NRN3dkeFZYMXI2djRnSl9UZWYxdjVRMDdJcTY5dTBWWG92RGlMOHBVV0ljQ3dBb2xCRDQ?oc=5
+  - Snippet: Musk's Tesla, SpaceX end merger talks as China, Terafab questions linger Nikkei Asia
+- **[Global | Tier1_Editorial] [PAYWALLED] [MA_CAPITAL] [Financial Times] US budget watchdog chief warns of reckoning over ballooning debt** (2026-12-09 05:00 UTC)
+  - Link: https://www.ft.com/content/ac867f55-1e5e-44ae-8e6f-cef9e7520d0b?syn-25a6b1a6=1
+  - Snippet: Departing Congressional Budget Office director Phillip Swagel is still optimistic that the country has time to avert the worst
+- **[Global | Tier2_Trade_Startup] [MA_CAPITAL] [TECH_IMPL] [Techmeme] Sources: ex-OpenAI COO Brad Lightcap is in talks to raise ~$300M led by Thrive at a ~$1.3B valuation for Exponential, which works on energy for data centers (Bloomberg)** (2026-12-09 00:50 UTC)
+  - Link: https://www.techmeme.com/261208/p64#a261208p64
+  - Snippet: Bloomberg : Sources: ex-OpenAI COO Brad Lightcap is in talks to raise ~$300M led by Thrive at a ~$1.3B valuation for Exponential, which works on energy for data centers — - Thrive Capital set to lead $300 million funding round — Brad Lightcap to focus on AI energy supply bottleneck
+- **[Global | Tier1_Editorial] [MA_CAPITAL] [TECH_IMPL] [Reuters Business] Global debt hits record $372 trillion as AI, sovereigns compete for cash** (2026-12-09 01:05 UTC)
+  - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxNZFJmalB5bDVsX3JwSVFaU2dFWGF2UG9uVWZ3ZEUtZTZzT0JQNGZGX0gzckozcGVwTURSQ2gtNmFhdGlxdHJDbnRSNm5zSGQtOUVXbWhfLXJxMHhwQWdDbnVMRjI2cWhBVVdFeXY1Z3l0aGtkbGFtakxaTUdQRmRrSWpiRG1zVGNGXzRsdnlwSUpYQnVNRTJoSV9NeTRkNWZuMzlpb1V2c3pIS2tF?oc=5
+  - Snippet: Global debt hits record $372 trillion as AI, sovereigns compete for cash Reuters
+- **[Global | Tier1_Official] [OFFICIAL] [POLICY_REGULATION] [SEC Press Releases] SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets** (2026-12-08 14:06 UTC)
+  - Link: https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets
+  - Snippet: The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non…
+- **[Global | Tier1_Official] [OFFICIAL] [POLICY_REGULATION] [SEC Press Releases] SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme** (2026-12-07 17:58 UTC)
+  - Link: https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme
+  - Snippet: The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…
+- **[Global | Tier1_Editorial] [PAYWALLED] [OPS_TURNAROUND] [WSJ US Business] Accenture Didn’t Flinch in Firing Its Americas CEO. He Forfeits Nearly $14 Million.** (2026-12-09 03:00 UTC)
+  - Link: https://www.wsj.com/business/accenture-didnt-flinch-in-firing-its-americas-ceo-he-forfeits-nearly-14-million-8622bc01?mod=pls_whats_news_us_business_f
+  - Snippet: After Nvidia looked past Jensen Huang’s misbehavior, the consulting giant’s swift ouster of a top executive is reminding companies where the line remains.
+- **[Global | Tier1_Official] [OFFICIAL] [POLICY_REGULATION] [SEC Press Releases] SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors** (2026-12-07 17:09 UTC)
+  - Link: https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently
+  - Snippet: The Securities and Exchange Commission today charged co-founders Fawn and Keith Weaver, former CFO Michael Senzaki, and Shelbyville, Tennessee-based whiskey company Uncle Nearest for fraudulently raising more than $136 million from investors, many of…
+- **[Global | Tier1_Official] [OFFICIAL] [POLICY_REGULATION] [SEC Press Releases] SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets** (2026-12-08 12:10 UTC)
+  - Link: https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american
+  - Snippet: The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…
+- **[Global | Tier1_Editorial] [PAYWALLED] [TECH_IMPL] [Bloomberg] ByteDance Reshuffles Leadership to Quicken AI Development** (2026-12-09 02:44 UTC)
+  - Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxOLWFUaGRVVGs0VE9yR2NqUzEtV19sdF85X3FDcHFRZjFhclJoUmVfXzFqbWRBekp2Vzlha2Q2ZE52RkRSUTh5LVRMMnl5dldDYTlrOUdtZWgyc3dpZXpIcGJKNmF2ajU0bW1EVW90d3VSaV9NajRCZ3hjWm1LUllkR1h4TlJ0R3N0bWJuZ19KTV9SN1RCcFNrUFpRZDdlZUlBdFAyM0FPTU1YNHFP?oc=5
+  - Snippet: ByteDance Reshuffles Leadership to Quicken AI Development Bloomberg
+- **[Global | Tier1_Editorial] [PAYWALLED] [TECH_IMPL] [Bloomberg] Treasuries Gain Across the Curve as Traders Eye AI Trade Risks** (2026-12-09 04:37 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxNN09yNE1lb19QMTNuSDJmOU5IOEtaOGFLOGlFd3dXZ2RIRl9lbG1PVUpWRnhQWDA4dlRsT3VwYlp6eEZaN1pCSVl3V0tIcW9OOTZqOGdrNTZVc3gwaDU4dzh5WUE4c3pnbngxd0VpdHpCWVdGMW5QeEd4ZjV5WF9iQUNoMkRobTNTV0ZKNkIzX3g4NkhWbVBWcUUyTlZpNV9fU0drbEhodTJTUS1wZGZvU0s5Yw?oc=5
+  - Snippet: Treasuries Gain Across the Curve as Traders Eye AI Trade Risks Bloomberg
+- **[Global | Tier2_Trade_Startup] [MA_CAPITAL] [TECH_IMPL] [TechCrunch] Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round** (2026-12-08 22:54 UTC)
+  - Link: https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/
+  - Snippet: Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.
+- **[Global | Tier1_Editorial] [PAYWALLED] [Bloomberg] DOJ Case Renews Focus on What Nvidia Knew of Alleged Smuggling** (2026-12-09 01:22 UTC)
+  - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxOMWk5cHlEcGsyY3lzcjAxdmJSazlFZTFEWnJhZWdKMFZNak1LakdibFd6dmJIeWpNT0FqQVZ2WGRpMDkzeGNKaGZmNUU5RWxXeWlVLUdjeEJfZWYzSmJvenJXTm9KSnEyMEVQNjlEd0EyUkNLRjRoXzFFalNKUXlvNThnbGoyQVB1Z2x0Q1RTSzhOaHRLbFI1UTF5eUNMWk9iZnRrendKN3Fpd3lQcmlhWThvLVhFSmc?oc=5
+  - Snippet: DOJ Case Renews Focus on What Nvidia Knew of Alleged Smuggling Bloomberg
+- **[Global | Tier1_Editorial] [PAYWALLED] [WSJ US Business] Petco Expects Full-Year Sales Decline Amid Industry Headwinds** (2026-12-08 21:57 UTC)
+  - Link: https://www.wsj.com/business/earnings/petco-expects-full-year-sales-decline-amid-industry-headwinds-ae07f6a6?mod=pls_whats_news_us_business_f
+  - Snippet: The pet-supplies retailer now expects full-year sales to fall 0.5% to 0.3%, down from its previous outlook of sales flat to up 1.5% year over year.
+- **[Global | Tier1_Editorial] [PAYWALLED] [Financial Times] Surging dollar hits lucrative carry trades** (2026-12-09 04:00 UTC)
+  - Link: https://www.ft.com/content/b86fb1a2-f147-4a71-8da1-8376b93f8bc5?syn-25a6b1a6=1
+  - Snippet: Growing expectations of US interest rate rises have increased appeal of greenback and weighed on emerging market and commodity currencies
+- **[Global | Tier1_Editorial] [TECH_IMPL] [Reuters Business] AI-related surge in imports keeps US trade deficit under pressure** (2026-12-08 16:52 UTC)
+  - Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDR6cHVocXo1UGEzU0lIZ0tGdUY2RDhLV3hWS1Z6SnNWdngxZVZDc2xWYmFwUDZKZ2NCNVV0RHIxUEs4V093aDJQQzhGNE5meEhsNUthdTlsU3hPUWtUM2laaklsREhsYUloVHZyMUZWNlYxQkFoMDl2c2V5ZmR3eHg2YmZyUWZDM01LejE4ZGZsNUMtamdWTmZyN0kxaFg1MlIwMA?oc=5
+  - Snippet: AI-related surge in imports keeps US trade deficit under pressure Reuters
+- **[Global | Tier1_Editorial] [PAYWALLED] [Bloomberg] US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress** (2026-12-09 00:12 UTC)
+  - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU1ZdFlCQ3NzUFItd3lVRkdSdk8xVURaWVlEMUxoQ2JmZWx2RjhzZzB6cXNJV0dwaDFHd1pqbDJTZW5Td2xWeWZMcXVMb3pwRjAtMVd6MmZFZ0RFUkJQZVpqS3h4Z0dURmgyVS16Q3I5QklKRHEzd3JmN0xPSGo5RjlRUERPWW9lUWtGTHhzY04wVlBwaThSTFpWZm42QkNaSjQ0S1ZHNFFKYm9tT3J1OEJSZG5iZw?oc=5
+  - Snippet: US Export Curbs on Nvidia Chips, ASML Tools Set to Pass Congress Bloomberg
+- **[Global | Tier1_Editorial] [PAYWALLED] [Bloomberg] Nvidia Rushes to File 10-Q With Key Fundraising Tool at Risk** (2026-12-09 01:22 UTC)
+  - Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxOcFZIUnppNEY4YXdNRUx6UHBVNjd5Q2lvS1plRVp0RWtDb2o3WkxFLWhacXBnY1lUaV9FWi1GbmRrYng4VGI5TnJ6Y3o3U2FFQk90ZXN5aFBBTWw0ZTNFTDNKTGFYcDlNcVVQM0dsVHIzVGI0TXRGR29MOGFHVHNTeUxjRGxJdm1ReUk3d3ZpOHdqNkk1R0JwTnF1aHpaNG5lYmU5ZlRsM2JKNzg4Sm1jNQ?oc=5
+  - Snippet: Nvidia Rushes to File 10-Q With Key Fundraising Tool at Risk Bloomberg.com
+- **[Global | Tier1_Editorial] [PAYWALLED] [Bloomberg] Morgan Stanley Cuts Brent Crude Forecast as 2027 Surplus Looms** (2026-12-09 02:54 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxOaDE2cTNPTm1jTG02aWpzajRwZHlyRExTaTI0aE0ySUV5MkExcjFNRGlaSGlMWGNzcTlSbWpHZVZXYWFTekg1SnZ4QTFEUlRORlBpWk9JRjQxVzRZTk1weFFFeTFGU2VicmhMekJWaUhWeVVxUEtNWE9DaTdjSHk1c3pPVExMZ1A4U0V3Q0twWTdsOEEzU2tKc2thRm1acy1XUGFDQWhwWlR0bVpYa3hDT2xacw?oc=5
+  - Snippet: Morgan Stanley Cuts Brent Crude Forecast as 2027 Surplus Looms Bloomberg.com
+- **[Global | Tier1_Editorial] [PAYWALLED] [Bloomberg] Singapore Exchange Aims to Start Prediction Market in Asia First** (2026-12-09 01:59 UTC)
+  - Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxQOVc4clhVS3hHNUtaR1l6NnZCR3FoeXFPVU5BSTN0eC1HdnNMQWhCZlFSWkZlVjV6YVQ0VUVvWFd3dzB0V2c5ajRWOVAyUTVFcWcyUkYwMDZoYVkwVnlNOUJGUkJiVC1neDlTUzNTdklDcVpUVlVSb1hlZlZsb1Z0anVodTNuT2hua2RQa1VvOXp0eDV3WGVyS1k4aUdpa3ZMSkNsMlJVd3FtS1pSZHhzTjRsdGpLdw?oc=5
+  - Snippet: Singapore Exchange Aims to Start Prediction Market in Asia First Bloomberg
+- **[Global | Tier2_Trade_Startup] [MA_CAPITAL] [Techmeme] Sources: Polymarket's attempt to raise $1B at a $20B+ valuation has been held up amid investor concerns over competition from Kalshi and the political backlash (Financial Times)** (2026-12-09 05:45 UTC)
+  - Link: https://www.techmeme.com/261209/p1#a261209p1
+  - Snippet: Financial Times : Sources: Polymarket's attempt to raise $1B at a $20B+ valuation has been held up amid investor concerns over competition from Kalshi and the political backlash — The prediction market operator has fallen behind rival Kalshi while US Democrats have promised to crack down on the sector
+- **[Global | Tier1_Editorial] [PAYWALLED] [Financial Times] Polymarket’s $1bn fundraising held up as investors fret over political backlash** (2026-12-09 05:00 UTC)
+  - Link: https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234?syn-25a6b1a6=1
+  - Snippet: The prediction market operator has fallen behind rival Kalshi while US Democrats have promised to crack down on the sector
+- **[Global | Tier1_Editorial] [PAYWALLED] [WSJ US Business] Gold Fields Walks Away From $25 Billion Northern Star Bid After Being Rebuffed** (2026-12-08 15:23 UTC)
+  - Link: https://www.wsj.com/business/deals/northern-star-rejects-latest-25-billion-bid-by-gold-fields-declines-to-talk-a9473396?mod=pls_whats_news_us_business_f
+  - Snippet: South Africa’s Gold Fields withdrew its bid to take over Northern Star Resources after Australia’s biggest gold miner rejected an offer and declined to open talks.
+- **[Global | Tier1_Editorial] [PAYWALLED] [WSJ US Business] Samsung to Buy Modexus Solutions** (2026-12-08 23:30 UTC)
+  - Link: https://www.wsj.com/business/deals/samsung-to-buy-modexus-solutions-9bd09d37?mod=pls_whats_news_us_business_f
+  - Snippet: Samsung Electronics has entered an agreement to acquire Modexus Solutions for about $14.5 billion in cash.
+- **[Global | Tier1_Editorial] [PAYWALLED] [WSJ US Business] Health Care Roundup: Market Talk** (2026-12-08 22:03 UTC)
+  - Link: https://www.wsj.com/business/health-care-roundup-market-talk-27b29351?mod=pls_whats_news_us_business_f
+  - Snippet: Find insight on Ipsen, Siemens Healthineers and more in the latest Market Talks covering the health care sector.
+- **[Global | Tier1_Editorial] [PAYWALLED] [WSJ US Business] Lululemon Exits Footwear, Cuts Outlook Amid Sluggish Holiday Sales** (2026-12-08 23:12 UTC)
+  - Link: https://www.wsj.com/business/earnings/lululemon-exits-footwear-cuts-outlook-amid-sluggish-holiday-sales-cec07f43?mod=pls_whats_news_us_business_f
+  - Snippet: The sportwear company now expects revenue to be $10.26 billion to $10.36 billion for the full year after another quarter of declining performance.
+- **[Global | Tier1_Editorial] [PAYWALLED] [WSJ US Business] The $220,000 VIP Service Offering Exclusive Access at Sporting Events and Concerts** (2026-12-09 03:00 UTC)
+  - Link: https://www.wsj.com/business/media/the-220-000-vip-service-offering-exclusive-access-at-sporting-events-and-concerts-9665002a?mod=pls_whats_news_us_business_f
+  - Snippet: Fox’s Arena is charging top dollar as wealthy patrons expect increasingly luxurious perks at concerts and sporting events.
+- **[Global | Tier2_Trade_Startup] [MA_CAPITAL] [TechCrunch] Elon Musk’s Tesla-SpaceX mega-merger was never going to add up** (2026-12-08 23:54 UTC)
+  - Link: https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/
+  - Snippet: A whole list of reasons killed the merger. Even so, these companies will continue to get closer.
+- **[Global | Tier1_Editorial] [PAYWALLED] [WSJ US Business] Federal Agency Scraps Company Race and Sex Reporting Rules** (2026-12-08 21:52 UTC)
+  - Link: https://www.wsj.com/business/eeoc-scraps-company-race-and-sex-reporting-rules-76d6e57f?mod=pls_whats_news_us_business_f
+  - Snippet: The U.S. Equal Employment Opportunity Commission has said the collection of these data could be unconstitutional.
+- **[Global | Tier1_Editorial] [PAYWALLED] [WSJ US Business] Why Boeing Can’t Make Wings Fast Enough to Keep Up With 737 MAX Orders** (2026-12-09 01:00 UTC)
+  - Link: https://www.wsj.com/business/airlines/why-boeing-cant-make-wings-fast-enough-to-keep-up-with-737-max-orders-cbcd3550?mod=pls_whats_news_us_business_f
+  - Snippet: Precision-drilling snags are among the issues cropping up at a decades-old plant that the plane maker is pushing toward record production levels.
+- **[Global | Tier1_Editorial] [PAYWALLED] [WSJ US Business] Amazon Expands Same-Day Grocery Delivery to More Than 3,000 U.S. Cities** (2026-12-08 19:27 UTC)
+  - Link: https://www.wsj.com/business/retail/amazon-expands-same-day-delivery-to-more-than-3-000-u-s-cities-ae54e317?mod=pls_whats_news_us_business_f
+  - Snippet: Amazon continues to invest in its grocery business, expanding its same-day delivery capabilities to more than 3,000 cities and towns across the U.S. to better compete with rival Walmart.
+- **[Global | Tier1_Editorial] [PAYWALLED] [Financial Times] Houthi attack on Saudi Arabia’s Kingdom Tower injures 13** (2026-12-09 02:00 UTC)
+  - Link: https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1
+  - Snippet: Strike is latest to target skyscrapers in the heart of Riyadh
+- **[Global | Tier1_Editorial] [PAYWALLED] [Financial Times] Young people’s financial desperation is being exploited** (2026-12-09 05:00 UTC)
+  - Link: https://www.ft.com/content/c1bf71b0-14a0-41da-87c8-cd789648538e?syn-25a6b1a6=1
+  - Snippet: Poor financial literacy and predatory products threaten young investors who are locked out of traditional routes to economic security
+- **[Global | Tier1_Editorial] [PAYWALLED] [Financial Times] Investors bet on higher interest rates into 2029** (2026-12-09 05:00 UTC)
+  - Link: https://www.ft.com/content/44011f93-07c1-452a-8337-cd96a34acab8?syn-25a6b1a6=1
+  - Snippet: Markets expect borrowing costs to remain above current levels across major economies despite economists’ predictions of inflation easing
+- **[Global | Tier1_Editorial] [PAYWALLED] [Financial Times] Trump aide Natalie Harp emailed Fed officials to demand rate cut** (2026-12-09 04:51 UTC)
+  - Link: https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1
+  - Snippet: Attempt set to reignite concerns that the US central bank’s independence is under threat from the White House
+- **[Global | Tier1_Editorial] [PAYWALLED] [Financial Times] Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet** (2026-12-09 05:00 UTC)
+  - Link: https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1
+  - Snippet: Cryptocurrency’s sharp decline is squeezing the company’s balance sheet and has triggered multiple margin calls
+- **[Global | Tier1_Editorial] [TECH_IMPL] [CNBC Finance & Deals] Jamie Dimon, David Solomon to attend White House AI security meeting** (2026-12-09 06:03 UTC)
+  - Link: https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html
+  - Snippet: CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.
+- **[Global | Tier1_Editorial] [PAYWALLED] [Financial Times] China shock 2.0 is shaking global trade** (2026-12-09 05:00 UTC)
+  - Link: https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5?syn-25a6b1a6=1
+  - Snippet: The dominance of western producers is at an end
+- **[Global | Tier1_Editorial] [PAYWALLED] [Financial Times] Beijing’s bid to control the South China Sea** (2026-12-09 05:00 UTC)
+  - Link: https://ig.ft.com/south-china-sea/?syn-25a6b1a6=1
+  - Snippet: The country is stepping up maritime patrols and land reclamation in one of the Pacific’s most strategic waterways
+- **[Global | Tier1_Editorial] [CNBC World Business] New York Times to acquire film review platform Letterboxd** (2026-12-07 17:15 UTC)
+  - Link: https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html
+  - Snippet: The New York Times Co. announced it will acquire the film-focused social platform Letterboxd for $330 million in a deal set to close in early 2027.
+- **[Global | Tier1_Editorial] [CNBC Finance & Deals] The Fed's looming interest rate increase is the easy part. What comes next will be harder** (2026-12-07 20:42 UTC)
+  - Link: https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html
+  - Snippet: Raising rates might be the easiest decision the Fed will have to make for a while.
+- **[Global | Tier1_Editorial] [CNBC Finance & Deals] Kalshi wants the Supreme Court to punt on sports prediction markets case** (2026-12-08 17:01 UTC)
+  - Link: https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html
+  - Snippet: The event contract platform said in a brief on Monday that lower courts need to reconsider previous decisions based on new rules from regulators.
+- **[Global | Tier1_Editorial] [CNBC Finance & Deals] Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk** (2026-12-08 16:48 UTC)
+  - Link: https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html
+  - Snippet: Kalshi and S&P are building indexes tied to the 30 NBA teams, while the CME is also expanding sports futures offerings.
+- **[Global | Tier2_Trade_Startup] [Fast Company] A restaurant empire that once operated 269 locations is collapsing. Burger King is the latest casualty** (2026-12-08 13:06 UTC)
+  - Link: https://www.fastcompany.com/91654975/a-restaurant-empire-that-once-operated-269-locations-is-collapsing-burger-king-is-the-latest-casualty
+  - Snippet: In a sign that fast food restaurants are continuing to struggle amid rising inflation, declining foot traffic, and increasingly cautious consumers, a long-struggling major Burger King franchisee in Michigan has finally filed for bankruptcy. Here’s what you need to know. Burger King franchisee EYM King files for Chapter 7 EYM King operated a large Burger King presence in Michigan for years. But in 2023, the franchisee, based in Texas, closed it...
+- **[Global | Tier1_Editorial] [CNBC Finance & Deals] Jensen Huang spotlight hides bigger shift in U.S.-China tech race** (2026-12-09 02:19 UTC)
+  - Link: https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html
+  - Snippet: China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.
+- **[Global | Tier1_Editorial] [Reuters Business] US regulators keep Citigroup under consent orders, FT reports** (2026-12-08 20:29 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxNbnV6aFh6blFUemRXRkpFWFFVeUlweDJSeF9uMjMydVpDT3JmZkNzSlQtSUFHTmNlVklWa2RRUk9KOWluWEdOdVZrUkdfM1o1U0xCaFlaZk9HTlRHM0k0MF9la21HbUZHLTNWcXQ2cEY0VkFzd09iVlVFSlFRVHBzV2YtMDNTWkxuVkNFUDE1Ui1wYzU5SWxVT3E3aDg1Wk9TMmxLanNDTXhjdU51NzVBZkVjcw?oc=5
+  - Snippet: US regulators keep Citigroup under consent orders, FT reports Reuters
+- **[Global | Tier1_Editorial] [Reuters Business] Two Ukrainian cities in blackout as Russia steps up energy strikes** (2026-12-08 18:51 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb3NDcUJFQmxTRENicGFRaFVadlh6Mi05MFItQ1lHdmhFZGxyelg4ZFRtcUJXNURCRVUyVm01MHVsOXdBMDlrcjlLY2FmeEFoWjNnYnhpcnpTbU5RdEd6UFJtN0o3d0xxTUlUWVVqZjBHbW9LbVJ1UURLQXYzN0h1WWtFajY0ZTNXZTlKX0s2cW1vc3c3UlI4c3JtdTExakUwSjEyam1ZOGtZNms?oc=5
+  - Snippet: Two Ukrainian cities in blackout as Russia steps up energy strikes Reuters
+- **[Global | Tier1_Editorial] [Reuters Business] What plans does Germany's far-right AfD have for Saxony-Anhalt?** (2026-12-08 14:27 UTC)
+  - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxNWTMtV3cxa0hmbGp0Z2VlU1BEYS1ORjctY1ZNQ0EySDJ0T2o5am9DaUxyU2tTclpCaTQwTXZhQTZzTGJDcG80LTgyU2JOY0stbU5VbVg5cXRCMGxJeXljZk1ZUm4wRExHVW5fY0dTc1RmcHJxdkNJZEc1TmpnVEQ2X21PQVhER3hIdXFZLU9XRmR5dUhISGkxelRLSzRwajJma2N6UWZtWXYyTm14VWNBLUVyVGxnSDQ?oc=5
+  - Snippet: What plans does Germany's far-right AfD have for Saxony-Anhalt? Reuters
+- **[Global | Tier1_Editorial] [Reuters Business] IDB approved $2.87 billion loan for Venezuela on Dec 4, bank’s website shows** (2026-12-09 00:15 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiugFBVV95cUxNQkppdWU1WTBURG5aQUZkbTNzeUVyU2t2YWg0Wm56SVdzVGd4aVJOLXR2VkNheXM2YVNoTWRxbl9yemEyMUdVR2hjTU9OUGVobmFSVlNrU1hhdlF4OHBUS0N0MUhFdEtxeFpGX05iU2gwc0NYQTZhWG9iLVdmOWZUd1UzNmJRaUVlUE53Y241dHFIRU05NVh5Yl96cWl6TGVGczQ2czhyX01DbldUdWRodXFkMFd0WHZNQWc?oc=5
+  - Snippet: IDB approved $2.87 billion loan for Venezuela on Dec 4, bank’s website shows Reuters
+- **[Global | Tier1_Editorial] [Reuters Business] New Lululemon boss cuts footwear, braces for underwhelming holiday sales** (2026-12-08 23:41 UTC)
+  - Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxNTmpwME5zYWVpR1ZqZkJ3YnExd2pJdXNULUJsNjYyUFZJVk90Z1hDR3VCeFVZdkUtT0tzcGs4VWJIREZ0QzFrdUh4Tms5X1ZZRHNYOUJsTWJ3dnd0VnNrQXJoWGFjMjRBcGhiOFJmTzllZFBsS2NJT2VRa3F3amtEbk1XcENLdGhIMU1vWHBqaDRjaXdRODFURmkyU2dsUVdNLU9GUzgzLWFDRGlLekY2TWg0OGgweld2b3RydjMwVQ?oc=5
+  - Snippet: New Lululemon boss cuts footwear, braces for underwhelming holiday sales Reuters
+- **[Global | Tier1_Editorial] [Reuters Business] NATO's Rutte retains 'every trust' in Trump after troop threat over US budget** (2026-12-08 19:33 UTC)
+  - Link: https://news.google.com/rss/articles/CBMi0gFBVV95cUxPN3VsNF9qSDlITzF1VWwyOXJTdVJXbU93cHR4QWJxU2lGYlNDWW9neldqWU9Zb0ZUVXhxWEp3aDJsaTdfS3RPWlhkcjVGNm9tT21UYTBCVWlUZ2Z3UU1waDY1bzFCaUQxbTlmUFY3SVlKNzdDWkk4WHg2TGx1Zl90MjA4ZUhXSk5FQzdCODVmV2RWQUpBS251anBTUUV3M0V0X1FlWHR4QjFyMFh6MUN1S3BOM2xjTVpkaUloVUo2ZjlFTUJqUlNTYlJnZm5sT2FKZ3c?oc=5
+  - Snippet: NATO's Rutte retains 'every trust' in Trump after troop threat over US budget Reuters
+
+## Technology (Technology) — 90 items
+
+- **[India | Tier1_Editorial] [TECH_IMPL] [OPS_TURNAROUND] [ET Tech] Australia latest victim in global surge of AI-fuelled hacks** (2026-12-09 03:50 UTC)
+  - Link: https://economictimes.indiatimes.com/tech/artificial-intelligence/australia-latest-victim-in-global-surge-of-ai-fuelled-hacks/articleshow/136579374.cms
+  - Snippet: (Adds comments from cybersecurity minister, Australia Post CEO, paragraphs 7-10, 13-15) * Woolworths says first of two attacks affected 14 million customers * Australia Post says hack exposed data of
+- **[India | Tier1_Editorial] [MONEYCONTROL] [TECH_IMPL] [Moneycontrol] Bengaluru has 3,558 registered cloud kitchens; 7 fined Rs 5.43 lakh for food safety violations** (2026-12-09 05:40 UTC)
+  - Link: https://www.moneycontrol.com/news/business/bengaluru-has-3-558-registered-cloud-kitchens-7-fined-rs-5-43-lakh-for-food-safety-violations-14099544.html
+  - Snippet: Keywords: bengaluru, cloud, kitchen, food, safety, inspection, bangalore
+- **[India | Tier1_Editorial] [MONEYCONTROL] [TECH_IMPL] [Moneycontrol] Nvidia blocked Super Micro chip deals as US widens China smuggling case, Jensen Huang faces scrutiny** (2026-12-09 02:32 UTC)
+  - Link: https://www.moneycontrol.com/news/business/nvidia-blocked-super-micro-chip-deals-as-us-widens-china-smuggling-case-jensen-huang-faces-scrutiny-14099300.html
+  - Snippet: Keywords: Nvidia, Jensen Huang, Nvidia China chip smuggling, Super Micro Computer, Supermicro, Alice Huang, Megaspeed International, Nvidia investigation, US export controls, AI chips, Tim Teter, US Justice Department
+- **[India | Tier2_Trade_Startup] [TECH_IMPL] [MediaNama] Govt doesn’t take cybersecurity ‘very seriously’, Centre has mandated 15% IT budget allocation: MeitY Secretary** (2026-12-08 06:39 UTC)
+  - Link: https://www.medianama.com/2026/12/223-centre-mandates-15-percent-it-budget-cybersecurity/
+  - Snippet: MeitY Secretary S Krishnan has called on Indian organisations to take cybersecurity more seriously and invest in security products. The post Govt doesn’t take cybersecurity ‘very seriously’, Centre has mandated 15% IT budget allocation: MeitY Secretary appeared first on MEDIANAMA .
+- **[India | Tier1_Editorial] [TECH_IMPL] [ET Tech] An evening of innovation, insights, networking: Technophiles India hosts 8th edition of Sundowner with DevOps** (2026-12-07 12:10 UTC)
+  - Link: https://economictimes.indiatimes.com/tech/technology/an-evening-of-innovation-insights-networking-technophiles-india-hosts-8th-edition-of-sundowner-with-devops/articleshow/136528377.cms
+  - Snippet: On November 20, 2026, Mumbai played host to the 8th Edition of Sundowner with DevOps, a premier gathering for technology enthusiasts. The event showcased leaders sharing insights on the latest advancements and challenges in the tech landscape, emphasizing themes such as DevSecOps and cybersecurity. Furthermore, YugabyteDB presented Leadership Awards, honoring remarkable achievements in the field and fostering valuable networking among industry...
+- **[India | Tier1_Editorial] [TECH_IMPL] [ET Tech] Claude helped find dwarf planet candidate, Anthropic says** (2026-12-09 05:23 UTC)
+  - Link: https://economictimes.indiatimes.com/tech/artificial-intelligence/claude-helped-find-dwarf-planet-candidate-anthropic-says/articleshow/136581082.cms
+  - Snippet: After months of recent AI-driven breakthroughs in mathematics, Anthropic's Claude was used to discover a potential dwarf planet, the company said in a blog post on Tuesday.
+- **[India | Tier1_Editorial] [TECH_IMPL] [ET Tech] Nobel laureates urge AI lab employees to define limits of AI development** (2026-12-09 02:19 UTC)
+  - Link: https://economictimes.indiatimes.com/tech/artificial-intelligence/nobel-laureates-urge-ai-lab-employees-to-define-limits-of-ai-development/articleshow/136577833.cms
+  - Snippet: Nobel Peace Prize laureate Dmitry Muratov and the leaders of four Nobel Peace Prize-winning anti-nuclear groups are urging employees of AI labs to define their "red lines" for AI development.
+- **[India | Tier1_Editorial] [TECH_IMPL] [ET Tech] Anthropic prohibits use of Claude to break encryption** (2026-12-09 02:16 UTC)
+  - Link: https://economictimes.indiatimes.com/tech/artificial-intelligence/anthropic-prohibits-use-of-claude-to-break-encryption/articleshow/136577790.cms
+  - Snippet: Leading artificial intelligence (AI) lab Anthropic on Tuesday updated its policies to prohibit the use of its model, Claude, for breaking encryption amid growing concerns about vulnerabilities in current cyber security standards.
+- **[India | Tier1_Editorial] [TECH_IMPL] [ET Tech] AI agents overtake humans, account for 79% of OpenRouter token usage in November** (2026-12-09 04:32 UTC)
+  - Link: https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-agents-overtake-humans-account-for-79-of-openrouter-token-usage-in-november/articleshow/136579894.cms
+  - Snippet: Artificial intelligence agents accounted for 79 per cent of tokens processed on the OpenRouter platform in November 2026, overtaking human users as the dominant source of activity and highlighting the growing use of systems that can independently plan tasks, use tools and execute multi-step operations, OpenRouter said in its latest report.
+- **[India | Tier1_Editorial] [TECH_IMPL] [ET Tech] Microsoft to renew call for US cloud providers to vet AI customers, flag misuse** (2026-12-09 02:44 UTC)
+  - Link: https://economictimes.indiatimes.com/tech/artificial-intelligence/microsoft-to-renew-call-for-us-cloud-providers-to-vet-ai-customers-flag-misuse/articleshow/136578338.cms
+  - Snippet: Smith will call on the US government to require major US cloud providers to monitor the activities of their customers more closely.
+- **[India | Tier2_Trade_Startup] [TECH_IMPL] [MediaNama] Madras HC protects actor Ganesan Prabhu’s personality rights, directs Meta to maintain records of AI content** (2026-12-08 06:57 UTC)
+  - Link: https://www.medianama.com/2026/12/223-madras-hc-ganesan-prabhus-personality-rights-ai/
+  - Snippet: The Madras HC grants interim protection to actor Ganesan Prabhu’s personality rights against unauthorised AI-generated content and directs Meta to maintain records to help determine compensation. The post Madras HC protects actor Ganesan Prabhu’s personality rights, directs Meta to maintain records of AI content appeared first on MEDIANAMA .
+- **[India | Tier2_Trade_Startup] [TECH_IMPL] [MediaNama] DEF Announces Just AI Awards 2026: Celebrating Ethical AI for Social Good #Ad** (2026-12-09 04:56 UTC)
+  - Link: https://www.medianama.com/2026/12/223-just-ai-awards-global-edition-2026/
+  - Snippet: The third edition of the Just AI Awards will recognise global AI initiatives addressing grassroots challenges and promoting social good. The post DEF Announces Just AI Awards 2026: Celebrating Ethical AI for Social Good #Ad appeared first on MEDIANAMA .
+- **[India | Tier2_Trade_Startup] [TECH_IMPL] [YourStory] Proposed 0.4% UPI merchant fee could raise up to Rs 24,500 Cr annually while squeezing small shops, study warns** (2026-12-08 07:25 UTC)
+  - Link: https://yourstory.com/2026/12/proposed-04-upi-merchant-fee-could-raise-rs-24500-cr-annually-while-squeezing-small-shops-study-warns
+  - Snippet: A joint report by Primus Partners and CUTS International warns that a proposed 0.4% UPI merchant fee on transactions above Rs 2,000 could collect Rs 11,000–24,500 crore a year.
+- **[India | Tier1_Editorial] [TECH_IMPL] [Hindu BusinessLine Companies] Navi raises $100 million in Series B led by Elevation, Prosus** (2026-12-08 15:07 UTC)
+  - Link: https://www.thehindubusinessline.com/companies/navi-raises-100-million-in-series-b-led-by-elevation-prosus/article71791266.ece
+  - Snippet: Navi said its UPI app has more than doubled monthly transactions over the past year to over 110 crore in September 2026
+- **[India | Tier1_Editorial] [TECH_IMPL] [ET Corporate Trends] AvenuesAI secures INR 90-crore international AI deal, driving growth beyond payments** (2026-12-08 05:27 UTC)
+  - Link: https://economictimes.indiatimes.com/news/company/corporate-trends/avenuesai-secures-inr-90-crore-international-ai-deal-driving-growth-beyond-payments/articleshow/136548948.cms
+  - Snippet: AvenuesAI Limited has secured a significant 30-month partnership with Quantum Minds LLC, aimed at developing cutting-edge AI transaction intelligence valued at Rs 90 crore. This venture focuses on improving financial analytics and business scoring, with initial applications in the telecom sector subject to customer approvals. With its unique expertise and tools, AvenuesAI is set to revolutionize payment processing and amplify revenue generatio...
+- **[India | Tier1_Editorial] [TECH_IMPL] [Mint Companies] Payments banks eye bigger role in India's digital banking space** (2026-12-09 04:20 UTC)
+  - Link: https://www.livemint.com/companies/news/payments-banks-digital-banks-india-airtel-payments-bank-ceo-biswas-11796749218349.html
+  - Snippet: Airtel Payments Bank's Anubrata Biswas has called for greater deposit flexibility and a sustainable UPI merchant discount rate to unlock the sector's next phase of growth.
+- **[India | Tier1_Editorial] [ET Tech] US Supreme Court rejects Intel, Google challenge to US agency's patent-review policy** (2026-12-08 03:18 UTC)
+  - Link: https://economictimes.indiatimes.com/tech/technology/us-supreme-court-rejects-intel-google-challenge-to-us-agencys-patent-review-policy/articleshow/136546696.cms
+  - Snippet: The US Supreme Court turned away a challenge on Monday by Intel and Google to a US Patent and Trademark Office policy that has reduced the number of patent-validity reviews conducted by the agency.
+- **[India | Tier2_Trade_Startup] [MediaNama] Delhi HC allows intervenors in ANI’s appeal against ruling on OpenAI and fair dealing** (2026-12-09 04:56 UTC)
+  - Link: https://www.medianama.com/2026/12/223-delhi-hc-intervenors-ani-appeal-openai-fair-dealing/
+  - Snippet: ANI is appealing a July 24 order by Justice Amit Bansal, which refused to stop OpenAI from training ChatGPT on the agency's news reports. The post Delhi HC allows intervenors in ANI’s appeal against ruling on OpenAI and fair dealing appeared first on MEDIANAMA .
+- **[India | Tier2_Trade_Startup] [MediaNama] SC declines Abhishek Upadhyay’s plea for safeguards on police access to personal digital data** (2026-12-08 12:06 UTC)
+  - Link: https://www.medianama.com/2026/12/223-sc-abhishek-upadhyay-police-access-digital-data/
+  - Snippet: Declining to entertain journalist's Abhishek Upadhyay's petition on safeguards on police access to personal digital data, the CJI and the other judges said "the petitioner may give his valuable suggestions to the competent authority for consideration" The post SC declines Abhishek Upadhyay’s plea for safeguards on police access to personal digital data appeared first on MEDIANAMA .
+- **[India | Tier2_Trade_Startup] [MediaNama] State and central eTender websites have been down for a week, notices cite ‘emergency situation’** (2026-12-08 08:42 UTC)
+  - Link: https://www.medianama.com/2026/12/223-government-e-tender-portals-outage/
+  - Snippet: Government tender websites across Puducherry, Delhi, Maharashtra, Madhya Pradesh, Jharkhand and Rajasthan have displayed maintenance notices for a week. The post State and central eTender websites have been down for a week, notices cite ‘emergency situation’ appeared first on MEDIANAMA .
+- **[India | Tier1_Editorial] [ET Tech] Premium Looks, Practical Value: How HP ProBook 4 G2iS Is Redefining Business Laptop Design** (2026-12-07 07:51 UTC)
+  - Link: https://economictimes.indiatimes.com/tech/technology/premium-looks-practical-value-how-hp-probook-4-g2is-is-redefining-business-laptop-design/articleshow/136519134.cms
+  - Snippet: With three distinctive colours, a slim aluminium chassis and a vivid OLED display, the HP ProBook 4 G2iS brings a fresh approach to business computing at a competitive price.
+- **[India | Tier2_Trade_Startup] [MediaNama] Reddit expands teen safeguards for chat, mature content and search** (2026-12-08 12:30 UTC)
+  - Link: https://www.medianama.com/2026/12/223-reddit-teen-safeguards-chat-mature-content-search/
+  - Snippet: The protective state applies to users the company knows, or has good reason to believe, are teenagers. The post Reddit expands teen safeguards for chat, mature content and search appeared first on MEDIANAMA .
+- **[India | Tier1_Editorial] [Mint Industry] Godrej Bandra Bay clocks ₹2,300 crore sales in a day: Sea views, private decks and more** (2026-12-09 06:33 UTC)
+  - Link: https://www.livemint.com/industry/real-estate/godrej-bandra-bay-clocks-2-300-crore-sales-in-a-day-sea-views-private-decks-and-more-11796794798296.html
+  - Snippet: Godrej Properties recorded ₹2,300 crore in sales on the launch day of its ultra-luxury Bandra Bay project in Mumbai, marking its highest-ever single-day sales. Separately, the developer signed an MoU with Telangana to invest ₹10,000 crore over six years.
+- **[India | Tier2_Trade_Startup] [MediaNama] India recorded 1 internet shutdown in November 2026; January–November count lowest since 2016** (2026-12-08 06:31 UTC)
+  - Link: https://www.medianama.com/2026/12/223-india-internet-shutdown-november/
+  - Snippet: India recorded one internet shutdown in November 2026, in Arunachal Pradesh. The January-November tally fell 17.5% year-on-year to 33, the lowest for the period since 2016, according to SFLC.in data. The post India recorded 1 internet shutdown in November 2026; January–November count lowest since 2016 appeared first on MEDIANAMA .
+- **[India | Tier2_Trade_Startup] [YourStory] Tonbo Imaging, HBL Engineering invest in Apollyon Dynamics** (2026-12-08 12:53 UTC)
+  - Link: https://yourstory.com/2026/12/tonbo-imaging-and-hbl-engineering-invests-apollyon-dynamics
+  - Snippet: Founded in 2025 by Jayant Khatri and Sourya Choudhary, Apollyon Dynamics builds autonomous aerial systems for the Indian armed forces. The startup, which was incubated at BITS Pilani's Hyderabad campus, was part of YourStory's Tech30 cohort.
+- **[India | Tier1_Editorial] [ET Tech] Ethereum Foundation targets early 2027 for quantum security upgrade** (2026-12-09 02:29 UTC)
+  - Link: https://economictimes.indiatimes.com/tech/technology/ethereum-foundation-targets-early-2027-for-quantum-security-upgrade/articleshow/136578070.cms
+  - Snippet: The Ethereum Foundation on Tuesday said it aims to upgrade the software underlying Ethereum in the first quarter of next year to protect users against security threats posed by advances in quantum computing and artificial intelligence.
+- **[India | Tier1_Editorial] [ET Tech] US defense tech boom heads for shakeout as startups fight for Pentagon dollars** (2026-12-08 03:04 UTC)
+  - Link: https://economictimes.indiatimes.com/tech/technology/us-defense-tech-boom-heads-for-shakeout-as-startups-fight-for-pentagon-dollars/articleshow/136546491.cms
+  - Snippet: The flood of Silicon Valley money into US defense technology companies is setting the stage for a wave of consolidation, with industry executives and investors predicting mergers, acquisitions and startup failures as competition
+- **[India | Tier1_Editorial] [Mint Companies] What is Relsym Solutions? IIT Bombay professor’s startup to develop technology that can predict chip ageing** (2026-12-08 18:28 UTC)
+  - Link: https://www.livemint.com/companies/news/what-is-relsym-solutions-iit-bombay-professor-s-startup-to-develop-technology-that-can-predict-chip-ageing-11796752724709.html
+  - Snippet: Relsym Solutions, an IIT Bombay professor’s startup, has raised undisclosed seed funding led by Ideaspring Capital, with participation from Y-Point Venture Capital Fund. The startup develops physics-based software to model chip ageing.
+- **[Global | Tier1_Editorial] [MARKETING_PRICING] [TECH_IMPL] [MIT Technology Review] The creator of Pokémon Go has built an AI model that mirrors the real world** (2026-12-08 17:00 UTC)
+  - Link: https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/
+  - Snippet: Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…
+- **[Global | Tier1_Editorial] [TECH_IMPL] [OPS_TURNAROUND] [InfoQ] OpenAI Builds AI-Powered Performance Factory to Keep ChatGPT Running Fast** (2026-12-08 12:00 UTC)
+  - Link: https://www.infoq.com/news/2026/12/openai-performance-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+  - Snippet: OpenAI has developed an autonomous performance engineering system that uses Codex agents to investigate and help resolve performance regressions across ChatGPT. By Craig Risi
+- **[Global | Tier1_Editorial] [PAYWALLED] [TECH_IMPL] [Nikkei Asia] Samsung makes its biggest AI bet with data center cooling deal** (2026-12-09 00:18 UTC)
+  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxORjNURzNRcy0ydk9IRnE0WlpuaE1lS2tFdy1mcTlGeFNpTlJPanhFdUJEWHZ2ajFYaWZzV3JhRWpPaFlkSDdxQ05lb3NZajl3c29jSXZIQjNPdXIyX3hXdmVLZW9kTDM0eUhXQ2RfejN6aVo1NGx4aWhtbTRWbUNlaXBmTlpnY0traXFIVHlfMEdLajlQNDhCRXBYOVQtMHpfb3hCVlF4cGFNTGpGQVRn?oc=5
+  - Snippet: Samsung makes its biggest AI bet with data center cooling deal Nikkei Asia
+- **[Global | Tier1_Editorial] [PAYWALLED] [TECH_IMPL] [Harvard Business Review] TSMC Founder Morris Chang on Building a Company the World Depends On** (2026-12-08 11:04 UTC)
+  - Link: http://feeds.harvardbusiness.org/podcast/2026/12/tsmc-founder-morris-chang-on-building-a-company-the-world-depends-on
+  - Snippet: A conversation with the legendary founder of the globe’s largest semiconductor maker about building a company that endures in a volatile world.
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [Ars Technica] Microsoft president says AI models converse using "language" humans don't understand** (2026-12-08 19:44 UTC)
+  - Link: https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/
+  - Snippet: Executive floats pre-release testing or halting of models "deemed too dangerous."
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [Ars Technica] Car prices to tick up as AI data centers gobble up chips needed by automakers** (2026-12-08 17:53 UTC)
+  - Link: https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/
+  - Snippet: Car buyers prepare to pay the toll as memory chip shortage comes for automakers.
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [Ars Technica] Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern** (2026-12-08 14:30 UTC)
+  - Link: https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/
+  - Snippet: Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.
+- **[Global | Tier2_Trade_Startup] [PRODUCT_WHITESPACE] [Ars Technica] Google unveils Nano Banana 3 image model supporting transparency and layers** (2026-12-08 17:14 UTC)
+  - Link: https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/
+  - Snippet: The new model rolls out across Google's Gemini ecosystem today.
+- **[Global | Tier1_Editorial] [PAYWALLED] [Nikkei Asia] Korean won strengthens against dollar, yen on rising chip exports** (2026-12-08 05:56 UTC)
+  - Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxPNThZSHV1VFhnZExoenlvQXdEdVFlVFFIbHVDckRKLWY4QTk2dUJBLUV2aGpKMkZzU3BpaWx1bEdLQ2NNT3M1ZFBodktObzNHZHlGOThjeVh2TGsxTEtzRmtaWHFicUpfOVBtcjEzdS15WUlpN0I1WkQtZWtoZGF6SEdmaFcwSHJUb0JJTGtUekI3b1RaX2UzeXlPQndZT25vX0hxNnd6V0ZoOWUtVXR4bm9YVk9MV0E?oc=5
+  - Snippet: Korean won strengthens against dollar, yen on rising chip exports Nikkei Asia
+- **[Global | Tier1_Editorial] [TECH_IMPL] [InfoQ] Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints** (2026-12-08 09:14 UTC)
+  - Link: https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+  - Snippet: AWS has launched the API Portal in Amazon API Gateway, which builds an organization-wide inventory of APIs behind API Gateway, Application Load Balancer, and CloudFront and flags MCP, A2A, and LLM endpoints among them. New AWS WAF API Security and AI Security rule groups add protection for the endpoints it finds. By Steef-Jan Wiggers
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [Ars Technica] Amazon rolls out delivery robots again for deliveries to Texas customers** (2026-12-08 19:53 UTC)
+  - Link: https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/
+  - Snippet: Amazon’s new delivery robots are part of a broader push into robotics, drones.
+- **[Global | Tier1_Editorial] [TECH_IMPL] [InfoQ] OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate** (2026-12-07 14:31 UTC)
+  - Link: https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+  - Snippet: OpenAI details ChatGPT Ads, combining a custom LLM orchestrator, semantic retrieval, and a separate auction service to select ads based on conversational context. The architecture separates advertising from response generation, letting ChatGPT deliver answers independently when ad serving is unavailable or slow. The platform reached a $1 billion annualized revenue run rate in under 200 days. By Leela Kumili
+- **[Global | Tier1_Editorial] [PAYWALLED] [Nikkei Asia] South Korea calls Trump's chip policy 'contradictory'** (2026-12-09 00:02 UTC)
+  - Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxNenBkS0h6ZHAzNGozSk0wc3o0Uy1TWW9XdXZ0Zl81ZGNTc3RfZjQ5XzRmZERhU2N1NzhKWUFSa1phSmVPTGpzU1lhNHhjeG5rdlJMMl9hRURUNmRNUGg3bnRGN0NDZ2pZS2lrSnhqRmVJRkFJcnl1SU9uaGRlYU45STg0eUhiWnBqU2pZZGdmbzNyeWc?oc=5
+  - Snippet: South Korea calls Trump's chip policy 'contradictory' Nikkei Asia
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [Techmeme] Sources: the CIA is sharing some top-secret intelligence on China's AI work with leading US AI companies to help them maintain their lead over China (Warren P. Strobel/Washington Post)** (2026-12-09 00:35 UTC)
+  - Link: https://www.techmeme.com/261208/p63#a261208p63
+  - Snippet: Warren P. Strobel / Washington Post : Sources: the CIA is sharing some top-secret intelligence on China's AI work with leading US AI companies to help them maintain their lead over China — The unusual policy shift aims to maintain the U.S. edge in technology critical to national security. — SummaryLoading...
+- **[Global | Tier3_Primary_Vendor] [TECH_IMPL] [OpenAI News] Perplexity builds and secures AI search with Codex and Daybreak** (2026-12-08 08:00 UTC)
+  - Link: https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
+  - Snippet: See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.
+- **[Global | Tier3_Primary_Vendor] [TECH_IMPL] [Google AI Blog] Join Google and Kaggle’s new AI Evaluation Intensive** (2026-12-07 18:00 UTC)
+  - Link: https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/
+  - Snippet: Abstract intersecting boxes
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [Techmeme] How security analysts are using AI to detect the "shadow fleet" of oil tankers that Russia is using to circumvent Western sanctions and the G7 oil price cap (Ellie Zolfagharifard/BBC)** (2026-12-09 02:20 UTC)
+  - Link: https://www.techmeme.com/261208/p67#a261208p67
+  - Snippet: Ellie Zolfagharifard / BBC : How security analysts are using AI to detect the “shadow fleet” of oil tankers that Russia is using to circumvent Western sanctions and the G7 oil price cap — Since Russia's 2022 invasion of Ukraine, a shadow fleet of tankers has defied Western sanctions. Artificial intelligence is now on the hunt for them.
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [Techmeme] Niantic Spatial introduces Vega, its foundation AI model that it says can create real-world 3D maps from photos, drone footage, and sensor data within minutes (Amit Katwala/MIT Technology Review)** (2026-12-09 06:00 UTC)
+  - Link: https://www.techmeme.com/261209/p3#a261209p3
+  - Snippet: Amit Katwala / MIT Technology Review : Niantic Spatial introduces Vega, its foundation AI model that it says can create real-world 3D maps from photos, drone footage, and sensor data within minutes — Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible.
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [Techmeme] Inside OpenAI's effort to stop rogue AI agents in training, including an automated "Control Room" that halts runs on its own if engineers are slow to respond (Cade Metz/New York Times)** (2026-12-09 01:20 UTC)
+  - Link: https://www.techmeme.com/261208/p65#a261208p65
+  - Snippet: Cade Metz / New York Times : Inside OpenAI's effort to stop rogue AI agents in training, including an automated “Control Room” that halts runs on its own if engineers are slow to respond — The company is trying to better understand what happens inside an A.I. model and create new ways of policing systems during training.
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [Techmeme] The House's annual defense bill includes three bills restricting exports of chips and chipmaking equipment: AI Overwatch Act, Chip Security Act, and Match Act (Bloomberg)** (2026-12-09 01:25 UTC)
+  - Link: https://www.techmeme.com/261208/p66#a261208p66
+  - Snippet: Bloomberg : The House's annual defense bill includes three bills restricting exports of chips and chipmaking equipment: AI Overwatch Act, Chip Security Act, and Match Act — Congress is on track to to pass new export controls in the coming days as lawmakers in both parties seek to block companies …
+- **[Global | Tier1_Editorial] [TECH_IMPL] [InfoQ] Article: Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests** (2026-12-08 09:30 UTC)
+  - Link: https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+  - Snippet: Probabilistic AI models break traditional deterministic contracts - repeating the same input can yield different outcomes, making bugs irreproducible. This architectural blueprint shows engineering leaders how to wrap models in deterministic guardrails, enforce distributional guarantees, and emit content-addressed sealed decision manifests for auditable, EU AI Act-ready production workflows. By Agnivesh Middela, Pradeep Gunjala, Pierre Vassal
+- **[Global | Tier1_Editorial] [TECH_IMPL] [MIT Technology Review] The Download: OpenAI’s chief scientist has an AI slowdown plan** (2026-12-07 13:10 UTC)
+  - Link: https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/
+  - Snippet: This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…
+- **[Global | Tier1_Editorial] [TECH_IMPL] [MIT Technology Review] AI’s cryptography scare exposed a communication problem that isn’t going away** (2026-12-07 18:28 UTC)
+  - Link: https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/
+  - Snippet: This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [FoodNavigator Asia] Nestlé cyberattack: What we know so far** (2026-12-08 10:30 UTC)
+  - Link: https://www.foodnavigator.com/Article/2026/12/08/nestle-investigates-cyberattack-amid-ransom-claim/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS
+  - Snippet: Nestlé investigates cybersecurity incident amid reports of $80m ransom demand. The food and beverage giant says operations remain unaffected, but questions remain over the scope of the breach and potential impact on data and systems.
+- **[Global | Tier1_Editorial] [TECH_IMPL] [IEEE Spectrum] Meet the Winners of the IEEE GenAI for Good Challenge** (2026-12-07 19:00 UTC)
+  - Link: https://spectrum.ieee.org/2026-ieee-genai-for-good
+  - Snippet: People are using generative AI to help them write messages, look up answers, and collect data. But can the technology help address some of the world’s problems ? That’s a question the 2026 GenAI for Good Challenge seeks to answer. The competition, created by IEEE and the International Telecommunication Union , pushes teams to build AI solutions to problems identified by the United Nations in three categories: agriculture, climate change, and h...
+- **[Global | Tier1_Editorial] [TECH_IMPL] [MIT Technology Review] OpenAI’s chief scientist: “We must establish a stopping point”** (2026-12-07 11:21 UTC)
+  - Link: https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
+  - Snippet: Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…
+- **[Global | Tier1_Editorial] [TECH_IMPL] [MIT Technology Review] The Download: The retro tech revival and AI’s communication problem** (2026-12-08 13:10 UTC)
+  - Link: https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/
+  - Snippet: This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a niche pursuit that would get you branded a Luddite, but over the past year,…
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [Fast Company] Microsoft just issued an urgent warning about AI. It says we’re running out of time** (2026-12-08 15:00 UTC)
+  - Link: https://www.fastcompany.com/91655067/microsoft-just-issued-an-urgent-warning-about-ai-it-says-were-running-out-of-time
+  - Snippet: The calls for emergency action on AI are coming from inside the house—and they’re getting louder. Microsoft, a company that describes itself as all in on AI, is sounding its own alarms about the near future of the technology. The tech industry stalwart warns that artificial intelligence is “slipping beyond our control” as it grows more sophisticated sooner than many experts anticipated. Microsoft president and vice chair Brad Smith issued the ...
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [TechCrunch] A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem** (2026-12-08 16:41 UTC)
+  - Link: https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/
+  - Snippet: Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.
+- **[Global | Tier2_Trade_Startup] [TECH_IMPL] [Fast Company] The next AI advantage is everything around the model** (2026-12-08 14:13 UTC)
+  - Link: https://www.fastcompany.com/91653196/the-next-ai-advantage-is-everything-around-the-model
+  - Snippet: The first phase of generative AI trained companies to focus on the model. Which one is smartest? Which one benchmarks best? Which provider should we build on? Those questions will remain part of every AI strategy. Their importance, however, is giving way to the harder problem of how to turn model intelligence into reliable work. The most important engineering is increasingly happening around the model. The system decides what context the model...
+- **[Global | Tier1_Editorial] [PAYWALLED] [Bloomberg] Samsung to Buy Modexus for $14.5 Billion in Data Center Push** (2026-12-09 02:47 UTC)
+  - Link: https://news.google.com/rss/articles/CBMirwFBVV95cUxNOG1rOWo5ZGR2c3BDbDJnYnV2X1kteVFOamlzMUxLWUhMUm1FTm5sajlqZzZRWWpnODhYYmg0MWRVOTFnVzNqREhXeVdBRUlfRkFRMzdCWmFiNlFWVnctejQ1M1pkQTJuZTU5MGp3Sk5ZNGxRRGwwMUtMcXViU0xIOC02aVowREZ6clVOd0FFM0xNT3VzSjUzdzNyVVNRcFVSblZNbjJfRllZTHF4RWp3?oc=5
+  - Snippet: Samsung to Buy Modexus for $14.5 Billion in Data Center Push Bloomberg
+- **[Global | Tier1_Editorial] [PAYWALLED] [WSJ US Business] U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips** (2026-12-08 22:46 UTC)
+  - Link: https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=pls_whats_news_us_business_f
+  - Snippet: Charges are first chip-smuggling prosecution since Jensen Huang’s affair with Alice Huang became public.
+- **[Global | Tier1_Editorial] [TECH_IMPL] [InfoQ] Google Extends AI Studio to Support Full-Stack, Firebase-Powered Android Apps** (2026-12-08 19:00 UTC)
+  - Link: https://www.infoq.com/news/2026/12/google-ai-studio-full-stack-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+  - Snippet: Google has enhanced its browser-based Android development environment, Google AI Studio, to enable generating production-ready Kotlin Android apps featuring data persistence, user authentication, and AI capabilities. Based on a user's prompt, the Google AI Studio build agent generates clean, idiomatic Kotlin code and configures the necessary Google services. By Sergio De Simone
+- **[Global | Tier1_Editorial] [TECH_IMPL] [InfoQ] Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model** (2026-12-08 15:00 UTC)
+  - Link: https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+  - Snippet: Amazon recently unveiled their open-weight agentic reasoning model Ergo. Ergo is a 1.1T parameter mixture-of-experts (MoE) model that outperforms other U.S. open-weight models on seven coding benchmarks and beats all open-weight models on four. By Anthony Alford
+- **[Global | Tier1_Editorial] [TECH_IMPL] [InfoQ] Article Series: Engineering on Shifting Ground: Building Dependable AI Systems** (2026-12-08 10:00 UTC)
+  - Link: https://www.infoq.com/articles/engineering-shifting-ground-article-series/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+  - Snippet: This series presents QCon AI Engineering capstone projects on building dependable AI systems despite variable outputs and changing models. Three articles cover adverse drug event extraction, suspicious activity report drafting, and Form I-9 reviews. They address reliability checks, evidence grounding, release gates, human review, and tamper-evident decision records. By Hien Luu
+- **[Global | Tier1_Editorial] [TECH_IMPL] [InfoQ] Google DeepMind Open-Sources CellGemma for Predicting Cell Responses** (2026-12-08 18:47 UTC)
+  - Link: https://www.infoq.com/news/2026/12/cellgemma-google-deepmind/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+  - Snippet: Google DeepMind has open-sourced CellGemma, a biological foundation model that predicts how a cell's gene expression changes after a drug, gene edit, immune signal, or clinical treatment. The weights ship under Apache 2.0 on the Gemma 4 E4B architecture. Google DeepMind says the footprint is small enough for large virtual screens on a single workstation GPU, without a dedicated training cluster. By Robert Krzaczyński
+- **[Global | Tier3_Primary_Vendor] [Google AI Blog] Create and edit images in Search with Nano Banana 3, our best image model yet.** (2026-12-08 17:00 UTC)
+  - Link: https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
+  - Snippet: Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.
+- **[Global | Tier3_Primary_Vendor] [OpenAI News] Millennium expands access to OpenAI models and expertise** (2026-12-08 05:00 UTC)
+  - Link: https://openai.com/index/millennium-expands-openai-access
+  - Snippet: Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.
+- **[Global | Tier2_Trade_Startup] [Techmeme] Filing: GameStop sold $328.7M of bitcoin in the quarter ended October 31 and used the rest to settle covered calls, exiting the BTC it bought for $500M in 2025 (Aoyon Ashraf/CoinDesk)** (2026-12-09 00:20 UTC)
+  - Link: https://www.techmeme.com/261208/p61#a261208p61
+  - Snippet: Aoyon Ashraf / CoinDesk : Filing: GameStop sold $328.7M of bitcoin in the quarter ended October 31 and used the rest to settle covered calls, exiting the BTC it bought for $500M in 2025 — GameStop (GME) sold $328.7 million worth of bitcoin during the quarter ended Oct. 31, exiting its cryptocurrency holdings less …
+- **[Global | Tier1_Editorial] [MIT Technology Review] Energy Systems for the Future** (2026-12-08 15:54 UTC)
+  - Link: https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/
+- **[Global | Tier3_Primary_Vendor] [OpenAI News] Scaling a coordinated response to critical vulnerabilities** (2026-12-08 18:00 UTC)
+  - Link: https://openai.com/index/vulnerability-response-with-ai
+  - Snippet: Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.
+- **[Global | Tier3_Primary_Vendor] [Google AI Blog] See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.** (2026-12-08 17:00 UTC)
+  - Link: https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/
+  - Snippet: Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.
+- **[Global | Tier1_Editorial] [InfoQ] Chrome 154 Introduces Frame-Sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes** (2026-12-07 16:23 UTC)
+  - Link: https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+  - Snippet: Chrome 154 and Edge 154, stable since 22 September 2026, add native responsive iframes through a frame-sizing CSS property and an opt-in meta tag in the embedded page. Reviewers raised security concerns about unscoped opt-in and XSS. Firefox and Safari have not shipped support, so postMessage-based scripts remain necessary. By Daniel Curtis
+- **[Global | Tier2_Trade_Startup] [TechCrunch] Nvidia keeps finding out about chip diversion from journalists** (2026-12-08 15:47 UTC)
+  - Link: https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/
+  - Snippet: Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025
+- **[Global | Tier2_Trade_Startup] [FoodNavigator Asia] Nestlé investigates cyberattack as ransomware gang demands $80M** (2026-12-08 10:25 UTC)
+  - Link: https://www.foodmanufacture.co.uk/Article/2026/12/08/nestle-hit-by-suspected-cyberattack-after-80m-ransom-demand/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS
+- **[Global | Tier1_Editorial] [InfoQ] Java News Roundup: JDK 28 in Rampdown, JDK 29 Expert Group, MicroProfile, JobRunr, JHipster** (2026-12-07 15:30 UTC)
+  - Link: https://www.infoq.com/news/2026/12/java-news-roundup-nov30-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+  - Snippet: This week's Java roundup for November 30th, 2026, features news highlighting: JDK 28 in Rampdown Phase One; the formation of the JDK 29 Expert Group; point releases of MicroProfile, JobRunr, JHipster, JBang and Apache Camel; and the beta release of Open Liberty 26.0.0.12. By Michael Redlich
+- **[Global | Tier2_Trade_Startup] [Techmeme] Trump Media & Technology Group's $2.5B bitcoin bet is unraveling as crypto prices plunge to multiyear lows; TMTG shares are down 90%+ from their all-time high (Financial Times)** (2026-12-09 06:35 UTC)
+  - Link: https://www.techmeme.com/261209/p4#a261209p4
+  - Snippet: Financial Times : Trump Media & Technology Group's $2.5B bitcoin bet is unraveling as crypto prices plunge to multiyear lows; TMTG shares are down 90%+ from their all-time high — Cryptocurrency's sharp decline is squeezing the company's balance sheet and has triggered multiple margin calls
+- **[Global | Tier1_Editorial] [InfoQ] JEP 546 Lets ZGC Size its Own Heap in JDK 28, behind an Opt-In Flag** (2026-12-07 15:35 UTC)
+  - Link: https://www.infoq.com/news/2026/12/jep-546-jdk-28/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+  - Snippet: JEP 546 adds opt-in adaptive heap sizing to ZGC in JDK 28. With -XX:+ZAdaptiveHeapSizing, the collector sizes the heap itself within nearly all of physical memory, tunable via -XX:ZGCIntensity. It supplies the 2 MB initial heap behind JEP 545's startup gains. By A N M Bazlur Rahman
+- **[Global | Tier2_Trade_Startup] [Ars Technica] Toba supervolcano has fuel for eruptions, but not as big as its past ones** (2026-12-08 16:52 UTC)
+  - Link: https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/
+  - Snippet: Map of a supervolcano's plumbing spots fresh magma remains of past eruptions.
+- **[Global | Tier2_Trade_Startup] [Ars Technica] The EV market isn't getting a fair shake in America** (2026-12-08 15:00 UTC)
+  - Link: https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/
+  - Snippet: Shifting policies and shrinking choices make it harder to measure Americans' EV demand.
+- **[Global | Tier2_Trade_Startup] [Ars Technica] Unistellar Envision review: Smart binoculars at a stupid price** (2026-12-08 14:12 UTC)
+  - Link: https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/
+  - Snippet: These have a few neat tricks, but none are worth the price of admission.
+- **[Global | Tier2_Trade_Startup] [Ars Technica] Reminder: Donate to win swag in our annual Charity Drive sweepstakes** (2026-12-08 17:23 UTC)
+  - Link: https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/
+  - Snippet: Help raise a charity haul that's already near $9,000 in just a few days.
+- **[Global | Tier2_Trade_Startup] [Ars Technica] New York Times sues SpaceX to stop Grok from stealing news in real time** (2026-12-08 19:22 UTC)
+  - Link: https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/
+  - Snippet: NYT wants all Grok models trained on its articles destroyed.
+- **[Global | Tier1_Editorial] [InfoQ] Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text** (2026-12-08 20:49 UTC)
+  - Link: https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global
+  - Snippet: Google DeepMind released the Gemini Decisions API, which answers up to 1,000 yes/no, choice, and score questions per request about a shared multimodal input, returning calibrated probabilities. Google reports 150–250 ms median latency and $0.10 per million input tokens. Early tests show choice questions can confidently misroute off-topic inputs unless a scope check or "other" option is added. By Hien Luu
+- **[Global | Tier2_Trade_Startup] [Ars Technica] A tale of two production designs: Ramayana and Whalefall** (2026-12-08 17:42 UTC)
+  - Link: https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/
+  - Snippet: Production designer Ramsey Avery faced very different challenges bringing two worlds to vivid life.
+- **[Global | Tier2_Trade_Startup] [Ars Technica] Outlook classic users will dodge a 2027 forced migration bullet** (2026-12-08 23:09 UTC)
+  - Link: https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/
+  - Snippet: Microsoft hands migration control to IT administrators.
+- **[Global | Tier1_Editorial] [MIT Technology Review] Why nostalgia and retro tech went mainstream this year** (2026-12-08 09:40 UTC)
+  - Link: https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/
+  - Snippet: Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer released in 1987, and her eyes light up. Lawler, a YouTuber, has amassed 100,000 followers by tinkering with old technology, from Game Boys to early-1980s speech synthesizers. As befits a streamer whose…
+- **[Global | Tier2_Trade_Startup] [Ars Technica] Man lands in ICU after eating bear meat salad riddled with sinister worms** (2026-12-08 23:27 UTC)
+  - Link: https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/
+  - Snippet: In a bear vs. human vs. worms matchup, the worms have a sinister edge.
+- **[Global | Tier2_Trade_Startup] [Techmeme] Howard Lutnick faces scrutiny over USPTO policy changes that could benefit his family-controlled firm, which sued DraftKings and FanDuel for patent infringement (Bloomberg)** (2026-12-09 03:25 UTC)
+  - Link: https://www.techmeme.com/261208/p68#a261208p68
+  - Snippet: Bloomberg : Howard Lutnick faces scrutiny over USPTO policy changes that could benefit his family-controlled firm, which sued DraftKings and FanDuel for patent infringement — After the US patent office repeatedly stymied his company's lawsuits, Howard Lutnick turned from inventions to reinvention and focused on the patent agency itself.
+- **[Global | Tier2_Trade_Startup] [Ars Technica] Trump admin can't block Utah gambling laws, US judge rules in Kalshi case** (2026-12-08 20:04 UTC)
+  - Link: https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/
+  - Snippet: Utah gambling ban survives despite lawsuits filed by Kalshi and US government.
+- **[Global | Tier2_Trade_Startup] [Ars Technica] US government loosens block on wind power approvals** (2026-12-08 20:14 UTC)
+  - Link: https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/
+  - Snippet: The recent infrastructure law may be driving the approvals.
+- **[Global | Tier2_Trade_Startup] [Techmeme] Flipkart founder Sachin Bansal's Bengaluru-based fintech Navi raised a $100M Series B led by Elevation Capital and Prosus; it raised $100M from Prosus in August (Harsh Upadhyay/Entrackr)** (2026-12-09 05:50 UTC)
+  - Link: https://www.techmeme.com/261209/p2#a261209p2
+  - Snippet: Harsh Upadhyay / Entrackr : Flipkart founder Sachin Bansal's Bengaluru-based fintech Navi raised a $100M Series B led by Elevation Capital and Prosus; it raised $100M from Prosus in August — Navi Limited has raised an additional $100 million in a Series B funding round led by Elevation Capital and Prosus …
+
+## Strategy & Business Ops (Strategy_Ops) — 53 items
+
+- **[India | Tier2_Trade_Startup] [MA_CAPITAL] [OPS_TURNAROUND] [YourStory] Will SpiceJet get a €3 billion lifeline? Women founders making digital spaces safer for women** (2026-12-09 02:00 UTC)
+  - Link: https://yourstory.com/2026/12/spicejet-to-get-3-billion-lifeline-women-founders-making-digital-spaces-safer
+  - Snippet: US-based Cow Group is eyeing a stake in SpiceJet with a €3 billion turnaround plan. Meanwhile, women founders are working to make the internet a safer and more inclusive space for women.
+- **[India | Tier2_Trade_Startup] [MA_CAPITAL] [OPS_TURNAROUND] [YourStory] Exclusive | US-based Cow Group eyes SpiceJet stake with €3 billion turnaround plan** (2026-12-08 12:53 UTC)
+  - Link: https://yourstory.com/2026/12/exclusive-us-based-cow-group-eyes-spicejet-stake-3-billion-turnaround-plan
+  - Snippet: The group says it has prepared an expression of interest and would invest through a Luxembourg sub-fund. The plan calls for a €2 billion capital infusion and a €1 billion reserve.
+- **[India | Tier1_Editorial] [OPS_TURNAROUND] [ET Tech] Nvidia agreed to 'non public' conditions with China to get key technology, testimony shows** (2026-12-08 02:55 UTC)
+  - Link: https://economictimes.indiatimes.com/tech/artificial-intelligence/nvidia-agreed-to-non-public-conditions-with-china-to-get-key-technology-testimony-shows/articleshow/136546337.cms
+  - Snippet: The transcript comes days before Nvidia CEO Jensen Huang is due back at Congress for another round of questions about the national security implications of an affair with Alice Huang, an executive who ran a Nvidia customer, Megaspeed, and was suspected by US intelligence of being a spy for China.
+- **[India | Tier2_Trade_Startup] [TECH_IMPL] [MediaNama] AI startup Comify secures funding from Lenskart to expand in US** (2026-12-08 09:02 UTC)
+  - Link: https://www.medianama.com/2026/12/223-ai-startup-comify-funding-lenskart-us/
+  - Snippet: Head of Tech & Product at Lenskart, Ramneek Khurana who will be joining the Comify board as part of the funding deal said they backed Comify as they saw what "one AI agent per customer could do for engagement". The post AI startup Comify secures funding from Lenskart to expand in US appeared first on MEDIANAMA .
+- **[India | Tier1_Editorial] [OPS_TURNAROUND] [Hindu BusinessLine Companies] Godrej Consumer names Jubilant FoodWorks finance boss as CFO** (2026-12-08 16:33 UTC)
+  - Link: https://www.thehindubusinessline.com/companies/godrej-consumer-names-jubilant-foodworks-finance-boss-as-cfo/article71792093.ece
+  - Snippet: Hegde will succeed Vishal Kedia, who has filled the role since interim CEO Aasif Malbari was appointed in August
+- **[India | Tier1_Editorial] [OPS_TURNAROUND] [Mint Industry] Securing supply chains: the next challenge in India’s energy transition** (2026-12-08 12:42 UTC)
+  - Link: https://www.livemint.com/industry/energy/securing-supply-chains-the-next-challenge-in-india-s-energy-transition-11796635454838.html
+  - Snippet: At the Mint Leadership Dialogues in New Delhi, experts said India must secure access to technology, build globally competitive manufacturing capabilities and diversify supply chains to strengthen energy security and avoid new dependencies as it shifts to clean energy.
+- **[India | Tier1_Editorial] [OPS_TURNAROUND] [ET Corporate Trends] ET CEO Roundtable: How world stays a step ahead of tech evolution** (2026-12-09 00:00 UTC)
+  - Link: https://economictimes.indiatimes.com/news/company/corporate-trends/et-ceo-roundtable-how-world-stays-a-step-ahead-of-tech-evolution/articleshow/136572503.cms
+  - Snippet: The ingredients of this story that is moving at a blinding speed came to the fore during a power-packed evening on Tuesday at the ET CEO Roundtable, comprising members of the jury that picked the winners of The Economic Times Awards for Corporate Excellence this year.
+- **[India | Tier1_Editorial] [OPS_TURNAROUND] [ET Corporate Trends] Future-fit education vital for nation: Sadhguru, Isha Foundation | ET CEO Roundtable 2026** (2026-12-08 14:56 UTC)
+  - Link: https://economictimes.indiatimes.com/news/company/corporate-trends/future-fit-education-vital-for-nation-sadhguru-isha-foundation-et-ceo-roundtable-2026/videoshow/136565700.cms
+- **[India | Tier1_Editorial] [OPS_TURNAROUND] [Mint Companies] Nvidia CEO Jensen Huang shifts $26 billion in shares to trusts to reduce estate tax liability: report** (2026-12-08 18:50 UTC)
+  - Link: https://www.livemint.com/companies/news/nvidia-ceo-jensen-huang-shifts-26-billion-in-shares-to-trusts-to-reduce-estate-tax-liability-report-11796751726676.html
+  - Snippet: Huang began transferring Nvidia shares into six LLCs in March 2025, when his personal wealth had surged beyond $100 billion amid the artificial intelligence boom,&nbsp;according to the report
+- **[India | Tier1_Editorial] [MA_CAPITAL] [Hindu BusinessLine Companies] TVS Motor to sell entire stake in German associate Killwatt for $17 million** (2026-12-08 14:44 UTC)
+  - Link: https://www.thehindubusinessline.com/companies/tvs-motor-to-sell-entire-stake-in-german-associate-killwatt-for-17-million/article71772812.ece
+  - Snippet: The transaction is expected to be completed by December 31
+- **[India | Tier1_Editorial] [OPS_TURNAROUND] [ET Retail] Mary Brown expects India biz to be 10x its Canada business; plans 220 outlets by 2030** (2026-12-08 11:08 UTC)
+  - Link: https://retail.economictimes.indiatimes.com/news/food-entertainment/food-services/mary-brown-expects-india-biz-to-be-10x-its-canada-business-plans-220-outlets-by-2030/136558126
+  - Snippet: “We have a plan of mass expansion in India, achieving around 220 outlets by 2030 and trying to go above Rs 550 crore,” Anmol Mahajan, CEO and founder of MB Chicken India, told ETRetail in an interaction.
+- **[India | Tier1_Editorial] [TECH_IMPL] [Hindu BusinessLine Companies] 7-Eleven India GSC growing 35-40% annually; brings in more global responsibilities** (2026-12-08 13:48 UTC)
+  - Link: https://www.thehindubusinessline.com/companies/7-eleven-india-gsc-growing-35-40-annually-brings-in-more-global-responsibilities/article71791513.ece
+  - Snippet: The India centre deepens its global role, expanding beyond technology into business functions and AI.
+- **[India | Tier1_Editorial] [Hindu BusinessLine Companies] GQG is said to sell Adani Power shares worth $1.35 billion** (2026-12-08 16:11 UTC)
+  - Link: https://www.thehindubusinessline.com/markets/gqg-is-said-to-sell-adani-power-shares-worth-135-billion/article71791881.ece
+  - Snippet: GQG sold about 694 million shares, representing about 3.6% of Adani Power’s equity on Tuesday in Mumbai
+- **[India | Tier1_Editorial] [Hindu BusinessLine Companies] ASICS bets on premium running market; targets ₹1,800 crore revenue by 2029** (2026-12-09 06:19 UTC)
+  - Link: https://www.thehindubusinessline.com/companies/asics-bets-on-premium-running-market-targets-1800-crore-revenue-by-2029/article71794022.ece
+  - Snippet: ASICS India Managing Director Rajat Khurana has set a target of annual revenue growth of around 35%, significantly ahead of the athletic footwear market’s projected growth rate
+- **[India | Tier1_Editorial] [Mint Industry] Tatkal ticket rush to ease? Ashwini Vaishnaw reveals Indian Railways' plan to add 1K trains: What passengers should know** (2026-12-08 13:20 UTC)
+  - Link: https://www.livemint.com/industry/infrastructure/tatkal-ticket-rush-to-ease-ashwini-vaishnaw-reveals-indian-railways-plan-to-add-1k-trains-what-passengers-should-know-11796733675582.html
+  - Snippet: Railway Minister Ashwini Vaishnaw says Indian Railways plans to add nearly 1,000 regular trains to improve seat availability, including for Tatkal bookings. Separately, seven major corridors spanning about 11,000 km are slated for four-tracking. No timeline was announced.
+- **[India | Tier1_Editorial] [Mint Industry] PM Awas Yojana-Gramin rules tightened: Geo-tagged photos a must to get funds — what beneficiaries should know** (2026-12-08 13:25 UTC)
+  - Link: https://www.livemint.com/industry/real-estate/pm-awas-yojana-gramin-rules-tightened-geo-tagged-photos-a-must-to-get-funds-what-beneficiaries-should-know-11796732788860.html
+  - Snippet: The government has made photographs with location, date, and time details, along with verification of construction progress, mandatory for the release of payments.
+- **[India | Tier1_Editorial] [Mint Industry] Govt orders release of bulk Scotch consignment without bank guarantees** (2026-12-08 06:50 UTC)
+  - Link: https://www.livemint.com/industry/india-uk-trade-deal-bulk-scotch-whisky-import-duty-customs-release-11796706132558.html
+  - Snippet: The move offers relief to Indian liquor companies that import bulk scotch as an ingredient for blending and bottling
+- **[India | Tier1_Editorial] [Mint Industry] ASCI seeks stricter evidence norms for health and nutrition claims, promotion by influencers for food and beverage ads** (2026-12-08 09:01 UTC)
+  - Link: https://www.livemint.com/industry/advertising/asci-seeks-stricter-evidence-norms-for-health-and-nutrition-claims-promotion-by-influencers-for-food-and-beverage-ads-11796719528126.html
+  - Snippet: ASCI has proposed tougher rules for food and beverage advertising, requiring scientific evidence for health and nutrition claims. The draft also restricts misleading disease-risk claims, excessive-consumption messaging and unsupported endorsements. Public consultation is open until 10 January.
+- **[India | Tier1_Editorial] [Hindu BusinessLine Companies] Adani group secures ₹5,000 crore loan from HUDCO for Dharavi project** (2026-12-08 15:29 UTC)
+  - Link: https://www.thehindubusinessline.com/companies/adani-group-secures-5000-crore-loan-from-hudco-for-dharavi-project/article71792496.ece
+  - Snippet: The Government of Maharashtra has accorded the Dharavi Redevelopment Project the status of a ‘vital public purpose and special Project’, recognising its importance in addressing the city’s housing needs
+- **[India | Tier1_Editorial] [Hindu BusinessLine Companies] Apollo Hospitals becomes first Indian hospital to collaborate with the Pope’s Global Alliance for children** (2026-12-08 15:36 UTC)
+  - Link: https://www.thehindubusinessline.com/companies/apollo-hospitals-becomes-first-indian-hospital-to-collaborate-with-the-popes-global-alliance-for-children/article71791275.ece
+  - Snippet: Pope Francis began the Alliance in 2024 to bring medical care to one million children in places where paediatric care is out of reach
+- **[India | Tier1_Editorial] [Hindu BusinessLine Companies] Nuvama, Cushman Wakefield JV announce ₹5,000 crore second fund for office investments** (2026-12-08 14:59 UTC)
+  - Link: https://www.thehindubusinessline.com/companies/nuvama-cushman-wakefield-jv-announce-5000-crore-second-fund-for-office-investments/article71791768.ece
+  - Snippet: Prime II will focus on premium offices and annuity-generating assets across six cities.
+- **[India | Tier1_Editorial] [Hindu BusinessLine Companies] TTK Prestige seeks to widen kitchen play, targets growth above market** (2026-12-08 15:19 UTC)
+  - Link: https://www.thehindubusinessline.com/companies/ttk-prestige-seeks-to-widen-kitchen-play-targets-growth-above-market/article71791654.ece
+  - Snippet: The growth strategy, it said, will be driven by product innovation, premiumisation, and operational efficiencies
+- **[India | Tier1_Editorial] [Hindu BusinessLine Companies] Bharat Biotech advances TB vaccine candidate to Phase III trial in India** (2026-12-08 15:43 UTC)
+  - Link: https://www.thehindubusinessline.com/companies/bharat-biotech-advances-tb-vaccine-candidate-to-phase-iii-trial-in-india/article71792169.ece
+  - Snippet: The trial is expected to be among the largest efficacy trials of a tuberculosis vaccine globally and will assess the vaccine’s ability to prevent pulmonary tuberculosis
+- **[India | Tier1_Editorial] [Hindu BusinessLine Companies] Jaslok Hospital claims improvement in Parkinson’s patients with gait freeze through change in brain implant setting** (2026-12-08 16:01 UTC)
+  - Link: https://www.thehindubusinessline.com/companies/jaslok-hospital-claims-improvement-in-parkinsons-patients-with-gait-freeze-through-change-in-brain-implant-setting/article71792303.ece
+  - Snippet: Adjusting one setting on an existing brain implant helped four Parkinson’s patients regain gait, says Paresh K. Doshi of Jaslok Hospital
+- **[India | Tier1_Editorial] [Hindu BusinessLine Companies] Tata Steel’s open offer for APL Apollo starts on January 15** (2026-12-08 14:48 UTC)
+  - Link: https://www.thehindubusinessline.com/companies/tata-steels-open-offer-for-apl-apollo-starts-on-january-15/article71791783.ece
+  - Snippet: The offer price has been fixed at ₹2,301.40 a share, representing a premium of approximately 47% over APL Apollo’s prevailing market price
+- **[India | Tier1_Editorial] [Hindu BusinessLine Companies] Alchobev industry seeks definitive clarity on bulk Scotch whisky custom classification issue for seamless trade** (2026-12-08 14:08 UTC)
+  - Link: https://www.thehindubusinessline.com/companies/alchobev-industry-seeks-definitive-clarity-on-bulk-scotch-whisky-custom-classification-issue-for-seamless-trade/article71791878.ece
+  - Snippet: The alcobev industry says the CBIC’s decision will ensure business continuity
+- **[India | Tier1_Editorial] [ET Corporate Trends] Approaching 2047, India has outlived habitual obituaries: Satyan Gajwani, Chairman, Times Internet** (2026-12-08 13:40 UTC)
+  - Link: https://economictimes.indiatimes.com/news/company/corporate-trends/approaching-2047-india-has-outlived-habitual-obituaries-satyan-gajwani-chairman-times-internet/videoshow/136563484.cms
+- **[India | Tier1_Editorial] [ET Corporate Trends] Why workplace childcare needs a place on India's corporate agenda** (2026-12-08 10:45 UTC)
+  - Link: https://economictimes.indiatimes.com/news/company/corporate-trends/why-workplace-childcare-needs-a-place-on-indias-corporate-agenda/articleshow/136548774.cms
+  - Snippet: Boardrooms don't work on appeals, they work on profits": why childcare is India Inc's missing productivity lever. At SHRM India Annual 2026, Footprints COO and co-founder Purvesh Sharma told HR leaders to pitch childcare to boards as a retention and profit lever, not a do-good appeal
+- **[India | Tier1_Editorial] [Mint Industry] Mint Explainer | What do the new customs warehousing rules mean for businesses?** (2026-12-09 04:50 UTC)
+  - Link: https://www.livemint.com/industry/new-customs-warehousing-rules-mean-for-businesses-11796787460717.html
+  - Snippet: The government is tightening oversight of imported goods for efficient customs’ processes.
+- **[India | Tier1_Editorial] [ET Retail] Pernod Ricard India appoints full-fledged board ahead of its listing plans** (2026-12-08 10:07 UTC)
+  - Link: https://retail.economictimes.indiatimes.com/news/food-entertainment/grocery/pernod-ricard-india-appoints-full-fledged-board-ahead-of-its-listing-plans/136556399
+  - Snippet: Pernod Ricard India Ltd announced the formation of a new board with five non-executive directors. Former Procter & Gamble executive Shantanu Khosla will serve as chairperson and independent director. This transition from a management-led board aligns with the requirements for listed companies. The company aims for a potential initial public offering as part of its strategic plans. Pernod Ricard India is one of the company's most important glob...
+- **[India | Tier2_Trade_Startup] [Entrackr] Navi raises additional $100 Mn from Elevation Capital and Prosus** (2026-12-08 06:03 UTC)
+  - Link: https://entrackr.com/news/navi-raises-additional-100-mn-from-elevation-capital-and-prosus-12876014
+  - Snippet: Navi Limited has raised an additional $100 million in a Series B funding round led by Elevation Capital and Prosus, as the fintech firm looks to expand its financial services business. The latest investment brings Elevation Capital on board as a new institutional investor and deepens Prosus' existing partnership with Navi. Prosus had previously invested $100 million in the company in August 2026, marking Navi's first institutional funding roun...
+- **[India | Tier1_Editorial] [ET Tech] Meta board ends Bosworth's officer status, retains as CTO** (2026-12-09 02:14 UTC)
+  - Link: https://economictimes.indiatimes.com/tech/technology/meta-board-ends-bosworths-officer-status-retains-as-cto/articleshow/136577741.cms
+  - Snippet: Bosworth joined Facebook in 2006 and has been Meta's chief technology officer since January 2022, having previously led Reality Labs, which he established in 2017.
+- **[India | Tier1_Editorial] [Mint Industry] Retailers have an appetite for cafes. But profits remain elusive** (2026-12-09 00:10 UTC)
+  - Link: https://www.livemint.com/industry/retailers-bet-on-food-to-drive-footfall-but-monetising-the-appetite-remains-a-challenge-11796717138611.html
+  - Snippet: From Ikea to Shoppers Stop, retailers are adding food to stores to boost customer engagement and merchandise sales. But lower revenue per square foot and operational costs make the economics challenging.
+- **[India | Tier1_Editorial] [Mint Industry] Ultra-luxury living in Pali Hill: Puravankara to build ₹2,700-crore housing project in Mumbai; check amenities** (2026-12-08 15:33 UTC)
+  - Link: https://www.livemint.com/industry/real-estate/puravankara-to-develop-rs-2-700-cr-ultra-luxury-housing-project-in-mumbais-pali-hill-offer-3-4-bhk-flats-with-30-11796740671902.html
+  - Snippet: Puravankara announces the launch of 'Purva Parkhill', an upcoming residential development spread across 2.65 acres in one of Mumbai's prominent luxury residential neighbourhoods.
+- **[India | Tier1_Editorial] [Mint Industry] Drug regulator asks blood banks to complete registrations on govt portals by 15 Dec** (2026-12-08 13:33 UTC)
+  - Link: https://www.livemint.com/industry/drugs-controller-general-15-december-deadline-blood-banks-record-verification-regulatory-action-hiv-thalassemia-11796728591951.html
+  - Snippet: The move assumes significance amid concerns over transfusion safety, following reports in 2025 of minor thalassemia patients in Jharkhand contracting HIV after receiving blood transfusions.
+- **[India | Tier1_Editorial] [Mint Industry] HOHB records ₹720 crore in property sales in April-Sep 2026, targets ₹1,800 crore: What's behind its performance?** (2026-12-08 14:18 UTC)
+  - Link: https://www.livemint.com/industry/real-estate/hohb-records-rs-720-crore-in-property-sales-in-april-sep-2026-targets-rs-1-800-crore-whats-behind-its-performance-11796736929181.html
+  - Snippet: Real estate advisory platform House of Harddik Bhatia facilitated sales worth ₹720 crore in the first half of FY27. It is targeting ₹1,800 crore by year-end, focusing on NRI clients, holiday homes and ultra-luxury residences.
+- **[India | Tier1_Editorial] [Mint Industry] Telecom reform leaves a pile of pending licence proposals** (2026-12-09 00:00 UTC)
+  - Link: https://www.livemint.com/industry/telecom/trai-telecom-licence-pending-applications-11796720198940.html
+  - Snippet: At the heart of the logjam is the transition from the earlier licensing framework to an authorization regime under the Telecommunications Act, 2023. The shift was intended to simplify regulations, reduce need for separate licences for different services and lower the entry barriers.
+- **[India | Tier1_Editorial] [Mint Industry] For rare earth scheme winners, the trophy is input security** (2026-12-09 00:00 UTC)
+  - Link: https://www.livemint.com/industry/energy/india-rare-earth-scheme-policy-coal-india-prozeal-renew-midwest-energy-11796721581685.html
+  - Snippet: After Coal India and Prozeal, the selection of the BaRupOn-IRP consortium has pushed ReNew and Midwest Energy down from third and fourth to the fourth and fifth positions, respectively, the document shows.
+- **[India | Tier1_Editorial] [Mint Industry] Bharat Biotech to begin final-stage trial of TB vaccine MTBVAC early next year** (2026-12-08 16:05 UTC)
+  - Link: https://www.livemint.com/industry/bharat-biotech-to-begin-final-stage-trial-of-tb-vaccine-mtbvac-early-next-year-11796732376861.html
+  - Snippet: The trial of MTBVAC, a potential alternative to the century-old BCG vaccine, will involve 27,000 participants across 30 sites in India. Bharat Biotech expects ₹100 crore in government funding for the study and plans to manufacture the vaccine for supply to up to 81 countries.
+- **[Global | Tier1_Editorial] [PAYWALLED] [TECH_IMPL] [Harvard Business Review] Inside Bairong’s Bet on a Performance-Based AI Workforce** (2026-12-08 12:05 UTC)
+  - Link: http://feeds.harvardbusiness.org/podcast/2026/12/inside-bairongs-bet-on-a-performance-based-ai-workforce
+  - Snippet: A conversation with HBS professor Tsedal Neeley about what happens when AI no longer assists human employees, but does the work itself.
+- **[Global | Tier1_Editorial] [PAYWALLED] [OPS_TURNAROUND] [WSJ US Business] Volkswagen Trims 2026 Sales View, Sees Job Cuts Weighing on Margin** (2026-12-08 18:05 UTC)
+  - Link: https://www.wsj.com/business/autos/volkswagen-cuts-2026-view-10250e8f?mod=pls_whats_news_us_business_f
+  - Snippet: The German auto group now expects sales of around $337 billion, down from previous guidance, and said that job cuts will weigh on profitability.
+- **[Global | Tier1_Editorial] [PAYWALLED] [TECH_IMPL] [Nikkei Asia] Samsung, Panasonic expand AI server supply chains in Southeast Asia** (2026-12-08 16:58 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxNcDBmYUt1dldnT0VQQUpjQ0lyR1N1Sk9GNUpjQWU4WmF2QTcxNE5DRnJDb2RVc2FZQ2NvSDI5YUdGYVVLbngzRlpldEk0dE5sTVQ3d0tqcG5qcVZiZmFENFJSNGgzWmVoOVZJQmktcmZrOG03MWZQVHpOazhrZXJ0TDZueHpNMFp4RlFoTzF1ZmNKZXA5RzFaNHdrbGJfWWtyT1hFa2MtX1c2cVRhck5JZGR5TQ?oc=5
+  - Snippet: Samsung, Panasonic expand AI server supply chains in Southeast Asia Nikkei Asia
+- **[Global | Tier1_Editorial] [PAYWALLED] [Nikkei Asia] Vietnam's capital to build 86-floor Trump Tower next year** (2026-12-08 05:39 UTC)
+  - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxPQldBcUtCS3BTdjg5Q2QxMDM3MmxYcUViNGdnbGlBaXowUVBWeTh2dUdEZHVxS1gwTzlBbjA3eFhpMDR2TjVGYy00NmllZ2Z5cGgtTWxVRlB4ajF2MGFFSlgtN3hhckZDcXNoeklZQ1Nob3lNaEJGY1k5Y2F3aEQ3U0poZDUzOHZZZERIU0pwOWhndlBXVi0wSWJhRUVrNFN4U2dCa1ZEaG16enhmTk9HTktKWTg?oc=5
+  - Snippet: Vietnam's capital to build 86-floor Trump Tower next year Nikkei Asia
+- **[Global | Tier1_Editorial] [PAYWALLED] [Nikkei Asia] China nears record trade surplus as exports power through headwinds** (2026-12-08 02:55 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaXJWZHJ4UW9aNTNVanJOS05qVW8zSTdCVzN4OHE0MHY2cnpTa3VvWVBETHFvVEx5djE5bzZxSVBzcGVYX3h5S3BpbVVuNGxWZGFsd244c1VHZkdOM2ZXQ2J3MnRTdlRzdHpxeG5JSElraGIwSXpvLVptNjhLX0w5bWdDT1RrVjVoQlJTWVFON1Z0d3poY1NHczg1MFRHcC1zRGhuZGdiY1U?oc=5
+  - Snippet: China nears record trade surplus as exports power through headwinds Nikkei Asia
+- **[Global | Tier1_Editorial] [PAYWALLED] [Nikkei Asia] Deadly attack on Reko Diq copper-gold mine in Pakistan: 5 things to know** (2026-12-08 04:09 UTC)
+  - Link: https://news.google.com/rss/articles/CBMitAFBVV95cUxPNldyckhIZ1BSY01pZnFtVFNqakpxbUFjODRud01TSjIzdnRkOWc0aEJfRkxfenFIVkR0NTZwa25aQXNtUjhnV3k5SkRlMlE2X2dOWnQ4azgzeHhva2ZlNGY3ZDJqZHhBR0w3ZXBzVEQxWHQ1RU10dzlBTzhZbkxUanVLY2tQVnFBdjJUU3VaS0swWmFQZzBESU5kaHpUVThuYUhZUXE3a21FdXFrdHZHQ3VyV2Y?oc=5
+  - Snippet: Deadly attack on Reko Diq copper-gold mine in Pakistan: 5 things to know Nikkei Asia
+- **[Global | Tier1_Editorial] [OPS_TURNAROUND] [CNBC World Business] GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave** (2026-12-08 23:58 UTC)
+  - Link: https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html
+  - Snippet: General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.
+- **[Global | Tier1_Editorial] [OPS_TURNAROUND] [Reuters Business] Lululemon to phase out footwear as new CEO resets lineup, Bloomberg News reports** (2026-12-08 19:51 UTC)
+  - Link: https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOFJNUWViV2s3aWx2QWhBVXdZVnlGcVgybHF3aHE1VDdha1I2LU11OEdUb2gxTGRkZ2lxN3NSdEZ2elpGV0d2VWtaNTdvcjFybDJ6NmFEYmswaGFWX09IS1NhdzM5VHlFVlF4UmNkcU8ya2lRd2tjOGtPRHREdWJWV1l1dmtHdFM5U3Vhb01yQnd1OWxGcERyLXIwWlRvMjRWcGw4cVI0d0Vsa2JPanFsZE9xN3lEWFVxVUw0MjRFOFRPZG9BN3ZidEk1cERpa0trbWNiVw?oc=5
+  - Snippet: Lululemon to phase out footwear as new CEO resets lineup, Bloomberg News reports Reuters
+- **[Global | Tier1_Editorial] [PAYWALLED] [Nikkei Asia] Can India and Bangladesh keep the Ganges treaty alive?** (2026-12-08 20:05 UTC)
+  - Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxNTEpfNGlBRXZ2SXJoNTNqR1FQOUdKVHJydnlRaUNMNlVnc2hQbE8zbHdzWDBfR3FIRHRzU044OFpraUFUZGdrWmNiOVpDcWlxZ29obDZYWlNqYl9TbUpJOGlJTklueUhhakNkMFo2Sk5ETVZaem9pTmRzWGxZY21GSndBLXJHaFJBb0k1Y2Nn?oc=5
+  - Snippet: Can India and Bangladesh keep the Ganges treaty alive? Nikkei Asia
+- **[Global | Tier1_Editorial] [PAYWALLED] [Nikkei Asia] Japan plans 80% tax deferral on business divestments to spur restructuring** (2026-12-08 16:13 UTC)
+  - Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLTdMbGhocGdPRFJGdGltTHQ4OC1kazZCMmtQeXAyZWVTdjYwTnJJTTBSNENtV3poRFlsN1EyQW1zOXpoeUFPWkpOSzVWdk1rSDFYMkxsSUFkRDhMQnY4VVN0TVEzNThVOWV6YW4tajd4b1dvZ2d0U0lkN3VVV015NDlkcllfcWRwSE5jYTVZV3NRX1dEc3JtMDFIRU10Zi1kcHZtam9pM2ZpWWtqcmJpdUdBX292aHdKckZvTXE5STE?oc=5
+  - Snippet: Japan plans 80% tax deferral on business divestments to spur restructuring Nikkei Asia
+- **[Global | Tier1_Editorial] [CNBC World Business] Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial** (2026-12-07 11:30 UTC)
+  - Link: https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html
+  - Snippet: Lilly plans to file for Food and Drug Administration approval of the drug for obesity in the first quarter of 2027.
+- **[Global | Tier1_Editorial] [CNBC World Business] Lululemon says it will exit footwear category, reports declining sales** (2026-12-08 23:19 UTC)
+  - Link: https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html
+  - Snippet: Lululemon on Tuesday announced it's exiting the footwear category and laying off employees in that segment of the business.
+- **[Global | Tier1_Editorial] [Reuters Business] EXCLUSIVE: Volkswagen board split over using Chinese software in Europe, sources say** (2026-12-08 14:10 UTC)
+  - Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaHhJTzU4bmZPajhOd2tOR25KaFItZEVfaEpEbUV0d0NSNC1kbEZJVFpQYXFvckV4MzBRb1F0ZHUxMHlydTBLcnRsQUhCNVNiMUd3ZXJEMDdVNjVzTlhKenNUXzlKbHBtN1FCcnE2cGplNC1yaENZQWhibGVUNU1ZbXpGOGlaTW9WVG5aYzlhbFB3TXNHLXhMbTgyekEya1RVTy1wVXUta25HeG1VdzFjN1B4MWhoNVVPTzBMWm1yaElUX3Y5eE1oOG55MmQ0VU5t?oc=5
+  - Snippet: EXCLUSIVE: Volkswagen board split over using Chinese software in Europe, sources say Reuters
+- **[Global | Tier1_Editorial] [Reuters Business] Trump aide emails Fed board members seeking rate cuts, CNBC reports** (2026-12-09 03:13 UTC)
+  - Link: https://news.google.com/rss/articles/CBMisAFBVV95cUxNaGtLbmtVNTViU3VmT0NjSzdCMG52X3h1OUE1NndXNC1iMkNwbXdjTy1FU052NlY1eGhtOHI2a1EtMmJyTTRPUktaeTBQTWdSNFNEN05XQmpWb1l3RWVqRVI5akUzcVdyVWRrZW9faGxpbUlfV05sdjhTTjVaU1FCMGRoLWZRVnFsdVI2dGswV05peUJwWmM5YTFxcUFsTV94eWNxakJ1ekI1Qmt3OXJUeg?oc=5
+  - Snippet: Trump aide emails Fed board members seeking rate cuts, CNBC reports Reuters
+

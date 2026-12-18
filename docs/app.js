@@ -18,29 +18,52 @@ const dom = {
   heroMeta: document.getElementById('hero-meta'),
   chipCountAll: document.getElementById('chip-count-all'),
   chipCountMarketing: document.getElementById('chip-count-marketing'),
+  chipCountDistribution: document.getElementById('chip-count-distribution'),
+  chipCountProduct: document.getElementById('chip-count-product'),
   chipCountFinance: document.getElementById('chip-count-finance'),
   chipCountTech: document.getElementById('chip-count-tech'),
-  chipCountBusiness: document.getElementById('chip-count-business')
+  chipCountStrategy: document.getElementById('chip-count-strategy')
 };
 
+const LEGACY_VERTICAL_MAP = {
+  'Marketing_GTM': 'Marketing',
+  'Finance_MA': 'Finance',
+  'Tech': 'Technology',
+  'Business': 'Strategy_Ops'
+};
+
+function normalizeVertical(key) {
+  return LEGACY_VERTICAL_MAP[key] || key || 'Strategy_Ops';
+}
+
 const CATEGORY_MAP = {
-  'Marketing_GTM': {
-    name: 'Marketing & GTM',
+  'Marketing': {
+    name: 'Marketing',
     accent: 'var(--indigo)',
     tint: 'var(--wash-indigo)'
   },
-  'Finance_MA': {
-    name: 'Finance & M&A',
+  'Distribution_Sales': {
+    name: 'Distribution & Sales',
+    accent: 'var(--hanko)',
+    tint: 'var(--wash-hanko)'
+  },
+  'Product': {
+    name: 'Product',
+    accent: 'var(--plum)',
+    tint: 'var(--wash-plum)'
+  },
+  'Finance': {
+    name: 'Finance',
     accent: 'var(--moss)',
     tint: 'var(--wash-moss)'
   },
-  'Tech': {
+  'Technology': {
     name: 'Technology',
     accent: 'var(--mizu)',
     tint: 'var(--wash-mizu)'
   },
-  'Business': {
-    name: 'Strategy',
+  'Strategy_Ops': {
+    name: 'Strategy & Ops',
     accent: 'var(--ochre)',
     tint: 'var(--wash-ochre)'
   }
@@ -152,10 +175,12 @@ function render() {
 
   // Update counts
   if (dom.chipCountAll) dom.chipCountAll.textContent = stories.length;
-  if (dom.chipCountMarketing) dom.chipCountMarketing.textContent = stories.filter(s => s.vertical === 'Marketing_GTM').length;
-  if (dom.chipCountFinance) dom.chipCountFinance.textContent = stories.filter(s => s.vertical === 'Finance_MA').length;
-  if (dom.chipCountTech) dom.chipCountTech.textContent = stories.filter(s => s.vertical === 'Tech').length;
-  if (dom.chipCountBusiness) dom.chipCountBusiness.textContent = stories.filter(s => s.vertical === 'Business').length;
+  if (dom.chipCountMarketing) dom.chipCountMarketing.textContent = stories.filter(s => normalizeVertical(s.vertical) === 'Marketing').length;
+  if (dom.chipCountDistribution) dom.chipCountDistribution.textContent = stories.filter(s => normalizeVertical(s.vertical) === 'Distribution_Sales').length;
+  if (dom.chipCountProduct) dom.chipCountProduct.textContent = stories.filter(s => normalizeVertical(s.vertical) === 'Product').length;
+  if (dom.chipCountFinance) dom.chipCountFinance.textContent = stories.filter(s => normalizeVertical(s.vertical) === 'Finance').length;
+  if (dom.chipCountTech) dom.chipCountTech.textContent = stories.filter(s => normalizeVertical(s.vertical) === 'Technology').length;
+  if (dom.chipCountStrategy) dom.chipCountStrategy.textContent = stories.filter(s => normalizeVertical(s.vertical) === 'Strategy_Ops').length;
 
   if (dom.heroMeta) {
     dom.heroMeta.textContent = `${stories.length} stories · ${state.data.briefingDate}`;
@@ -171,7 +196,8 @@ function renderCards() {
   const q = state.searchQuery;
 
   const filtered = stories.filter(story => {
-    if (state.activeCat !== 'all' && story.vertical !== state.activeCat) {
+    const normVert = normalizeVertical(story.vertical);
+    if (state.activeCat !== 'all' && normVert !== state.activeCat) {
       return false;
     }
 
@@ -202,8 +228,9 @@ function renderCards() {
   }
 
   dom.cardsContainer.innerHTML = filtered.map(story => {
-    const cat = CATEGORY_MAP[story.vertical] || {
-      name: story.vertical,
+    const normVert = normalizeVertical(story.vertical);
+    const cat = CATEGORY_MAP[normVert] || {
+      name: story.verticalLabel || normVert,
       accent: 'var(--ochre)',
       tint: 'var(--wash-ochre)'
     };

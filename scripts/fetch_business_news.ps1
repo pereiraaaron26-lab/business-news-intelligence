@@ -1,22 +1,33 @@
-<#
+﻿<#
 .SYNOPSIS
-Fetches vetted daily business, GTM/channel economics, finance/M&A, and tech news
-including live Moneycontrol News Sitemap + Moneycontrol Pro authenticated support.
+Fetches vetted daily business news across 6 functional sections
+(Marketing, Distribution_Sales, Product, Finance, Technology, Strategy_Ops)
+with a 60% India / 40% Global target, backed by config/sources.json.
 .DESCRIPTION
-Bypasses Moneycontrol's deprecated 2024 RSS feeds by parsing Moneycontrol's live
-news-sitemap.xml and section feeds, applies GTM, M&A, and Capital Trend regex tagging,
-and supports optional $env:MC_PRO_COOKIE authentication. Robust XML element text
-extraction and flexible feed unwrapping.
+Reads the unified source registry (config/sources.json), ingests Tier-1 official
+regulators (RBI, SEBI, PIB, Federal Reserve, SEC), Tier-1 financial/trade editorial
+feeds, Google News RSS wrappers, and Moneycontrol's live news sitemap. Enforces
+credibility tiering, sponsor/viral/personal-finance exclusions, multi-beat
+classification across all 6 sections, and optional Google Sheets ledger sync.
 #>
 
 param (
     [int]$HoursLookback = 48,
     [string]$WorkspaceDir = ".\workspace",
-    [string]$GoogleSheetWebhookUrl = "https://script.google.com/macros/s/AKfycbxRhaLJx5LmnMADbuv3yMycpu4IOVw-ydsFAqRqkzOctHs60O0MwKI0kl6-O4HdA3d0QA/exec"
+    [string]$ConfigPath = ".\config\sources.json",
+    [string]$GoogleSheetWebhookUrl = "https://script.google.com/macros/s/AKfycbxRhaLJx5LmnMADbuv3yMycpu4IOVw-ydsFAqRqkzOctHs60O0MwKI0kl6-O4HdA3d0QA/exec",
+    [switch]$SkipSheets = $false
 )
 
 $ErrorActionPreference = "Continue"
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+
+if (-not (Test-Path -Path $ConfigPath)) {
+    Write-Error "Source registry not found at $ConfigPath"
+    exit 1
+}
+
+$Config = Get-Content -Path $ConfigPath -Raw -Encoding UTF8 | ConvertFrom-Json
 
 $InputDir = Join-Path $WorkspaceDir "daily_inputs"
 $BriefingDir = Join-Path $WorkspaceDir "briefings"
@@ -28,40 +39,36 @@ foreach ($Dir in @($WorkspaceDir, $InputDir, $BriefingDir)) {
     }
 }
 
-# Persistent Iteration Log Initialization
-if (-not (Test-Path -Path $IterationLogPath)) {
-$InitialLog = @"
-# Business News Analyst - Persistent Iteration Log
-
-## Run Date: 2026-11-06 (Iteration #3 Moneycontrol Pro Integration)
-- **Signal Rating**: 5/5 (Moneycontrol Pro Enabled)
-- **Adjustments for Next Run**:
-  1. Ingest live Moneycontrol & Moneycontrol Pro coverage across Section 1 (Channel Economics/GTM checks), Section 2 (M&A deal metrics, corporate finance), and Section 4 (platform leverage).
-  2. Maintain 4-Pillar Commercial Plumbing (Primary/Secondary/Tertiary offtake, Gross-to-Net waterfall, Distributor ROIC, Omnichannel conflict).
-  3. Keep FMCG margin defenses & loyalty rewards program shifts permanently integrated into Section 1.
-"@
-    $InitialLog | Set-Content -Path $IterationLogPath -Encoding UTF8
-    Write-Host "Initialized $IterationLogPath with baseline calibration rules." -ForegroundColor Yellow
-}
-
 $CutoffTime = (Get-Date).ToUniversalTime().AddHours(-$HoursLookback)
 $DateStamp = (Get-Date).ToString("yyyy-MM-dd")
 $JsonOut = Join-Path $InputDir "vetted_feeds_$DateStamp.json"
 $MdOut = Join-Path $InputDir "vetted_feeds_$DateStamp.md"
 
-# Helper: Extract clean text from XML elements or strings
+# Helper: Extract clean text from XML nodes or strings
 function Get-NodeValue($val) {
     if ($null -eq $val) { return "" }
     if ($val -is [string]) { return $val.Trim() }
+    if ($val.'#cdata-section') {
+        $c = $val.'#cdata-section'
+        if ($c -is [System.Array]) { return ($c -join " ").Trim() }
+        return ([string]$c).Trim()
+    }
     if ($val.InnerText) { return $val.InnerText.Trim() }
-    if ($val.'#text') { return [string]$val.'#text'.Trim() }
-    if ($val.'#cdata-section') { return [string]$val.'#cdata-section'.Trim() }
+    if ($val.'#text') { return ([string]$val.'#text').Trim() }
     $s = [string]$val
     if ($s -eq "System.Xml.XmlElement") { return "" }
     return $s.Trim()
 }
 
-# Helper: Parse RFC 822, ISO 8601, and other date formats to UTC
+# Helper: Decode HTML entities and strip markup
+function Clean-HtmlText([string]$raw) {
+    if (-not $raw) { return "" }
+    $noTags = $raw -replace '<[^>]+>', ' '
+    $decoded = [System.Net.WebUtility]::HtmlDecode($noTags)
+    return ($decoded -replace '\s+', ' ').Trim()
+}
+
+# Helper: Parse RFC 822 / ISO 8601 dates to UTC
 function Parse-DateUtc($DateRaw) {
     if (-not $DateRaw) { return (Get-Date).ToUniversalTime() }
     $clean = Get-NodeValue $DateRaw
@@ -77,187 +84,372 @@ function Parse-DateUtc($DateRaw) {
     }
 }
 
-# Signal Detection Regexes
-$GtmRegex = "(?i)\b(channel|distributor|distribution|wholesale|retail|kirana|quick commerce|dark store|d2c|direct-to-consumer|inventory|offtake|working capital|trade spend|pricing|gross-to-net|ppa|sku)\b"
-$MaRegex = "(?i)\b(merger|acquisition|m&a|acquires|acquired|buyout|takeover|stake|joint venture|carve-out|divest|spin-off|consolidation|valuation|ev/ebitda|earn-out|capex)\b"
-$CapTrendRegex = "(?i)\b(private credit|private equity|venture capital|capex|capital allocation|buyback|ipo|working capital|refinancing|debt|bond|yield|repo|crr)\b"
+# Helper: Fetch XML safely as UTF-8 with browser-grade headers, gzip, and 429 retry
+function Fetch-XmlDocument([string]$Uri, [hashtable]$CustomHeaders = @{}) {
+    $MaxAttempts = 3
+    for ($Attempt = 1; $Attempt -le $MaxAttempts; $Attempt++) {
+        try {
+            $req = [System.Net.HttpWebRequest]::Create($Uri)
+            $req.Method = "GET"
+            $req.Timeout = 15000
+            $req.ReadWriteTimeout = 15000
+            $req.AutomaticDecompression = [System.Net.DecompressionMethods]::GZip -bor [System.Net.DecompressionMethods]::Deflate
+            $req.UserAgent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
+            $req.Accept = "application/rss+xml, application/xml, text/xml, application/atom+xml, */*"
+            foreach ($k in $CustomHeaders.Keys) {
+                if ($k -eq "Cookie") {
+                    $req.Headers.Add("Cookie", $CustomHeaders[$k])
+                } elseif ($k -ne "User-Agent") {
+                    $req.Headers.Add($k, $CustomHeaders[$k])
+                }
+            }
+
+            $resp = $req.GetResponse()
+            try {
+                $stream = $resp.GetResponseStream()
+                $reader = New-Object System.IO.StreamReader($stream, [System.Text.Encoding]::UTF8)
+                $xmlText = $reader.ReadToEnd()
+                $reader.Close()
+                $xmlDoc = New-Object System.Xml.XmlDocument
+                $xmlDoc.PreserveWhitespace = $false
+                $xmlDoc.LoadXml($xmlText)
+                return $xmlDoc
+            } finally {
+                $resp.Close()
+            }
+        } catch [System.Net.WebException] {
+            $statusCode = $null
+            if ($_.Exception.Response) {
+                $statusCode = [int]$_.Exception.Response.StatusCode
+            }
+            if ($statusCode -eq 429 -and $Attempt -lt $MaxAttempts) {
+                Start-Sleep -Seconds (5 * $Attempt)
+                continue
+            }
+            throw
+        }
+    }
+}
+
+# Helper: Check exclusion rules
+function Test-IsExcluded([string]$Url, [string]$Title, [string]$Summary) {
+    if ($Config.exclusion_rules.url_block_regex -and ($Url -match $Config.exclusion_rules.url_block_regex)) {
+        return $true
+    }
+    if ($Config.exclusion_rules.title_block_regex -and ($Title -match $Config.exclusion_rules.title_block_regex)) {
+        return $true
+    }
+    if ($Config.exclusion_rules.summary_block_regex -and ($Summary -match $Config.exclusion_rules.summary_block_regex)) {
+        return $true
+    }
+    return $false
+}
+
+# Helper: Score title (2x) + body/url (1x) across the 6 functional sections
+function Resolve-Section([string]$Title, [string]$Body, [string]$Url, [string]$DefaultSection, [bool]$AllowReclass) {
+    if (-not $AllowReclass) {
+        return $DefaultSection
+    }
+
+    # Explicit Moneycontrol URL path signals
+    if ($Url -match "moneycontrol\.com/(news/technology|artificial-intelligence)/") { return "Technology" }
+    if ($Url -match "moneycontrol\.com/news/business/(markets|economy)/") { return "Finance" }
+
+    $BestSection = $DefaultSection
+    $BestScore = 0.0
+    $SectionKeys = @("Marketing", "Distribution_Sales", "Product", "Finance", "Technology", "Strategy_Ops")
+
+    foreach ($SecKey in $SectionKeys) {
+        $Pattern = $Config.classification_rules.$SecKey
+        if (-not $Pattern) { continue }
+        $TitleHits = ([regex]::Matches($Title, $Pattern)).Count
+        $BodyHits = ([regex]::Matches($Body, $Pattern)).Count
+        $Score = ($TitleHits * 2.5) + $BodyHits
+        # Slight bonus to default_section on ties so beat focus stays accurate
+        if ($SecKey -eq $DefaultSection -and $Score -gt 0) {
+            $Score += 0.5
+        }
+        if ($Score -gt $BestScore) {
+            $BestScore = $Score
+            $BestSection = $SecKey
+        }
+    }
+
+    return $BestSection
+}
+
+# Helper: Compute standardized signal tags
+function Get-SignalTags([string]$Text, [string[]]$ExtraTags = @()) {
+    $Tags = New-Object System.Collections.Generic.List[string]
+    foreach ($et in $ExtraTags) {
+        if ($et) { $Tags.Add($et) }
+    }
+    foreach ($Prop in $Config.signals.PSObject.Properties) {
+        if ($Text -match $Prop.Value) {
+            $Tags.Add("[$($Prop.Name)]")
+        }
+    }
+    return @($Tags | Select-Object -Unique)
+}
 
 $CollectedItems = New-Object System.Collections.Generic.List[PSObject]
+$ExcludedCount = 0
+$FeedStats = New-Object System.Collections.Generic.List[PSObject]
 
-# -----------------------------------------------------------
-# PART A: Moneycontrol Live News Sitemap & Optional Pro Authenticated Fetch
-# -----------------------------------------------------------
-$McsitemapUrls = @(
-    "https://www.moneycontrol.com/news/news-sitemap.xml",
-    "https://m.moneycontrol.com/news/news-sitemap.xml"
-)
-
-$McHeaders = @{ "User-Agent" = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Antigravity-BusinessAnalyst/3.0" }
+$McHeaders = @{}
 if ($env:MC_PRO_COOKIE) {
     $McHeaders["Cookie"] = $env:MC_PRO_COOKIE
     Write-Host "Authenticated Moneycontrol Pro session cookie detected (`$env:MC_PRO_COOKIE)." -ForegroundColor Green
 }
 
-foreach ($SitemapUrl in $McsitemapUrls) {
-    Write-Host "Fetching [Moneycontrol Live Sitemap] - $SitemapUrl..." -ForegroundColor Magenta
-    try {
-        [xml]$McXml = Invoke-RestMethod -Uri $SitemapUrl -TimeoutSec 15 -Headers $McHeaders
-        if ($McXml.urlset.url) {
-            foreach ($Node in ($McXml.urlset.url | Select-Object -First 60)) {
-                $Loc = Get-NodeValue $Node.loc
-                $NewsNode = $Node.news
-                $Title = Get-NodeValue $NewsNode.title
-                $PubDateRaw = if ($NewsNode.publication_date) { Get-NodeValue $NewsNode.publication_date } else { $null }
-                $Keywords = Get-NodeValue $NewsNode.keywords
+foreach ($Feed in $Config.feeds) {
+    if (-not $Feed.enabled) { continue }
 
-                if ($Loc -notmatch "/news/(business|economy|companies|markets|technology|trends)/" -and $Loc -notmatch "pro-top-stories") {
+    $MaxItems = if ($Feed.max_items) { [int]$Feed.max_items } else { 15 }
+    Write-Host "Fetching [$($Feed.region) | $($Feed.credibility_tier) | $($Feed.default_section)] - $($Feed.name)..." -ForegroundColor Cyan
+
+    $FeedAdded = 0
+    $FeedExcluded = 0
+
+    try {
+        if ($Feed.type -eq "google_news_rss") {
+            # Polite delay to avoid Google News RSS 429 rate limits
+            Start-Sleep -Milliseconds 2200
+        }
+
+        if ($Feed.type -eq "sitemap") {
+            $SitemapUrls = @($Feed.url)
+            if ($Feed.fallback_url) { $SitemapUrls += $Feed.fallback_url }
+
+            foreach ($SUrl in $SitemapUrls) {
+                try {
+                    $McXml = Fetch-XmlDocument -Uri $SUrl -CustomHeaders $McHeaders
+                    $UrlNodes = $McXml.SelectNodes("//*[local-name()='url']")
+                    if ($UrlNodes -and $UrlNodes.Count -gt 0) {
+                        $Processed = 0
+                        foreach ($Node in $UrlNodes) {
+                            if ($Processed -ge $MaxItems) { break }
+                            $Loc = Get-NodeValue ($Node.SelectSingleNode("*[local-name()='loc']"))
+                            $NewsNode = $Node.SelectSingleNode("*[local-name()='news']")
+                            if (-not $NewsNode) { continue }
+
+                            $Title = Clean-HtmlText (Get-NodeValue ($NewsNode.SelectSingleNode("*[local-name()='title']")))
+                            $PubDateRaw = Get-NodeValue ($NewsNode.SelectSingleNode("*[local-name()='publication_date']"))
+                            $Keywords = Clean-HtmlText (Get-NodeValue ($NewsNode.SelectSingleNode("*[local-name()='keywords']")))
+
+                            if ($Loc -notmatch "/(news/(business|economy|companies|markets|technology)|artificial-intelligence)/" -and $Loc -notmatch "pro-top-stories") {
+                                $FeedExcluded++
+                                $ExcludedCount++
+                                continue
+                            }
+
+                            $Processed++
+                            $PubDateUtc = Parse-DateUtc $PubDateRaw
+                            if ($PubDateUtc -lt $CutoffTime -or -not $Title) { continue }
+
+                            $Summary = if ($Keywords) { "Keywords: $Keywords" } else { "Moneycontrol Verified Dispatch" }
+                            if (Test-IsExcluded -Url $Loc -Title $Title -Summary $Summary) {
+                                $FeedExcluded++
+                                $ExcludedCount++
+                                continue
+                            }
+
+                            $Combined = "$Title $Keywords $Loc"
+                            $Section = Resolve-Section -Title $Title -Body "$Keywords $Loc" -Url $Loc -DefaultSection $Feed.default_section -AllowReclass ([bool]$Feed.allow_reclassification)
+
+                            $Extra = @("[MONEYCONTROL]")
+                            if ($Loc -match "(?i)(pro-top-stories|moneycontrol-pro|/pro/)" -or $Keywords -match "(?i)\b(mc pro|moneycontrol pro)\b") {
+                                $Extra += "[MC-PRO]"
+                            }
+                            $Tags = Get-SignalTags -Text $Combined -ExtraTags $Extra
+
+                            $CollectedItems.Add([PSCustomObject]@{
+                                Category         = $Section
+                                Region           = $Feed.region
+                                CredibilityTier  = $Feed.credibility_tier
+                                Paywalled        = [bool]$Feed.paywalled
+                                DiscoveryChannel = "sitemap"
+                                Source           = $Feed.name
+                                SignalCount      = $Tags.Count
+                                SignalTag        = ($Tags -join " ")
+                                Title            = $Title
+                                Url              = $Loc.Trim()
+                                PublishedAt      = $PubDateUtc.ToString("yyyy-MM-dd HH:mm 'UTC'")
+                                Summary          = $Summary
+                            })
+                            $FeedAdded++
+                        }
+                        break
+                    }
+                } catch {
+                    Write-Warning "Sitemap attempt ($SUrl) skipped: $($_.Exception.Message)"
+                }
+            }
+        } else {
+            $ActiveUrl = $Feed.url
+            $UsedFallback = $false
+            try {
+                $XmlDoc = Fetch-XmlDocument -Uri $ActiveUrl
+            } catch {
+                if ($Feed.fallback_url) {
+                    $ActiveUrl = $Feed.fallback_url
+                    $UsedFallback = $true
+                    if ($ActiveUrl -match "news\.google\.com") { Start-Sleep -Milliseconds 350 }
+                    $XmlDoc = Fetch-XmlDocument -Uri $ActiveUrl
+                } else {
+                    throw
+                }
+            }
+            $Entries = $XmlDoc.SelectNodes("//*[local-name()='item']")
+            if (-not $Entries -or $Entries.Count -eq 0) {
+                $Entries = $XmlDoc.SelectNodes("//*[local-name()='entry']")
+            }
+
+            $IsGNews = ($Feed.type -eq "google_news_rss") -or ($ActiveUrl -match "news\.google\.com")
+            $Counter = 0
+            foreach ($Item in $Entries) {
+                if ($Counter -ge $MaxItems) { break }
+                $Counter++
+
+                $RawTitle = Get-NodeValue ($Item.SelectSingleNode("*[local-name()='title']"))
+                $Title = Clean-HtmlText $RawTitle
+                if (-not $Title) { continue }
+
+                # Link extraction (RSS <link> vs Atom <link href="">)
+                $LinkNode = $Item.SelectSingleNode("*[local-name()='link']")
+                $Link = ""
+                if ($LinkNode) {
+                    if ($LinkNode.Attributes["href"]) {
+                        $Link = $LinkNode.Attributes["href"].Value
+                    } else {
+                        $Link = Get-NodeValue $LinkNode
+                    }
+                }
+                if ($Link -and $Link.StartsWith("/")) {
+                    $UriObj = [System.Uri]$ActiveUrl
+                    $Link = "$($UriObj.Scheme)://$($UriObj.Host)$Link"
+                }
+
+                # Google News RSS: extract publisher cleanly and strip duplicate suffix
+                $EffectiveSource = $Feed.name
+                $ItemPaywalled = [bool]$Feed.paywalled
+                if ($IsGNews) {
+                    $GSourceNode = $Item.SelectSingleNode("*[local-name()='source']")
+                    if ($GSourceNode) {
+                        $GPublisher = Clean-HtmlText (Get-NodeValue $GSourceNode)
+                        if ($GPublisher) {
+                            if ($Feed.use_publisher_as_source) {
+                                $EffectiveSource = $GPublisher
+                            }
+                            if ($GPublisher -match "(?i)(Bloomberg|Nikkei|Financial Times|WSJ|Wall Street Journal)") {
+                                $ItemPaywalled = $true
+                            }
+                            $EscPub = [regex]::Escape($GPublisher)
+                            $Title = ($Title -replace "\s+-\s+$EscPub$", "").Trim()
+                        }
+                    }
+                }
+
+                # Published date
+                $DateNode = $Item.SelectSingleNode("*[local-name()='pubDate']")
+                if (-not $DateNode) { $DateNode = $Item.SelectSingleNode("*[local-name()='published']") }
+                if (-not $DateNode) { $DateNode = $Item.SelectSingleNode("*[local-name()='updated']") }
+                $PubDateUtc = Parse-DateUtc $DateNode
+
+                if ($PubDateUtc -lt $CutoffTime) { continue }
+
+                # Description / Summary
+                $DescNode = $Item.SelectSingleNode("*[local-name()='description']")
+                if (-not $DescNode) { $DescNode = $Item.SelectSingleNode("*[local-name()='summary']") }
+                if (-not $DescNode) { $DescNode = $Item.SelectSingleNode("*[local-name()='content']") }
+                $CleanDesc = Clean-HtmlText (Get-NodeValue $DescNode)
+                if ($CleanDesc.Length -gt 450) {
+                    $CleanDesc = $CleanDesc.Substring(0, 447) + "..."
+                }
+
+                if (Test-IsExcluded -Url $Link -Title $Title -Summary $CleanDesc) {
+                    $FeedExcluded++
+                    $ExcludedCount++
                     continue
                 }
 
-                $PubDateUtc = Parse-DateUtc $PubDateRaw
-
-                if ($PubDateUtc -ge $CutoffTime -and $Title) {
-                    $Combined = "$Title $Keywords $Loc"
-                    $AssignedCat = "Finance_MA"
-                    if ($Combined -match $GtmRegex -and $Combined -notmatch $MaRegex) {
-                        $AssignedCat = "Marketing_GTM"
-                    } elseif ($Loc -match "/technology/" -or $Combined -match "(?i)\b(ai|saas|cloud|semiconductor|cyber|chip)\b") {
-                        $AssignedCat = "Tech"
-                    } elseif ($Loc -match "/companies/" -and $Combined -notmatch $CapTrendRegex -and $Combined -notmatch $MaRegex) {
-                        $AssignedCat = "Business"
-                    }
-
-                    $Tags = @("[MONEYCONTROL]")
-                    if ($Loc -match "pro" -or $Keywords -match "(?i)\bpro\b") { $Tags += "[MC-PRO]" }
-                    if ($Combined -match $GtmRegex) { $Tags += "[GTM / CHANNEL SIGNAL]" }
-                    if ($Combined -match $MaRegex) { $Tags += "[M&A / DEAL SIGNAL]" }
-                    if ($Combined -match $CapTrendRegex) { $Tags += "[CAPITAL / TREASURY TREND]" }
-
-                    $CollectedItems.Add([PSCustomObject]@{
-                        Category = $AssignedCat
-                        Source = "Moneycontrol"
-                        SignalCount = $Tags.Count
-                        SignalTag = ($Tags -join " ")
-                        Title = $Title.Trim()
-                        Url = $Loc.Trim()
-                        PublishedAt = $PubDateUtc.ToString("yyyy-MM-dd HH:mm 'UTC'")
-                        Summary = if ($Keywords) { "Keywords: $Keywords" } else { "Moneycontrol Verified Dispatch" }
-                    })
-                }
-            }
-            break
-        }
-    } catch {
-        Write-Warning "Moneycontrol sitemap attempt ($SitemapUrl) skipped: $($_.Exception.Message)"
-    }
-}
-
-# -----------------------------------------------------------
-# PART B: Standard Tier-1 RSS/Atom Feeds Across All 4 Verticals
-# -----------------------------------------------------------
-$FeedCatalog = @(
-    # 1. Marketing, Pricing, Channel Economics & GTM
-    @{ Category = "Marketing_GTM"; Source = "ET Retail (India Channel & D2C)"; Url = "https://retail.economictimes.indiatimes.com/rss/topstories" },
-    @{ Category = "Marketing_GTM"; Source = "ET Brand Equity"; Url = "https://brandequity.economictimes.indiatimes.com/rss/topstories" },
-    @{ Category = "Marketing_GTM"; Source = "Modern Retail (GTM & Commerce)"; Url = "https://www.modernretail.co/feed/" },
-    @{ Category = "Marketing_GTM"; Source = "Harvard Business Review"; Url = "http://feeds.harvardbusiness.org/harvardbusiness" },
-    @{ Category = "Marketing_GTM"; Source = "Marketing Week"; Url = "https://www.marketingweek.com/feed/" },
-    @{ Category = "Marketing_GTM"; Source = "Adweek"; Url = "https://www.adweek.com/feed/" },
-
-    # 2. Finance, M&A, Capital Markets & Macro/Micro Policy
-    @{ Category = "Finance_MA"; Source = "Mint Economy & Policy"; Url = "https://www.livemint.com/rss/economy" },
-    @{ Category = "Finance_MA"; Source = "Mint Markets & Capital"; Url = "https://www.livemint.com/rss/markets" },
-    @{ Category = "Finance_MA"; Source = "Mint Companies & M&A Deals"; Url = "https://www.livemint.com/rss/companies" },
-    @{ Category = "Finance_MA"; Source = "Mint Industry & Capex"; Url = "https://www.livemint.com/rss/industry" },
-    @{ Category = "Finance_MA"; Source = "CNBC Finance & Deals"; Url = "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664" },
-    @{ Category = "Finance_MA"; Source = "WSJ Business & Finance"; Url = "https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml" },
-
-    # 3. Technology & Implementation
-    @{ Category = "Tech"; Source = "MIT Technology Review"; Url = "https://www.technologyreview.com/feed/" },
-    @{ Category = "Tech"; Source = "TechCrunch"; Url = "https://techcrunch.com/feed/" },
-    @{ Category = "Tech"; Source = "Ars Technica"; Url = "https://feeds.arstechnica.com/arstechnica/index" },
-
-    # 4. Overall Business & Corporate Strategy
-    @{ Category = "Business"; Source = "Economic Times Top Business"; Url = "https://economictimes.indiatimes.com/news/company/corporate-trends/rssfeeds/2143429.cms" },
-    @{ Category = "Business"; Source = "Mint Money & Corporate"; Url = "https://www.livemint.com/rss/money" }
-)
-
-foreach ($Feed in $FeedCatalog) {
-    Write-Host "Fetching [$($Feed.Category)] - $($Feed.Source)..." -ForegroundColor Cyan
-    try {
-        $Response = Invoke-RestMethod -Uri $Feed.Url -TimeoutSec 15 -Headers @{ "User-Agent" = "Mozilla/5.0 Antigravity-BusinessAnalyst/3.0" }
-        
-        # Robust unwrapping of PowerShell-unpacked arrays or XML/Atom objects
-        $Entries = if ($Response -is [System.Array] -or $Response -is [System.Collections.IList]) {
-            $Response
-        } elseif ($Response.rss.channel.item) {
-            $Response.rss.channel.item
-        } elseif ($Response.feed.entry) {
-            $Response.feed.entry
-        } elseif ($Response.channel.item) {
-            $Response.channel.item
-        } else {
-            @($Response)
-        }
-
-        foreach ($Item in ($Entries | Select-Object -First 25)) {
-            $Title = Get-NodeValue $Item.title
-            if (-not $Title) { continue }
-
-            $RawLink = if ($Item.link.href) { $Item.link.href } elseif ($Item.link) { $Item.link } else { "" }
-            $Link = Get-NodeValue $RawLink
-            # Resolve relative URLs (e.g., HBR)
-            if ($Link.StartsWith("/")) {
-                $UriObj = [System.Uri]$Feed.Url
-                $Link = "$($UriObj.Scheme)://$($UriObj.Host)$Link"
-            }
-
-            $RawDate = if ($Item.pubDate) { $Item.pubDate } elseif ($Item.published) { $Item.published } elseif ($Item.updated) { $Item.updated } else { $null }
-            $PubDateUtc = Parse-DateUtc $RawDate
-
-            $Desc = if ($Item.description) { Get-NodeValue $Item.description } elseif ($Item.summary) { Get-NodeValue $Item.summary } else { "" }
-            $CleanDesc = ($Desc -replace '<[^>]+>', '' -replace '&[a-zA-Z0-9#]+;', ' ' -replace '\s+', ' ').Trim()
-
-            if ($PubDateUtc -ge $CutoffTime -and $Title) {
                 $CombinedText = "$Title $CleanDesc"
-                $Tags = @()
-                if ($CombinedText -match $GtmRegex) { $Tags += "[GTM / CHANNEL SIGNAL]" }
-                if ($CombinedText -match $MaRegex) { $Tags += "[M&A / DEAL SIGNAL]" }
-                if ($CombinedText -match $CapTrendRegex) { $Tags += "[CAPITAL / TREASURY TREND]" }
+                $Section = Resolve-Section -Title $Title -Body $CleanDesc -Url $Link -DefaultSection $Feed.default_section -AllowReclass ([bool]$Feed.allow_reclassification)
+                $Extra = @()
+                if ($Feed.credibility_tier -eq "Tier1_Official") { $Extra += "[OFFICIAL]" }
+                if ($ItemPaywalled) { $Extra += "[PAYWALLED]" }
+                $Tags = Get-SignalTags -Text $CombinedText -ExtraTags $Extra
 
                 $CollectedItems.Add([PSCustomObject]@{
-                    Category = $Feed.Category
-                    Source = $Feed.Source
-                    SignalCount = $Tags.Count
-                    SignalTag = ($Tags -join " ")
-                    Title = $Title.Trim()
-                    Url = $Link.Trim()
-                    PublishedAt = $PubDateUtc.ToString("yyyy-MM-dd HH:mm 'UTC'")
-                    Summary = if ($CleanDesc.Length -gt 400) { $CleanDesc.Substring(0, 400) + "..." } else { $CleanDesc }
+                    Category         = $Section
+                    Region           = $Feed.region
+                    CredibilityTier  = $Feed.credibility_tier
+                    Paywalled        = $ItemPaywalled
+                    DiscoveryChannel = if ($UsedFallback) { "google_news_rss_fallback" } else { $Feed.type }
+                    Source           = $EffectiveSource
+                    SignalCount      = $Tags.Count
+                    SignalTag        = ($Tags -join " ")
+                    Title            = $Title
+                    Url              = $Link.Trim()
+                    PublishedAt      = $PubDateUtc.ToString("yyyy-MM-dd HH:mm 'UTC'")
+                    Summary          = $CleanDesc
                 })
+                $FeedAdded++
             }
         }
     } catch {
-        Write-Warning "Skipped $($Feed.Source): $($_.Exception.Message)"
+        Write-Warning "Skipped $($Feed.name): $($_.Exception.Message)"
     }
+
+    $FeedStats.Add([PSCustomObject]@{
+        Source   = $Feed.name
+        Region   = $Feed.region
+        Section  = $Feed.default_section
+        Added    = $FeedAdded
+        Excluded = $FeedExcluded
+    })
 }
 
-$UniqueItems = $CollectedItems | Sort-Object Title -Unique
-$UniqueItems | ConvertTo-Json -Depth 4 | Set-Content -Path $JsonOut -Encoding UTF8
+# Deduplicate by normalized title and exact URL
+$SeenUrls = New-Object System.Collections.Generic.HashSet[string]
+$SeenTitles = New-Object System.Collections.Generic.HashSet[string]
+$UniqueItems = New-Object System.Collections.Generic.List[PSObject]
+
+foreach ($Item in $CollectedItems) {
+    $NormTitle = ($Item.Title.ToLower() -replace '[^a-z0-9]', '')
+    $UrlKey = $Item.Url.ToLower().Trim()
+    if ($UrlKey -and $SeenUrls.Contains($UrlKey)) { continue }
+    if ($NormTitle -and $SeenTitles.Contains($NormTitle)) { continue }
+    if ($UrlKey) { [void]$SeenUrls.Add($UrlKey) }
+    if ($NormTitle) { [void]$SeenTitles.Add($NormTitle) }
+    $UniqueItems.Add($Item)
+}
+
+$UniqueArray = $UniqueItems.ToArray()
+$UniqueArray | ConvertTo-Json -Depth 4 | Set-Content -Path $JsonOut -Encoding UTF8
+
+# Telemetry summary
+$TotalCount = $UniqueArray.Count
+$IndiaCount = @($UniqueArray | Where-Object { $_.Region -eq "India" }).Count
+$GlobalCount = @($UniqueArray | Where-Object { $_.Region -eq "Global" }).Count
+$IndiaPct = if ($TotalCount -gt 0) { [math]::Round(($IndiaCount / $TotalCount) * 100, 1) } else { 0 }
+$GlobalPct = if ($TotalCount -gt 0) { [math]::Round(($GlobalCount / $TotalCount) * 100, 1) } else { 0 }
 
 $MdLines = @(
-    "# Verified Daily Business, GTM, M&A & Moneycontrol Pro Feed Input ($DateStamp)",
+    "# Verified Daily Business Intelligence Feed Input ($DateStamp)",
     "Generated UTC: $((Get-Date).ToUniversalTime().ToString('yyyy-MM-dd HH:mm'))",
+    "Total Retained: $TotalCount | Excluded Noise/Sponsored: $ExcludedCount | Region Mix: India $IndiaCount ($IndiaPct%) / Global $GlobalCount ($GlobalPct%)",
     ""
 )
 
-foreach ($Cat in @("Marketing_GTM", "Finance_MA", "Tech", "Business")) {
-    $MdLines += "## $Cat"
+foreach ($Sec in $Config.sections) {
+    $CatKey = $Sec.key
+    $CatItems = @($UniqueArray | Where-Object { $_.Category -eq $CatKey } | Sort-Object -Property @{Expression = "Region"; Descending = $true}, @{Expression = "SignalCount"; Descending = $true})
+    $MdLines += "## $($Sec.label) ($CatKey) — $($CatItems.Count) items"
     $MdLines += ""
-    $CatItems = $UniqueItems | Where-Object { $_.Category -eq $Cat } | Sort-Object -Property SignalCount -Descending
     foreach ($Entry in $CatItems) {
         $TagPrefix = if ($Entry.SignalTag) { "$($Entry.SignalTag) " } else { "" }
-        $MdLines += "- **$TagPrefix[$($Entry.Source)] $($Entry.Title)** ($($Entry.PublishedAt))"
+        $MdLines += "- **[$($Entry.Region) | $($Entry.CredibilityTier)] $TagPrefix[$($Entry.Source)] $($Entry.Title)** ($($Entry.PublishedAt))"
         $MdLines += "  - Link: $($Entry.Url)"
         if ($Entry.Summary) {
             $MdLines += "  - Snippet: $($Entry.Summary)"
@@ -267,15 +459,24 @@ foreach ($Cat in @("Marketing_GTM", "Finance_MA", "Tech", "Business")) {
 }
 
 $MdLines -join "`r`n" | Set-Content -Path $MdOut -Encoding UTF8
-Write-Host "Successfully saved $($UniqueItems.Count) vetted items across all categories to $MdOut" -ForegroundColor Green
 
-# -----------------------------------------------------------
-# PART C: Auto-Sync to Google Sheets Database
-# -----------------------------------------------------------
-if ($GoogleSheetWebhookUrl -and $UniqueItems.Count -gt 0) {
-    Write-Host "Syncing $($UniqueItems.Count) items to Google Sheets ($GoogleSheetWebhookUrl)..." -ForegroundColor Cyan
+Write-Host "`n=======================================================" -ForegroundColor Green
+Write-Host "  INGESTION TELEMETRY SUMMARY" -ForegroundColor Green
+Write-Host "  Retained: $TotalCount items | Excluded Noise: $ExcludedCount items" -ForegroundColor Green
+Write-Host "  Region Mix: India $IndiaCount ($IndiaPct%) | Global $GlobalCount ($GlobalPct%)" -ForegroundColor Green
+foreach ($Sec in $Config.sections) {
+    $Count = @($UniqueArray | Where-Object { $_.Category -eq $Sec.key }).Count
+    Write-Host ("  - {0,-22}: {1}" -f $Sec.key, $Count) -ForegroundColor Cyan
+}
+Write-Host "  Saved JSON: $JsonOut" -ForegroundColor Green
+Write-Host "  Saved MD:   $MdOut" -ForegroundColor Green
+Write-Host "=======================================================" -ForegroundColor Green
+
+# Optional Auto-Sync to Google Sheets Database
+if (-not $SkipSheets -and $GoogleSheetWebhookUrl -and $TotalCount -gt 0) {
+    Write-Host "Syncing $TotalCount items to Google Sheets ($GoogleSheetWebhookUrl)..." -ForegroundColor Cyan
     try {
-        $SheetPayload = $UniqueItems | ForEach-Object {
+        $SheetPayload = $UniqueArray | ForEach-Object {
             @{
                 date = (Get-Date).ToString("yyyy-MM-dd")
                 vertical = $_.Category
@@ -298,4 +499,3 @@ if ($GoogleSheetWebhookUrl -and $UniqueItems.Count -gt 0) {
         Write-Warning "Google Sheets sync skipped or encountered an error: $($_.Exception.Message)"
     }
 }
-
