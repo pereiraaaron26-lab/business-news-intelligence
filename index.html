@@ -3,10 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      var savedScheme = localStorage.getItem('color-scheme') || localStorage.getItem('theme');
+      if (savedScheme === 'light' || savedScheme === 'dark') {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+        document.documentElement.setAttribute('data-theme', savedScheme);
+        if (savedScheme === 'dark') document.documentElement.classList.add('dark');
+      }
+    } catch (e) {}
+  </script>
   <title>Business News Archive — 5-Dimensional Strategic Lens</title>
   <meta name="description" content="A daily business-news briefing for founders, executives, and allocators. In-depth context narratives paired with 5-dimensional strategic breakdowns across Marketing, Finance, Technology, and Strategy.">
   <link rel="canonical" href="https://pereiraaaron26-lab.github.io/business-news-intelligence/">
-  
+
   <!-- Custom Paper & Ink Wabi-Sabi Stylesheet -->
   <link rel="stylesheet" href="styles.css">
 
@@ -15,91 +26,193 @@
 </head>
 <body>
 
+  <a href="#main-content" class="skip-link visually-hidden">Skip to briefing stories</a>
+
   <div class="shell">
-    
+
     <!-- Top Navigation -->
-    <nav class="topnav" aria-label="Primary">
-      <a href="./" class="topnav__brand">Daily Business Intelligence</a>
-      
-      <div class="topnav__actions">
-        <button class="themetoggle" id="themetoggle" type="button" aria-label="Switch theme" title="Toggle dark/light theme">
-          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-          <svg class="i-sun" style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
-          </svg>
-        </button>
-      </div>
-    </nav>
+    <header class="site-header">
+      <nav class="topnav" aria-label="Primary">
+        <a href="./" class="topnav__brand">Daily Business Intelligence</a>
+
+        <div class="topnav__actions">
+          <div class="archive-picker">
+            <label for="archive-select" class="visually-hidden">Briefing edition date</label>
+            <select id="archive-select" class="archive-select" aria-label="Briefing edition date">
+              <option value="latest">Latest Edition</option>
+            </select>
+          </div>
+
+          <button class="themetoggle" id="themetoggle" type="button" aria-label="Switch color theme">
+            <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </header>
 
     <!-- Hero Section -->
-    <section class="hero">
-      <span class="hanko">Daily Digest</span>
-      <h1>Business <span class="hl--ochre">News Archive</span></h1>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__badges">
+        <span class="hanko" id="hero-edition-badge">Daily Digest</span>
+        <span class="hero__verified" id="hero-verified" hidden></span>
+      </div>
+      <h1 id="hero-title">Business <span class="hl--ochre">News Archive</span></h1>
       <p>
         A daily business-news briefing for founders, executives, and allocators. Every card carries the
         verified reporting — and the 5-dimensional strategic angle an operator needs to understand.
       </p>
       <p class="hero__meta" id="hero-meta">
-        5 stories · November 8, 2026
+        Loading briefing edition…
       </p>
     </section>
 
-    <!-- Controls: Filter Chips & Search -->
-    <div class="controls" role="region" aria-label="Filter and search">
+    <!-- Executive Synthesis & Macro Themes -->
+    <section class="synthesis" id="synthesis-section" aria-labelledby="synthesis-heading" hidden>
+      <div class="synthesis__head">
+        <div class="synthesis__title-wrap">
+          <h2 id="synthesis-heading" class="synthesis__title">Executive Synthesis</h2>
+          <span class="synthesis__sub" id="synthesis-sub">Macro Cross-Currents</span>
+        </div>
+        <button type="button" class="synthesis__toggle" id="synthesis-toggle" aria-expanded="true" aria-controls="synthesis-grid">
+          Hide themes
+        </button>
+      </div>
+      <div class="synthesis__grid" id="synthesis-grid">
+        <!-- Macro theme cards injected by app.js -->
+      </div>
+    </section>
+
+    <!-- Controls: Filter Chips, Region/Signal Filters & Search -->
+    <section class="controls" aria-label="Filter and search stories">
       <div class="chips" id="chips-container" role="group" aria-label="Filter by category">
-        <button class="chip is-on" data-cat="all" aria-pressed="true">
+        <button type="button" class="chip is-on" data-cat="all" aria-pressed="true">
           All <span class="chip__n" id="chip-count-all">0</span>
         </button>
-        <button class="chip" data-cat="Marketing" aria-pressed="false" style="--accent:var(--indigo);--tint:var(--wash-indigo)">
-          <span class="chip__dot"></span>
+        <button type="button" class="chip" data-cat="Marketing" aria-pressed="false" style="--accent:var(--indigo);--tint:var(--wash-indigo)">
+          <span class="chip__dot" aria-hidden="true"></span>
           Marketing <span class="chip__n" id="chip-count-marketing">0</span>
         </button>
-        <button class="chip" data-cat="Distribution_Sales" aria-pressed="false" style="--accent:var(--hanko);--tint:var(--wash-hanko)">
-          <span class="chip__dot"></span>
+        <button type="button" class="chip" data-cat="Distribution_Sales" aria-pressed="false" style="--accent:var(--hanko);--tint:var(--wash-hanko)">
+          <span class="chip__dot" aria-hidden="true"></span>
           Distribution &amp; Sales <span class="chip__n" id="chip-count-distribution">0</span>
         </button>
-        <button class="chip" data-cat="Product" aria-pressed="false" style="--accent:var(--plum);--tint:var(--wash-plum)">
-          <span class="chip__dot"></span>
+        <button type="button" class="chip" data-cat="Product" aria-pressed="false" style="--accent:var(--plum);--tint:var(--wash-plum)">
+          <span class="chip__dot" aria-hidden="true"></span>
           Product <span class="chip__n" id="chip-count-product">0</span>
         </button>
-        <button class="chip" data-cat="Finance" aria-pressed="false" style="--accent:var(--moss);--tint:var(--wash-moss)">
-          <span class="chip__dot"></span>
+        <button type="button" class="chip" data-cat="Finance" aria-pressed="false" style="--accent:var(--moss);--tint:var(--wash-moss)">
+          <span class="chip__dot" aria-hidden="true"></span>
           Finance <span class="chip__n" id="chip-count-finance">0</span>
         </button>
-        <button class="chip" data-cat="Technology" aria-pressed="false" style="--accent:var(--mizu);--tint:var(--wash-mizu)">
-          <span class="chip__dot"></span>
+        <button type="button" class="chip" data-cat="Technology" aria-pressed="false" style="--accent:var(--mizu);--tint:var(--wash-mizu)">
+          <span class="chip__dot" aria-hidden="true"></span>
           Technology <span class="chip__n" id="chip-count-tech">0</span>
         </button>
-        <button class="chip" data-cat="Strategy_Ops" aria-pressed="false" style="--accent:var(--ochre);--tint:var(--wash-ochre)">
-          <span class="chip__dot"></span>
+        <button type="button" class="chip" data-cat="Strategy_Ops" aria-pressed="false" style="--accent:var(--ochre);--tint:var(--wash-ochre)">
+          <span class="chip__dot" aria-hidden="true"></span>
           Strategy &amp; Ops <span class="chip__n" id="chip-count-strategy">0</span>
         </button>
       </div>
 
-      <div class="search-wrapper">
-        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-          <circle cx="11" cy="11" r="7"></circle>
-          <path d="M20 20l-3.5-3.5"></path>
-        </svg>
-        <input type="search" id="search-input" class="search-input" placeholder="Search headlines, mechanisms, takeaways…" autocomplete="off">
+      <div class="controls__sub">
+        <div class="search-wrapper">
+          <label for="search-input" class="visually-hidden">Search headlines, mechanisms, takeaways, or narratives</label>
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+          <input type="search" id="search-input" class="search-input" placeholder="Search headlines, mechanisms, sources…" autocomplete="off">
+        </div>
+
+        <div class="controls__filters">
+          <div class="region-chips" id="region-chips" role="group" aria-label="Filter by region" hidden>
+            <button type="button" class="pill is-on" data-region="all" aria-pressed="true">All Regions</button>
+            <button type="button" class="pill" data-region="India" aria-pressed="false">India <span class="chip__n" id="region-count-india">0</span></button>
+            <button type="button" class="pill" data-region="Global" aria-pressed="false">Global <span class="chip__n" id="region-count-global">0</span></button>
+          </div>
+
+          <div class="signal-filter" id="signal-filter-wrap">
+            <label for="signal-select" class="visually-hidden">Filter by strategic signal</label>
+            <select id="signal-select" class="signal-select" aria-label="Filter by strategic signal">
+              <option value="all">All Signals</option>
+            </select>
+          </div>
+        </div>
       </div>
-    </div>
+
+      <p class="results-status" id="results-status" aria-live="polite"></p>
+    </section>
 
     <!-- Cards Grid Container -->
-    <main class="cards-grid" id="cards-container">
+    <main class="cards-grid" id="main-content" tabindex="-1">
       <!-- Article cards injected by app.js -->
     </main>
 
     <!-- Clean Minimal Footer -->
     <footer class="footer">
       <div>Daily Business Intelligence Archive · 5-Dimensional Strategic Synthesis</div>
-      <div>Updated Daily</div>
+      <div id="footer-edition">Updated Daily</div>
     </footer>
 
   </div>
+
+  <!-- Slide-Out Full-Narrative Reader (Native Modal Dialog) -->
+  <dialog id="reader-dialog" class="reader" closedby="any" aria-labelledby="reader-title">
+    <div class="reader__surface">
+      <header class="reader__header">
+        <div class="reader__header-meta">
+          <span class="card__tag" id="reader-tag"></span>
+          <span class="reader__meta-line" id="reader-meta-line"></span>
+        </div>
+        <button type="button" class="reader__close" id="reader-close" autofocus aria-label="Close full analysis">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </header>
+
+      <div class="reader__body" id="reader-body">
+        <h1 class="reader__title" id="reader-title"></h1>
+
+        <div class="reader__source-bar">
+          <div class="reader__source-info" id="reader-source-info"></div>
+          <div class="reader__signals" id="reader-signals"></div>
+        </div>
+
+        <section class="reader__section" aria-labelledby="reader-phase-a-heading">
+          <h2 class="reader__kicker" id="reader-phase-a-heading">Phase A · Comprehensive News Context</h2>
+          <div class="reader__narrative" id="reader-narrative"></div>
+        </section>
+
+        <section class="reader__section" aria-labelledby="reader-phase-b-heading">
+          <h2 class="reader__kicker" id="reader-phase-b-heading">Phase B · 5-Dimensional Strategic Lens</h2>
+          <dl class="reader__lens" id="reader-lens"></dl>
+        </section>
+      </div>
+
+      <footer class="reader__footer">
+        <div class="reader__nav">
+          <button type="button" class="reader__btn" id="reader-prev">Previous</button>
+          <button type="button" class="reader__btn" id="reader-next">Next</button>
+        </div>
+        <div class="reader__actions">
+          <button type="button" class="reader__btn" id="reader-copy-md">Copy Markdown</button>
+          <a class="reader__btn reader__btn--primary" id="reader-ext-link" href="#" target="_blank" rel="noopener noreferrer">
+            <span>Open source</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 17L17 7M17 7H8M17 7v9"></path>
+            </svg>
+          </a>
+        </div>
+      </footer>
+    </div>
+  </dialog>
 
   <!-- Application Logic -->
   <script src="app.js"></script>

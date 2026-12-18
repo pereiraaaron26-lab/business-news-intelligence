@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:20:23.335Z",
+  "generatedAt": "2026-12-18T09:46:17.963Z",
   "schemaVersion": "2.0.0",
   "briefingId": "2026-11-10",
   "briefingDate": "November 10, 2026",
@@ -44,8 +44,7 @@
   "integrations": {
     "googleSheets": {
       "tab": "Feed_Ledger",
-      "status": "Connected",
-      "webhook": "https://script.google.com/macros/s/AKfycbxRhaLJx5LmnMADbuv3yMycpu4IOVw-ydsFAqRqkzOctHs60O0MwKI0kl6-O4HdA3d0QA/exec"
+      "status": "Connected"
     },
     "notion": {
       "databaseId": "412c9631-ecc0-809c-968f-d9e6ebcaac04",
