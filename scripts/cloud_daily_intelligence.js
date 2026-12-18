@@ -37,12 +37,14 @@ const { syncDestinations } = require('./sync_destinations');
 const ROOT_DIR = path.resolve(__dirname, '..');
 const CONFIG_PATH = path.join(ROOT_DIR, 'config', 'sources.json');
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
-const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
+const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash';
+const GEMINI_FALLBACK_MODEL = process.env.GEMINI_FALLBACK_MODEL || 'gemini-3.5-flash-lite';
 const HOURS_LOOKBACK = Number(process.env.HOURS_LOOKBACK || 48);
 const PER_SECTION_SHORTLIST = Number(process.env.PER_SECTION_SHORTLIST || 5);
 const SKIP_EXTRACT = process.argv.includes('--skip-extract');
 const INGEST_ONLY = process.argv.includes('--ingest-only');
 const SKIP_SYNC = process.argv.includes('--skip-sync');
+const REUSE_INPUTS = process.argv.includes('--reuse-inputs');
 
 const today = new Date();
 const dateStamp = today.toISOString().split('T')[0];
@@ -357,11 +359,12 @@ function readIterationRules() {
   return sections.slice(-5).join('\n\n').slice(0, 2000);
 }
 
-function buildGeminiPrompt(articlesPayload, iterationRules) {
-  const candidatePack = articlesPayload.articles.map(a => ({
+function buildCandidatePack(articlesPayload) {
+  return articlesPayload.articles.map(a => ({
     id: a.candidateId,
     section: a.category,
     region: a.region,
+    feedRegion: a.feedRegion || a.region,
     source: a.source,
     credibilityTier: a.credibilityTier,
     date: (a.datePublished || a.publishedAt || dateStamp).slice(0, 10),
@@ -373,8 +376,23 @@ function buildGeminiPrompt(articlesPayload, iterationRules) {
     corroboratingSources: a.corroboratingSources,
     title: a.title,
     summary: a.description,
-    articleBody: a.fullTextAvailable ? a.bodyText.slice(0, 3200) : ''
+    articleBody: a.fullTextAvailable ? a.bodyText.slice(0, 6500) : ''
   }));
+}
+
+const EDITORIAL_STYLE_RUBRIC = `NEWSROOM STYLE & ANTI-SLOP RULES (MANDATORY):
+- **Inverted-Pyramid Lede**: Open Paragraph 1 with a crisp <=35-word lede answering Who, What, When, Where, and quantitative scale.
+- **3-Paragraph Phase A Structure (280-400 words total when fullTextAvailable is true)**:
+  - *Paragraph 1 — Lede & Verified Core Action (~80-110w)*: Named companies, executives, exact deal/metric figures, and dates.
+  - *Paragraph 2 — Baseline & Operational Mechanics (~100-140w)*: Preceding market context, deal/pricing/regulatory mechanics, and timeline strictly from articleBody.
+  - *Paragraph 3 — Commercial Nuance & Competitive Context (~90-140w)*: Competitor/channel reaction, supply-chain or execution constraints, and corroborating details from articleBody or corroboratingSources.
+- **Newsroom Style**: Use active voice, concrete nouns/verbs, numerals for money and percentages, and "said" for attribution (never "stated", "noted", "emphasized", "underscored"). Keep paragraphs tight (3-5 crisp sentences each; never compress Phase A into one short paragraph).
+- **Banned AI-Slop Words & Patterns**: NEVER use "delve", "landscape", "leverage", "leveraging", "robust", "comprehensive", "cutting-edge", "holistic", "synergy", "paradigm", "ecosystem", "transformative", "empower", "significantly", "aggressively", "massive", "game-changer", "It's not about X, it's about Y", "In today's...", "The reality is...", reflexive 3-item lists, or excessive em-dashes.`;
+
+function buildGeminiPrompt(articlesPayload, iterationRules) {
+  const candidatePack = buildCandidatePack(articlesPayload);
+  const indiaAvail = candidatePack.filter(c => c.region === 'India').length;
+  const globalAvail = candidatePack.filter(c => c.region === 'Global').length;
 
   return `You are the Lead Business News Intelligence Analyst writing for students and working professionals.
 Date: ${formattedDate} (${dateStamp})
@@ -382,99 +400,200 @@ Date: ${formattedDate} (${dateStamp})
 Calibration Notes from iteration_log.md:
 ${iterationRules}
 
-STRICT GROUNDING & ANTI-HALLUCINATION RULES (MANDATORY):
-1. **STRICT QUOTA (10 TO 12 STORIES TOTAL)**: Select **at most 10 to 12 genuinely material, non-duplicate stories TOTAL across all 6 sections** (roughly 1–2 stories per section, targeting ~60% India / ~40% Global). Do NOT output more than 12 stories total, and do NOT force weak filler into quiet sections.
-2. **NO INVENTED URLs**: On the source line for EVERY story, output the EXACT double-bracket token \`[[CANDIDATE_ID]]\` alone after the colon, like:
+STRICT GROUNDING, REGION MIX & QUOTA RULES (MANDATORY):
+1. **EXACT STORY QUOTA & 60/40 REGION MIX**:
+   - Select **10 to 12 genuinely material, non-duplicate stories TOTAL across Sections 1-6** (2 stories per section where candidates are strong).
+   - **Region Balance (CRITICAL)**: Target **7 India + 5 Global** stories (out of 12) using each candidate's \`region\` field (available pool: ${indiaAvail} India, ${globalAvail} Global). Include at least 1 \`region: "Global"\` story in at least 4 of the 6 sections. Never default to selecting only \`-01\` and \`-02\` if doing so crowds out Global coverage.
+2. **NO INVENTED URLs**: On the source line for EVERY story, output ONLY the exact double-bracket token \`[[CANDIDATE_ID]]\` after the colon:
    \`* **[Source | Region | Date | URL]**: [[MKT-01]]\`
-   Do NOT write single brackets \`[MKT-01]\` and do NOT write raw \`https://\` URLs. Our pipeline replaces \`[[CANDIDATE_ID]]\` with the verified canonical URL from disk.
-3. **STRICT FACT & NUMBER GROUNDING**:
-   - Every rupee/dollar figure, percentage, executive name, company action, and date MUST come verbatim from the candidate's \`summary\`, \`articleBody\`, or \`corroboratingSources\`.
+   Do NOT write single brackets \`[MKT-01]\` and do NOT write raw \`https://\` URLs. Our pipeline replaces \`[[CANDIDATE_ID]]\` deterministically from disk.
+3. **STRICT FACT & DEPTH GROUNDING**:
+   - Every rupee/dollar figure, percentage, executive name, company action, and date MUST come verbatim from \`summary\`, \`articleBody\`, or \`corroboratingSources\`.
    - Never convert currencies unless the article explicitly states both currencies. Never invent unstated multiples, percentages, or company names.
-   - If \`fullTextAvailable\` is \`true\`, write a rich **300–400 word** Phase A narrative grounded strictly in \`articleBody\`.
-   - If \`fullTextAvailable\` is \`false\` (paywalled or snippet-only), keep Phase A **concise (80–150 words)** using ONLY verified facts from \`summary\` / \`title\`, and explicitly note limited full-text visibility.
+   - If \`fullTextAvailable\` is \`true\` and \`extractedWordCount >= 350\`, write **280–400 words** in Phase A across **3 distinct paragraphs** grounded strictly in \`articleBody\`.
+   - If \`fullTextAvailable\` is \`true\` and \`extractedWordCount < 350\`, write **180–280 words** using all verified facts without padding or guessing.
+   - If \`fullTextAvailable\` is \`false\` (paywalled or snippet-only), keep Phase A concise (**80–150 words**) using ONLY verified facts from \`summary\` / \`title\`, and explicitly note limited full-text visibility.
 4. For \`Tier3_Primary_Vendor\` items (OpenAI, Google AI, Anthropic), frame metrics explicitly as *company-reported claims* unless corroborated.
 
-Required Markdown Structure:
-# Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis
-**Date**: ${formattedDate}
-**Analytical Framework**: Phase A: Grounded News Context + Phase B: 5-Dimensional Strategic Lens
-**Coverage Mix**: 60% India / 40% Global across 6 Functional Sections
+${EDITORIAL_STYLE_RUBRIC}
 
----
+Required Output Scope (Sections 1–6 ONLY — Executive Synthesis is generated in a second pass from your finalized stories):
+Start with one line:
+**Calibration Rules Applied**: <1 concise sentence summarizing which iteration_log.md rules and 60/40 targets were applied>
 
-## Executive Synthesis: The Macro Cross-Currents
-1. **<Theme 1 Title>**: <2 sentence synthesis referencing selected stories>
-2. **<Theme 2 Title>**: <2 sentence synthesis referencing selected stories>
-3. **<Theme 3 Title>**: <2 sentence synthesis referencing selected stories>
-
----
-
+Then output ONLY these 6 sections:
 ## 1. Marketing News
-(campaigns, brand collabs, creator marketing, pricing/PPA, retail media, FMCG/retail consumer demand)
-
 ## 2. Distribution & Sales
-(SCM/logistics, distributor ROIC, kirana vs Modern Trade vs Quick Commerce conflict, omnichannel, B2B GTM)
-
 ## 3. Product News
-(new SKU/product/SaaS launches, category extensions, reformulations, underserved market whitespaces)
-
 ## 4. Finance
-(M&A deals/multiples, PE/VC/private credit, IPOs, RBI/SEBI/Fed/SEC policy, tariffs, structural equity shifts)
-
 ## 5. Technology
-(AI advancements, enterprise architecture, cloud FinOps, semiconductors, cybersecurity, India DPI)
-
 ## 6. Strategy & Business Ops
-(turnarounds, manufacturing/workforce restructurings, CEO/board governance, cross-border capex/ops shifts)
 
 For EVERY story inside its section use this exact heading format:
 ### Story N: <Clear Analytical Headline>
 * **[Source | Region | Date | URL]**: [[CANDIDATE_ID]]
 
 #### Comprehensive News Context & Narrative
-<Strictly grounded narrative matching fullTextAvailable rule above>
+<3 crisp, grounded paragraphs totaling 280-400 words when fullTextAvailable is true and extractedWordCount >= 350>
 
 #### The 5-Dimensional Strategic Analytical Lens
 1. **What Changed (The Delta)**: <Quantitative before/after strictly from source>
 2. **How It Changed (The Mechanism)**: <Pricing, regulatory, supply-chain, or operational driver>
 3. **Strategic Impact**: <Margins, ROIC, channel conflict, competitive moats>
 4. **Core Lesson (What We Can Learn)**: <Transferable strategic principle>
-5. **Cross-Industry Application (Lateral Transfer)**: <2 concise, non-obvious transfers to other sectors>
-
-End with:
-## 7. Calibration & Iteration Check
-Ask for a 1–5 signal rating and next-run adjustments to log in \`workspace/iteration_log.md\`.
+5. **Cross-Industry Application (Lateral Transfer)**:
+   - *<Sector 1>*: <Concise, non-obvious operational transfer>
+   - *<Sector 2>*: <Concise, non-obvious operational transfer>
 
 VERIFIED CANDIDATE PACK:
 ${JSON.stringify(candidatePack, null, 2)}
 `;
 }
 
-async function generateBriefingWithGemini(articlesPayload, iterationRules) {
+function buildRepairPrompt(currentMarkdown, report, articlesPayload, iterationRules) {
+  const candidatePack = buildCandidatePack(articlesPayload);
+  const shallowList = report.stories
+    .filter(s => s.findings.some(f => f.startsWith('[SHALLOW_NARRATIVE]')))
+    .map(s => `- Story ${s.index} (${s.headline}): currently ${s.narrativeWordCount}w -> expand to 280-400w in 3 paragraphs from articleBody.`)
+    .join('\n');
+
+  return `You are revising a draft 6-section business intelligence briefing to fix specific verification and calibration gaps.
+
+Calibration Notes:
+${iterationRules}
+
+ISSUES TO FIX IN THIS REVISION:
+- Current Errors (${report.errorCount}): ${report.errors.join(' | ') || 'None'}
+- Current Warnings (${report.warningCount}): ${report.warnings.join(' | ') || 'None'}
+- Region Mix Currently: India ${report.regionMix.India} (${report.regionMix.IndiaPct}%) / Global ${report.regionMix.Global} (${report.regionMix.GlobalPct}%). Target: 7 India / 5 Global (at least 4 Global stories across Sections 1-6).
+- Average Full-Text Narrative: ${report.depthMetrics.averageFullTextWordCount}w (target: 280-400w across 3 paragraphs).
+${shallowList ? `Shallow Stories:\n${shallowList}` : ''}
+
+RULES:
+1. Keep the exact Markdown structure (\`**Calibration Rules Applied**: ...\`, \`## 1. Marketing News\` .. \`## 6. Strategy & Business Ops\`, \`### Story N:\`, \`* **[Source | Region | Date | URL]**: [[CANDIDATE_ID]]\`).
+2. Whenever replacing or keeping any story, output ONLY \`[[CANDIDATE_ID]]\` after the colon on the source line (NEVER raw URLs).
+3. Expand every full-text Phase A narrative to 280-400 words across 3 clear paragraphs using ONLY verified facts in \`articleBody\`.
+4. Ensure 7 India and 5 Global stories overall by swapping excess India stories for strong \`region: "Global"\` candidates from the pack where needed.
+5. Follow the Newsroom Style & Anti-Slop rules (no banned words like landscape, comprehensive, leverage, robust, ecosystem, massive, aggressively, significantly).
+
+CURRENT DRAFT (Note: URLs must be converted back to [[CANDIDATE_ID]] tokens from the pack):
+${currentMarkdown}
+
+VERIFIED CANDIDATE PACK:
+${JSON.stringify(candidatePack, null, 2)}
+`;
+}
+
+async function callGeminiApi(prompt, options = {}) {
   if (!GEMINI_API_KEY) throw new Error('GEMINI_API_KEY environment variable is missing.');
-  const prompt = buildGeminiPrompt(articlesPayload, iterationRules);
-  console.log(`[Gemini API] Requesting grounded 6-section synthesis from ${GEMINI_MODEL}...`);
+  const modelsToTry = Array.from(new Set([options.model || GEMINI_MODEL, GEMINI_FALLBACK_MODEL].filter(Boolean)));
+  const temperature = options.temperature ?? 0.15;
+  const maxOutputTokens = options.maxOutputTokens ?? 24576;
 
-  const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${GEMINI_API_KEY}`, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      contents: [{ parts: [{ text: prompt }] }],
-      generationConfig: {
-        temperature: 0.15,
-        maxOutputTokens: 12288
+  let lastError = null;
+  for (let i = 0; i < modelsToTry.length; i++) {
+    const model = modelsToTry[i];
+    console.log(`[Gemini API] Requesting ${options.label || 'synthesis'} from ${model} (maxOutputTokens=${maxOutputTokens})...`);
+    const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${GEMINI_API_KEY}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        contents: [{ parts: [{ text: prompt }] }],
+        generationConfig: {
+          temperature,
+          maxOutputTokens
+        }
+      })
+    });
+
+    if (!response.ok) {
+      const errText = await response.text();
+      lastError = new Error(`Gemini API (${model}) failed (${response.status}): ${errText}`);
+      if ((response.status === 404 || response.status === 429 || response.status >= 500) && i + 1 < modelsToTry.length) {
+        console.warn(`[Gemini API] Falling back to ${modelsToTry[i + 1]} after HTTP ${response.status}...`);
+        await sleep(1500);
+        continue;
       }
-    })
-  });
+      throw lastError;
+    }
 
-  if (!response.ok) {
-    const errText = await response.text();
-    throw new Error(`Gemini API failed (${response.status}): ${errText}`);
+    const data = await response.json();
+    const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+    if (!text) {
+      lastError = new Error(`Empty response received from Gemini API (${model}).`);
+      continue;
+    }
+    return { text, modelUsed: model };
   }
-  const data = await response.json();
-  const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-  if (!text) throw new Error('Empty response received from Gemini API.');
-  return text;
+  throw lastError || new Error('Gemini API request failed.');
+}
+
+async function generateExecutiveSynthesis(sectionsMarkdown) {
+  const prompt = `You are the Lead Business News Intelligence Analyst.
+Write ONLY the "## Executive Synthesis: The Macro Cross-Currents" section (3 numbered bullets) based STRICTLY on the 10-12 finalized stories below.
+
+STRICT RULES:
+1. Reference ONLY companies, regulators, policies, and figures explicitly present in the finalized stories below. NEVER mention any company or event not in the stories below.
+2. Output exact format:
+## Executive Synthesis: The Macro Cross-Currents
+1. **<Macro Theme 1>**: <2 crisp sentences connecting 2-4 stories below>
+2. **<Macro Theme 2>**: <2 crisp sentences connecting 2-4 stories below>
+3. **<Macro Theme 3>**: <2 crisp sentences connecting 2-4 stories below>
+3. Use active voice and concrete facts. NEVER use banned AI-slop words (delve, landscape, leverage, robust, comprehensive, ecosystem, paradigm, synergy, transformative, aggressively, massive, colliding head-on).
+
+FINALIZED STORIES:
+${sectionsMarkdown}
+`;
+  const { text } = await callGeminiApi(prompt, {
+    label: 'executive synthesis (Pass 2)',
+    maxOutputTokens: 1600,
+    temperature: 0.1
+  });
+  const cleaned = text.trim();
+  if (/^##\s+Executive Synthesis/im.test(cleaned)) {
+    return cleaned.slice(cleaned.search(/^##\s+Executive Synthesis/im)).trim();
+  }
+  return `## Executive Synthesis: The Macro Cross-Currents\n${cleaned}`;
+}
+
+function assembleFullBriefing(sectionsMarkdown, executiveSynthesis, calibrationApplied) {
+  // Strip any accidental top title/calibration/synthesis lines before ## 1.
+  let body = sectionsMarkdown.trim();
+  const calMatch = body.match(/^\*\*Calibration Rules Applied\*\*:\s*([^\r\n]+)/im);
+  const calLine = calibrationApplied || (calMatch ? calMatch[1].trim() : '60% India / 40% Global grounded 6-section newsroom calibration');
+  const sec1Idx = body.search(/^##\s+1\./m);
+  if (sec1Idx !== -1) {
+    body = body.slice(sec1Idx).trim();
+  }
+  // Strip any trailing ## 7. Calibration section if model emitted one
+  const sec7Idx = body.search(/\r?\n---\s*\r?\n+##\s+7\./m);
+  if (sec7Idx !== -1) {
+    body = body.slice(0, sec7Idx).trim();
+  } else {
+    const bareSec7 = body.search(/\r?\n##\s+7\.\s+Calibration/im);
+    if (bareSec7 !== -1) body = body.slice(0, bareSec7).trim();
+  }
+
+  return [
+    `# Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis`,
+    `**Date**: ${formattedDate}`,
+    `**Analytical Framework**: Phase A: Grounded News Context + Phase B: 5-Dimensional Strategic Lens`,
+    `**Coverage Mix**: 60% India / 40% Global across 6 Functional Sections`,
+    `**Calibration Rules Applied**: ${calLine}`,
+    ``,
+    `---`,
+    ``,
+    executiveSynthesis.trim(),
+    ``,
+    `---`,
+    ``,
+    body,
+    ``,
+    `---`,
+    ``,
+    `## 7. Calibration & Iteration Check`,
+    `Please provide a 1–5 signal rating for this briefing and suggest any specific adjustments for the iteration log in \`workspace/iteration_log.md\`.`
+  ].join('\n');
 }
 
 /**
@@ -495,10 +614,6 @@ function resolveCandidatePlaceholders(markdown, articlesPayload) {
     }
     const cleanDate = (rec.datePublished || rec.publishedAt || dateStamp).slice(0, 10);
     const url = rec.canonicalUrl || rec.rawFeedUrl;
-    // If Gemini already wrote "Source | Region | Date | " before the token, only emit the markdown link
-    if (linePrefix && linePrefix.includes('|')) {
-      return `[${url}](${url})`;
-    }
     return `${rec.source} | ${rec.region} | ${cleanDate} | [${url}](${url})`;
   };
 
@@ -510,12 +625,14 @@ function resolveCandidatePlaceholders(markdown, articlesPayload) {
       if (colonIdx !== -1) {
         const beforeColon = line.slice(0, colonIdx + 1);
         let afterColon = line.slice(colonIdx + 1);
-        if (/\[\[([A-Z]+-\d+)\]\]/.test(afterColon)) {
-          afterColon = afterColon.replace(/\[\[([A-Z]+-\d+)\]\]/g, (m, id) => replaceLineToken(afterColon.slice(0, afterColon.indexOf(m)), id, m));
-        } else if (/\[([A-Z]+-\d+)\](?!\()/.test(afterColon)) {
-          afterColon = afterColon.replace(/\[([A-Z]+-\d+)\](?!\()/g, (m, id) => replaceLineToken(afterColon.slice(0, afterColon.indexOf(m)), id, m));
-        } else if (/\b((?:MKT|DIST|PROD|FIN|TECH|OPS)-\d+)\b/i.test(afterColon)) {
-          afterColon = afterColon.replace(/`?\b((?:MKT|DIST|PROD|FIN|TECH|OPS)-\d+)\b`?/gi, (m, id) => replaceLineToken(afterColon.slice(0, afterColon.indexOf(m)), id, m));
+        const idMatch = afterColon.match(/\[\[([A-Z]+-\d+)\]\]/)
+          || afterColon.match(/\[([A-Z]+-\d+)\](?!\()/)
+          || afterColon.match(/`?\b((?:MKT|DIST|PROD|FIN|TECH|OPS)-\d+)\b`?/i);
+        if (idMatch) {
+          const formatted = replaceLineToken('', idMatch[1], idMatch[0]);
+          if (formatted !== idMatch[0]) {
+            return `${beforeColon} ${formatted}`;
+          }
         }
         return `${beforeColon}${afterColon}`;
       }
@@ -526,10 +643,26 @@ function resolveCandidatePlaceholders(markdown, articlesPayload) {
   return { markdown: outLines.join('\n'), unresolved };
 }
 
+function needsCalibrationRetry(report) {
+  if (!report.passed) return true;
+  if ((report.depthMetrics?.shallowNarrativeCount || 0) > 2) return true;
+  if ((report.depthMetrics?.averageFullTextWordCount || 0) < 250) return true;
+  if (report.totalStories >= 8 && (report.regionMix.Global < 4 || report.regionMix.Global > 6)) return true;
+  return false;
+}
+
+function scoreReportQuality(report) {
+  return (report.passed ? 1000 : 0)
+    - report.errorCount * 100
+    - report.warningCount * 15
+    + Math.min(report.depthMetrics?.averageFullTextWordCount || 0, 350) * 0.2
+    - Math.abs((report.regionMix?.GlobalPct || 0) - 40);
+}
+
 async function main() {
   try {
     console.log(`=======================================================`);
-    console.log(`  CLOUD DAILY BUSINESS INTELLIGENCE PIPELINE (v2.0)`);
+    console.log(`  CLOUD DAILY BUSINESS INTELLIGENCE PIPELINE (v2.1)`);
     console.log(`  Date: ${formattedDate} (${dateStamp})`);
     console.log(`=======================================================\n`);
 
@@ -538,144 +671,197 @@ async function main() {
     }
     const config = JSON.parse(fs.readFileSync(CONFIG_PATH, 'utf-8'));
 
-    // Step 1: Ingest all configured credible feeds
-    console.log(`[Step 1/5] Ingesting ${config.feeds.filter(f => f.enabled).length} endpoints from config/sources.json...`);
-    const { items: rawItems, excludedCount } = await ingestAllFeeds(config);
     const inputsDir = path.join(ROOT_DIR, 'workspace', 'daily_inputs');
     fs.mkdirSync(inputsDir, { recursive: true });
     const feedsPath = path.join(inputsDir, `vetted_feeds_${dateStamp}.json`);
-    fs.writeFileSync(feedsPath, JSON.stringify(rawItems, null, 2), 'utf-8');
-    console.log(`Retained ${rawItems.length} vetted items (${excludedCount} noise/sponsored items excluded) -> ${feedsPath}`);
-
-    // Step 2: Cluster, Shortlist & Enrich with SEO Schema + Full-Text Extraction
-    console.log(`\n[Step 2/5] Clustering & running Technical SEO Schema extraction...`);
-    const clustered = clusterFeedItems(rawItems);
-    const corroboratedClusters = new Set(clustered.filter(c => c.clusterSize >= 2).map(c => c._clusterId)).size;
-    const shortlisted = shortlistCandidates(clustered, PER_SECTION_SHORTLIST, 0.6);
-
-    let articlesPayload;
-    if (SKIP_EXTRACT) {
-      console.log('Skipping live HTML extraction (--skip-extract).');
-      articlesPayload = {
-        generatedAt: new Date().toISOString(),
-        dateStamp,
-        sourceFeedsFile: `workspace/daily_inputs/vetted_feeds_${dateStamp}.json`,
-        stats: buildStats([], [], [], rawItems.length, corroboratedClusters),
-        articles: shortlisted.map(it => ({
-          candidateId: it.candidateId,
-          category: it.Category,
-          region: it.Region,
-          credibilityTier: it.CredibilityTier,
-          source: it.Source,
-          discoveryChannel: it.DiscoveryChannel,
-          signalCount: it.SignalCount,
-          signalTag: it.SignalTag,
-          clusterSize: it.clusterSize,
-          corroboratingSources: it.corroboratingSources,
-          corroboratingItems: it.corroboratingItems,
-          feedTitle: it.Title,
-          feedSummary: it.Summary || '',
-          publishedAt: it.PublishedAt,
-          rawFeedUrl: it.Url,
-          resolvedUrl: it.Url,
-          canonicalUrl: it.Url,
-          fetchStatus: 'skipped',
-          schemaFound: false,
-          schemaType: null,
-          title: it.Title,
-          description: it.Summary || '',
-          author: [],
-          isBylined: false,
-          publisher: it.Source,
-          datePublished: it.PublishedAt,
-          isBlocked: false,
-          blockReasons: [],
-          isPaywalled: Boolean(it.Paywalled),
-          isSponsored: false,
-          extractionMethod: 'rss-only',
-          extractedWordCount: (it.Summary || '').split(/\s+/).filter(Boolean).length,
-          fullTextAvailable: false,
-          bodyText: ''
-        })),
-        sponsorBlocked: [],
-        skippedCandidates: []
-      };
-    } else {
-      const { retained, sponsorBlocked, skipped } = await enrichWithBackfill(clustered, {
-        perSection: PER_SECTION_SHORTLIST,
-        indiaRatio: 0.6,
-        concurrency: 4,
-        timeoutMs: 16000
-      });
-      const stats = buildStats(retained, sponsorBlocked, skipped, rawItems.length, corroboratedClusters);
-      articlesPayload = {
-        generatedAt: new Date().toISOString(),
-        dateStamp,
-        sourceFeedsFile: `workspace/daily_inputs/vetted_feeds_${dateStamp}.json`,
-        stats,
-        articles: retained,
-        sponsorBlocked: sponsorBlocked.map(s => ({
-          candidateId: s.candidateId,
-          source: s.source,
-          title: s.title,
-          canonicalUrl: s.canonicalUrl,
-          sponsorReasons: s.sponsorReasons
-        })),
-        skippedCandidates: skipped.map(s => ({
-          category: s.category,
-          region: s.region,
-          source: s.source,
-          title: s.title,
-          fetchStatus: s.fetchStatus,
-          isBlocked: s.isBlocked,
-          isPaywalled: s.isPaywalled,
-          extractedWordCount: s.extractedWordCount
-        }))
-      };
-    }
-
     const articlesJsonPath = path.join(inputsDir, `vetted_articles_${dateStamp}.json`);
     const articlesMdPath = path.join(inputsDir, `vetted_articles_${dateStamp}.md`);
-    fs.writeFileSync(articlesJsonPath, JSON.stringify(articlesPayload, null, 2), 'utf-8');
-    fs.writeFileSync(articlesMdPath, formatMarkdownReport(articlesPayload), 'utf-8');
-    console.log(`Saved enriched articles -> ${articlesJsonPath}`);
+
+    let rawItems;
+    let articlesPayload;
+
+    if (REUSE_INPUTS && fs.existsSync(feedsPath) && fs.existsSync(articlesJsonPath)) {
+      console.log(`[Step 1-2/6] Reusing existing daily_inputs for ${dateStamp} (--reuse-inputs)...`);
+      rawItems = JSON.parse(fs.readFileSync(feedsPath, 'utf-8').replace(/^\uFEFF/, ''));
+      articlesPayload = JSON.parse(fs.readFileSync(articlesJsonPath, 'utf-8').replace(/^\uFEFF/, ''));
+    } else {
+      // Step 1: Ingest all configured credible feeds
+      console.log(`[Step 1/6] Ingesting ${config.feeds.filter(f => f.enabled).length} endpoints from config/sources.json...`);
+      const ingested = await ingestAllFeeds(config);
+      rawItems = ingested.items;
+      fs.writeFileSync(feedsPath, JSON.stringify(rawItems, null, 2), 'utf-8');
+      console.log(`Retained ${rawItems.length} vetted items (${ingested.excludedCount} noise/sponsored items excluded) -> ${feedsPath}`);
+
+      // Step 2: Cluster, Shortlist & Enrich with SEO Schema + Full-Text Extraction
+      console.log(`\n[Step 2/6] Clustering & running Technical SEO Schema extraction...`);
+      const clustered = clusterFeedItems(rawItems);
+      const corroboratedClusters = new Set(clustered.filter(c => c.clusterSize >= 2).map(c => c._clusterId)).size;
+      const shortlisted = shortlistCandidates(clustered, PER_SECTION_SHORTLIST, 0.6);
+
+      if (SKIP_EXTRACT) {
+        console.log('Skipping live HTML extraction (--skip-extract).');
+        articlesPayload = {
+          generatedAt: new Date().toISOString(),
+          dateStamp,
+          sourceFeedsFile: `workspace/daily_inputs/vetted_feeds_${dateStamp}.json`,
+          stats: buildStats([], [], [], rawItems.length, corroboratedClusters),
+          articles: shortlisted.map(it => ({
+            candidateId: it.candidateId,
+            category: it.Category,
+            region: it.Region,
+            feedRegion: it.Region,
+            credibilityTier: it.CredibilityTier,
+            source: it.Source,
+            discoveryChannel: it.DiscoveryChannel,
+            signalCount: it.SignalCount,
+            signalTag: it.SignalTag,
+            clusterSize: it.clusterSize,
+            corroboratingSources: it.corroboratingSources,
+            corroboratingItems: it.corroboratingItems,
+            feedTitle: it.Title,
+            feedSummary: it.Summary || '',
+            publishedAt: it.PublishedAt,
+            rawFeedUrl: it.Url,
+            resolvedUrl: it.Url,
+            canonicalUrl: it.Url,
+            fetchStatus: 'skipped',
+            schemaFound: false,
+            schemaType: null,
+            title: it.Title,
+            description: it.Summary || '',
+            author: [],
+            isBylined: false,
+            publisher: it.Source,
+            datePublished: it.PublishedAt,
+            isBlocked: false,
+            blockReasons: [],
+            isPaywalled: Boolean(it.Paywalled),
+            isSponsored: false,
+            extractionMethod: 'rss-only',
+            extractedWordCount: (it.Summary || '').split(/\s+/).filter(Boolean).length,
+            fullTextAvailable: false,
+            bodyText: ''
+          })),
+          sponsorBlocked: [],
+          skippedCandidates: []
+        };
+      } else {
+        const { retained, sponsorBlocked, skipped } = await enrichWithBackfill(clustered, {
+          perSection: PER_SECTION_SHORTLIST,
+          indiaRatio: 0.6,
+          concurrency: 4,
+          timeoutMs: 16000
+        });
+        const stats = buildStats(retained, sponsorBlocked, skipped, rawItems.length, corroboratedClusters);
+        articlesPayload = {
+          generatedAt: new Date().toISOString(),
+          dateStamp,
+          sourceFeedsFile: `workspace/daily_inputs/vetted_feeds_${dateStamp}.json`,
+          stats,
+          articles: retained,
+          sponsorBlocked: sponsorBlocked.map(s => ({
+            candidateId: s.candidateId,
+            source: s.source,
+            title: s.title,
+            canonicalUrl: s.canonicalUrl,
+            sponsorReasons: s.sponsorReasons
+          })),
+          skippedCandidates: skipped.map(s => ({
+            category: s.category,
+            region: s.region,
+            source: s.source,
+            title: s.title,
+            fetchStatus: s.fetchStatus,
+            isBlocked: s.isBlocked,
+            isPaywalled: s.isPaywalled,
+            extractedWordCount: s.extractedWordCount
+          }))
+        };
+      }
+
+      fs.writeFileSync(articlesJsonPath, JSON.stringify(articlesPayload, null, 2), 'utf-8');
+      fs.writeFileSync(articlesMdPath, formatMarkdownReport(articlesPayload), 'utf-8');
+      console.log(`Saved enriched articles -> ${articlesJsonPath}`);
+    }
 
     if (INGEST_ONLY) {
       console.log('\n✅ --ingest-only complete. Skipping Gemini synthesis and web build.');
       return;
     }
 
-    // Step 3: Synthesize with Gemini API (using Candidate IDs + iteration_log.md)
+    // Step 3: Pass 1 Synthesis + Calibration Retry + Pass 2 Story-Locked Executive Synthesis
     const targetBriefingPath = path.join(ROOT_DIR, 'workspace', 'briefings', `briefing_${dateStamp}.md`);
     if (!GEMINI_API_KEY) {
-      console.log(`\n[Step 3/5] GEMINI_API_KEY not set — skipping synthesis (ingestion & schema enrichment completed).`);
+      console.log(`\n[Step 3/6] GEMINI_API_KEY not set — skipping synthesis (ingestion & schema enrichment completed).`);
       return;
     }
 
-    console.log(`\n[Step 3/5] Synthesizing grounded 6-section briefing...`);
+    console.log(`\n[Step 3/6] Synthesizing grounded 6-section stories (Pass 1)...`);
     const iterationRules = readIterationRules();
-    const rawMarkdown = await generateBriefingWithGemini(articlesPayload, iterationRules);
-    const { markdown: resolvedMarkdown, unresolved } = resolveCandidatePlaceholders(rawMarkdown, articlesPayload);
-    if (unresolved.length > 0) {
-      throw new Error(`Unresolved Candidate IDs in Gemini output: ${unresolved.join(', ')}`);
+    const { text: rawPass1, modelUsed: pass1Model } = await callGeminiApi(
+      buildGeminiPrompt(articlesPayload, iterationRules),
+      { label: '6-section synthesis (Pass 1)', maxOutputTokens: 24576, temperature: 0.15 }
+    );
+    const res1 = resolveCandidatePlaceholders(rawPass1, articlesPayload);
+    let bestRaw = rawPass1;
+    let bestResolved = res1.markdown;
+    let bestUnresolved = res1.unresolved;
+    let bestReport = verifyBriefingMarkdown(bestResolved, articlesPayload, rawItems);
+    console.log(`Pass 1 (${pass1Model}): passed=${bestReport.passed}, errors=${bestReport.errorCount}, warnings=${bestReport.warningCount}, avgFullText=${bestReport.depthMetrics.averageFullTextWordCount}w, mix=${bestReport.regionMix.India}IN/${bestReport.regionMix.Global}GL`);
+
+    if (bestUnresolved.length > 0 || needsCalibrationRetry(bestReport)) {
+      console.log(`[Step 3/6] Calibration/verification gap detected — running 1 targeted repair pass...`);
+      const repairPrompt = buildRepairPrompt(rawPass1, bestReport, articlesPayload, iterationRules);
+      const { text: rawRetry } = await callGeminiApi(repairPrompt, {
+        label: 'calibration repair pass',
+        maxOutputTokens: 24576,
+        temperature: 0.12
+      });
+      const res2 = resolveCandidatePlaceholders(rawRetry, articlesPayload);
+      const report2 = verifyBriefingMarkdown(res2.markdown, articlesPayload, rawItems);
+      console.log(`Repair Pass: passed=${report2.passed}, errors=${report2.errorCount}, warnings=${report2.warningCount}, avgFullText=${report2.depthMetrics.averageFullTextWordCount}w, mix=${report2.regionMix.India}IN/${report2.regionMix.Global}GL`);
+
+      if (res2.unresolved.length === 0 && (bestUnresolved.length > 0 || scoreReportQuality(report2) > scoreReportQuality(bestReport))) {
+        bestRaw = rawRetry;
+        bestResolved = res2.markdown;
+        bestUnresolved = res2.unresolved;
+        bestReport = report2;
+      }
     }
 
+    if (bestUnresolved.length > 0) {
+      throw new Error(`Unresolved Candidate IDs in Gemini output: ${bestUnresolved.join(', ')}`);
+    }
+
+    console.log(`[Step 3/6] Synthesizing story-locked Executive Synthesis (Pass 2)...`);
+    const execSynthesis = await generateExecutiveSynthesis(bestResolved);
+    const calLineMatch = bestRaw.match(/^\*\*Calibration Rules Applied\*\*:\s*([^\r\n]+)/im);
+    const finalMarkdown = assembleFullBriefing(
+      bestResolved,
+      execSynthesis,
+      calLineMatch ? calLineMatch[1].trim() : null
+    );
+
     // Step 4: Deterministic URL-lock, sponsor & claim verification
-    console.log(`\n[Step 4/5] Verifying generated briefing via verify_briefing.js...`);
-    const report = verifyBriefingMarkdown(resolvedMarkdown, articlesPayload, rawItems);
+    console.log(`\n[Step 4/6] Verifying final briefing via verify_briefing.js...`);
+    const report = verifyBriefingMarkdown(finalMarkdown, articlesPayload, rawItems);
     const reportPath = path.join(inputsDir, `verification_${dateStamp}.json`);
     fs.writeFileSync(reportPath, JSON.stringify(report, null, 2), 'utf-8');
-    console.log(`Verification: ${report.passed ? 'PASS' : 'FAIL'} (errors=${report.errorCount}, warnings=${report.warningCount}, exactUrls=${report.exactUrlMatches}/${report.totalStories})`);
+    console.log(`Verification: ${report.passed ? 'PASS' : 'FAIL'} (errors=${report.errorCount}, warnings=${report.warningCount}, exactUrls=${report.exactUrlMatches}/${report.totalStories}, avgWords=${report.depthMetrics.averageNarrativeWordCount}, mix=${report.regionMix.India}IN/${report.regionMix.Global}GL)`);
+    if (report.warnings.length > 0) {
+      console.warn('Verification Warnings:');
+      report.warnings.forEach(w => console.warn(`  ! ${w}`));
+    }
     if (!report.passed) {
       console.error('Verification Errors Sample:');
       report.errors.slice(0, 10).forEach(e => console.error(`  - ${e}`));
       const draftPath = targetBriefingPath.replace(/\.md$/, '.rejected.md');
-      fs.writeFileSync(draftPath, resolvedMarkdown, 'utf-8');
+      fs.writeFileSync(draftPath, finalMarkdown, 'utf-8');
       throw new Error(`Briefing failed verification (${report.errorCount} errors). Saved draft to ${draftPath}. See ${reportPath}.`);
     }
 
     fs.mkdirSync(path.dirname(targetBriefingPath), { recursive: true });
-    fs.writeFileSync(targetBriefingPath, resolvedMarkdown, 'utf-8');
+    fs.writeFileSync(targetBriefingPath, finalMarkdown, 'utf-8');
     console.log(`Saved verified briefing -> ${targetBriefingPath}`);
 
     // Step 5: Compile Web Data & Sync Portal Files
@@ -718,5 +904,9 @@ if (require.main === module) {
 module.exports = {
   ingestAllFeeds,
   resolveCandidatePlaceholders,
-  compileRegex
+  compileRegex,
+  buildGeminiPrompt,
+  buildRepairPrompt,
+  assembleFullBriefing,
+  needsCalibrationRetry
 };

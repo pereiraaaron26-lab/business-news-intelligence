@@ -323,12 +323,21 @@ function verifyBriefingMarkdown(markdown, articlesPayload = null, feedsArray = n
       findings.push(msg);
     }
 
-    // 4. Full-text grounding gate
+    // 4. Full-text grounding gate (over-expansion on snippets vs under-expansion on rich full text)
     if (auditRecord && !auditRecord.fullTextAvailable && s.narrativeWordCount > 180) {
       const reason = auditRecord.isBlocked ? 'bot-blocked' : (auditRecord.isPaywalled ? 'paywalled' : `snippet-only (${auditRecord.extractedWordCount}w)`);
       const msg = `[UNGROUNDED_LENGTH] ${label}: Phase A narrative is ${s.narrativeWordCount}w, but source is ${reason}`;
       warnings.push(msg);
       findings.push(msg);
+    } else if (auditRecord && auditRecord.fullTextAvailable) {
+      const minExpected = auditRecord.extractedWordCount >= 350
+        ? 250
+        : (auditRecord.extractedWordCount >= 220 ? Math.floor(auditRecord.extractedWordCount * 0.72) : 0);
+      if (minExpected > 0 && s.narrativeWordCount < minExpected) {
+        const msg = `[SHALLOW_NARRATIVE] ${label}: Phase A narrative is ${s.narrativeWordCount}w (< ${minExpected}w target despite ${auditRecord.extractedWordCount}w full text)`;
+        warnings.push(msg);
+        findings.push(msg);
+      }
     }
 
     // 5. Currency & numeric claim check against matched/fuzzy source corpus
@@ -366,6 +375,22 @@ function verifyBriefingMarkdown(markdown, articlesPayload = null, feedsArray = n
   const indiaCount = storyReports.filter(r => /^india$/i.test(r.matchedRegion)).length;
   const globalCount = storyReports.filter(r => /^global$/i.test(r.matchedRegion)).length;
   const total = storyReports.length || 1;
+  const indiaPct = Number(((indiaCount / total) * 100).toFixed(1));
+  const globalPct = Number(((globalCount / total) * 100).toFixed(1));
+
+  if (storyReports.length >= 8 && (globalPct < 30 || globalPct > 50)) {
+    warnings.push(`[REGION_MIX_DRIFT] Region mix is India ${indiaCount} (${indiaPct}%) / Global ${globalCount} (${globalPct}%), outside target 60/40 band (30-50% Global)`);
+  }
+
+  const allWords = storyReports.map(r => r.narrativeWordCount);
+  const fullTextReports = storyReports.filter(r => r.fullTextAvailable);
+  const averageNarrativeWordCount = storyReports.length
+    ? Math.round(allWords.reduce((a, b) => a + b, 0) / storyReports.length)
+    : 0;
+  const averageFullTextWordCount = fullTextReports.length
+    ? Math.round(fullTextReports.reduce((a, r) => a + r.narrativeWordCount, 0) / fullTextReports.length)
+    : 0;
+  const shallowNarrativeCount = storyReports.filter(r => r.findings.some(f => f.startsWith('[SHALLOW_NARRATIVE]'))).length;
 
   return {
     passed: errors.length === 0,
@@ -375,11 +400,17 @@ function verifyBriefingMarkdown(markdown, articlesPayload = null, feedsArray = n
     exactUrlMatches: storyReports.filter(r => r.urlMatchType === 'exact').length,
     canonicalUrlMatches: storyReports.filter(r => r.urlMatchType === 'canonical').length,
     missingUrls: storyReports.filter(r => r.urlMatchType === 'none').length,
+    depthMetrics: {
+      averageNarrativeWordCount,
+      averageFullTextWordCount,
+      fullTextStories: fullTextReports.length,
+      shallowNarrativeCount
+    },
     regionMix: {
       India: indiaCount,
-      IndiaPct: Number(((indiaCount / total) * 100).toFixed(1)),
+      IndiaPct: indiaPct,
       Global: globalCount,
-      GlobalPct: Number(((globalCount / total) * 100).toFixed(1))
+      GlobalPct: globalPct
     },
     errors,
     warnings,
@@ -455,6 +486,7 @@ function runCli() {
     console.log(`Status:       ${report.passed ? 'PASS' : 'FAIL'}`);
     console.log(`Stories:      ${report.totalStories} (Exact URLs: ${report.exactUrlMatches}, Canonical: ${report.canonicalUrlMatches}, Missing: ${report.missingUrls})`);
     console.log(`Errors:       ${report.errorCount} | Warnings: ${report.warningCount}`);
+    console.log(`Depth:        Avg ${report.depthMetrics.averageNarrativeWordCount}w | Full-Text Avg ${report.depthMetrics.averageFullTextWordCount}w (${report.depthMetrics.shallowNarrativeCount} shallow)`);
     console.log(`Region Mix:   India ${report.regionMix.India} (${report.regionMix.IndiaPct}%) | Global ${report.regionMix.Global} (${report.regionMix.GlobalPct}%)`);
 
     if (report.errors.length > 0) {

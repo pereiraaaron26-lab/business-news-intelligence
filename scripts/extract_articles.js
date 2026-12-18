@@ -40,6 +40,27 @@ const TIER_SCORE = {
   Tier3_Primary_Vendor: 1.5
 };
 
+const INDIA_ANCHOR_REGEX = /\b(india|indian|mumbai|delhi|ncr|bengaluru|bangalore|chennai|hyderabad|kolkata|pune|ahmedabad|gurugram|noida|surat|rbi|sebi|niti\s+aayog|pib|modi|rupee|inr|rs\.?|₹|crore|lakh|nifty|sensex|upi|ondc|dpdp|lok\s+sabha|pli|gst|tata|reliance|adani|infosys|wipro|indigo|flipkart|zomato|swiggy|blinkit|zepto|bharat|tamil\s+nadu|gujarat|karnataka|maharashtra|telangana|kerala)\b/i;
+const GLOBAL_WIRE_BYLINE_REGEX = /\b(reuters|associated\s+press|afp|bloomberg|ap\s+news)\b/i;
+const GLOBAL_SUBJECT_REGEX = /\b(bank\s+of\s+japan|boj|federal\s+reserve|u\.?s\.?\s+|united\s+states|new\s+york|wall\s+street|silicon\s+valley|white\s+house|european\s+union|eurozone|britain|uk|london|tokyo|japan|china|chinese|beijing|stellantis|anthropic|openai|google|meta|microsoft|amazon|nvidia|apple)\b/i;
+
+/**
+ * Reclassifies syndicated global wire / foreign-subject stories published on India feeds
+ * (e.g. Reuters/ANI via ET Tech or Mint Economy) as Global when no India nexus is present.
+ */
+function inferStoryRegion(feedRegion, title, authorList = [], bodyText = '') {
+  if (feedRegion !== 'India') return feedRegion || 'Global';
+  const titleStr = String(title || '');
+  const leadStr = String(bodyText || '').slice(0, 600);
+  if (INDIA_ANCHOR_REGEX.test(`${titleStr} ${leadStr}`)) return 'India';
+
+  const authorStr = Array.isArray(authorList) ? authorList.join(' ') : String(authorList || '');
+  if (GLOBAL_WIRE_BYLINE_REGEX.test(authorStr) || GLOBAL_SUBJECT_REGEX.test(titleStr)) {
+    return 'Global';
+  }
+  return feedRegion;
+}
+
 const KEEP_SHORT_TOKENS = new Set(['ai', 'ev', 'us', 'uk', 'pe', 'vc', 'ma', 'gt', 'ip', 'q1', 'q2', 'q3', 'q4', 'h1', 'h2']);
 
 const STOPWORDS = new Set([
@@ -285,11 +306,14 @@ function buildCombinedRecord(item, extracted, candidateId) {
   const mergedSummary = (isKeywordOnlySummary && extracted.description)
     ? extracted.description
     : (item.Summary || extracted.description || '');
+  const finalTitle = extracted.title || item.Title;
+  const effectiveRegion = inferStoryRegion(item.Region, finalTitle, extracted.author, extracted.bodyText);
 
   return {
     candidateId,
     category: item.Category,
-    region: item.Region,
+    region: effectiveRegion,
+    feedRegion: item.Region,
     credibilityTier: item.CredibilityTier,
     source: item.Source,
     discoveryChannel: item.DiscoveryChannel,
@@ -308,7 +332,7 @@ function buildCombinedRecord(item, extracted, candidateId) {
     httpStatus: extracted.httpStatus,
     schemaFound: extracted.schemaFound,
     schemaType: extracted.schemaType,
-    title: extracted.title || item.Title,
+    title: finalTitle,
     description: mergedSummary,
     author: extracted.author,
     isBylined: extracted.isBylined,
@@ -363,20 +387,46 @@ async function enrichWithBackfill(clusteredItems, options = {}) {
     const prefix = SECTION_PREFIX[sec] || 'GEN';
     const secPool = clusteredItems
       .filter(it => it.Category === sec)
+      .map(it => ({
+        ...it,
+        _preRegion: inferStoryRegion(it.Region, it.Title, [], it.Summary || '')
+      }))
       .sort((a, b) => scoreCandidate(b) - scoreCandidate(a));
 
+    const indiaQueue = secPool.filter(it => it._preRegion === 'India');
+    // Prefer native Global feeds first, then syndicated global-subject wire items
+    const globalQueue = [
+      ...secPool.filter(it => it.Region === 'Global'),
+      ...secPool.filter(it => it.Region === 'India' && it._preRegion === 'Global')
+    ];
+
     const regionSpecs = [
-      { region: 'India', target: indiaTarget, queue: secPool.filter(it => it.Region === 'India') },
-      { region: 'Global', target: globalTarget, queue: secPool.filter(it => it.Region === 'Global') }
+      { region: 'India', target: indiaTarget, queue: indiaQueue },
+      { region: 'Global', target: globalTarget, queue: globalQueue }
     ];
 
     const secRetained = [];
+    const reclassifiedGlobal = [];
 
     for (const spec of regionSpecs) {
       let accepted = 0;
       let attempts = 0;
-      const attemptCap = spec.target + maxAttemptsPerRegion;
+      const attemptCap = spec.target + maxAttemptsPerRegion + 2;
+      const shortDepthPool = [];
       const fallbackPool = [];
+
+      if (spec.region === 'Global' && reclassifiedGlobal.length > 0) {
+        for (const rg of reclassifiedGlobal) {
+          if (accepted >= spec.target) break;
+          if (isUsableRecord(rg) && rg.extractedWordCount >= 280) {
+            secRetained.push(rg);
+            accepted++;
+            log(`  [OK-RECLASS] ${sec} | Global | ${rg.source.slice(0, 22).padEnd(22)} | FULL(${rg.extractedWordCount}w|${rg.extractionMethod})`);
+          } else {
+            shortDepthPool.push(rg);
+          }
+        }
+      }
 
       for (const item of spec.queue) {
         if (accepted >= spec.target || attempts >= attemptCap) break;
@@ -393,10 +443,21 @@ async function enrichWithBackfill(clusteredItems, options = {}) {
           continue;
         }
 
+        if (spec.region === 'India' && rec.region === 'Global') {
+          reclassifiedGlobal.push(rec);
+          log(`  [RECLASS->GLOBAL] ${sec} | ${rec.source.slice(0, 22).padEnd(22)} | ${rec.title.slice(0, 48)} — reserving India slot`);
+          continue;
+        }
+
         if (isUsableRecord(rec)) {
-          secRetained.push(rec);
-          accepted++;
-          log(`  [OK] ${sec} | ${spec.region.padEnd(6)} | ${rec.source.slice(0, 22).padEnd(22)} | FULL(${rec.extractedWordCount}w|${rec.extractionMethod}) | schema=${rec.schemaFound ? rec.schemaType : 'none'}`);
+          if (rec.extractedWordCount >= 280 || attempts >= attemptCap - 1) {
+            secRetained.push(rec);
+            accepted++;
+            log(`  [OK] ${sec} | ${spec.region.padEnd(6)} | ${rec.source.slice(0, 22).padEnd(22)} | FULL(${rec.extractedWordCount}w|${rec.extractionMethod}) | schema=${rec.schemaFound ? rec.schemaType : 'none'}`);
+          } else {
+            shortDepthPool.push(rec);
+            log(`  [SHORT-FULL] ${sec} | ${spec.region.padEnd(6)} | ${rec.source.slice(0, 22).padEnd(22)} | FULL(${rec.extractedWordCount}w) — checking deeper candidate`);
+          }
         } else {
           const reason = rec.isBlocked
             ? `BOT-BLOCK(${rec.fetchStatus})`
@@ -409,7 +470,15 @@ async function enrichWithBackfill(clusteredItems, options = {}) {
         }
       }
 
-      // Only backfill from non-sponsored fallbacks if a region couldn't hit target with open full-text
+      // Fill any remaining slots first from short full-text articles, then non-sponsored fallbacks
+      shortDepthPool.sort((a, b) => b.extractedWordCount - a.extractedWordCount);
+      while (accepted < spec.target && shortDepthPool.length > 0) {
+        const sd = shortDepthPool.shift();
+        secRetained.push(sd);
+        accepted++;
+        log(`  [SHORT-KEPT] ${sec} | ${spec.region.padEnd(6)} | ${sd.source.slice(0, 22).padEnd(22)} | ${sd.extractedWordCount}w`);
+      }
+
       fallbackPool.sort((a, b) => b.extractedWordCount - a.extractedWordCount);
       while (accepted < spec.target && fallbackPool.length > 0) {
         const fb = fallbackPool.shift();
@@ -649,6 +718,7 @@ if (require.main === module) {
 
 module.exports = {
   SECTION_PREFIX,
+  inferStoryRegion,
   reapplySourceRules,
   clusterFeedItems,
   shortlistCandidates,
