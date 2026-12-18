@@ -88,13 +88,15 @@ function resolveSectionMeta(secNum, secTitle) {
 }
 
 function deriveThemeTag(title, summary) {
-  const text = `${title} ${summary}`;
-  if (/\b(ai|llm|compute|gpu|semiconductor|cloud|finops|software|token)\b/i.test(text)) return 'AI & TECH';
-  if (/\b(supply\s*chain|logistics|kirana|distribution|quick\s*commerce|dark\s*store|channel|retail|fmcg|ppa|pricing)\b/i.test(text)) return 'CHANNEL & GTM';
-  if (/\b(ipo|m&a|debt|buyback|treasury|rbi|sebi|fed|capital|valuation|equity|lock-in|fii|dii|yield)\b/i.test(text)) return 'CAPITAL & POLICY';
-  if (/\b(product|sku|launch|reformulat|saas|hardware|wearable)\b/i.test(text)) return 'PRODUCT';
-  if (/\b(manufacturing|capex|turnaround|governance|board|antitrust|restructur|tariff|infrastructure)\b/i.test(text)) return 'STRATEGY & OPS';
-  return 'MACRO THEME';
+  const matchTag = (text) => {
+    if (/\b(ai|llm|compute|gpu|semiconductor|cloud|finops|software|token)\b/i.test(text)) return 'AI & TECH';
+    if (/\b(supply\s*chain|logistics|kirana|distribution|quick\s*commerce|dark\s*store|channel|retail|fmcg|ppa|pricing)\b/i.test(text)) return 'CHANNEL & GTM';
+    if (/\b(ipo|m&a|debt|buyback|treasury|rbi|sebi|fed|capital|valuation|equity|lock-in|fii|dii|yield|liquidity|hedg)/i.test(text)) return 'CAPITAL & POLICY';
+    if (/\b(product|sku|launch|reformulat|saas|hardware|wearable)\b/i.test(text)) return 'PRODUCT';
+    if (/\b(manufacturing|capex|turnaround|governance|board|antitrust|restructur|tariff|infrastructure|localization|regulat)/i.test(text)) return 'STRATEGY & OPS';
+    return null;
+  };
+  return matchTag(title || '') || matchTag(summary || '') || 'MACRO THEME';
 }
 
 function deriveSignals(text, sourcesSignals) {

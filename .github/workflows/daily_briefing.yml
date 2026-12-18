@@ -73,7 +73,7 @@ jobs:
         run: |
           git config --global user.name "Antigravity Cloud Analyst"
           git config --global user.email "analyst@antigravity.internal"
-          git add workspace/briefings/ workspace/daily_inputs/ data/ docs/ web/
+          git add workspace/briefings/ workspace/daily_inputs/ workspace/iteration_log.md data/ docs/ web/
           if git diff --staged --quiet; then
             echo "No new briefings or inputs to commit."
           else

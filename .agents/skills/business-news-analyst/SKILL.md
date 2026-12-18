@@ -1,71 +1,56 @@
 ---
 name: business-news-analyst
-description: Synthesizes daily verified business intelligence briefings across Marketing, Distribution & Sales, Product, Finance, Technology, and Strategy & Business Ops (60% India / 40% Global) using a 2-phase context + 5-dimensional analytical lens.
+description: Synthesizes daily verified business intelligence briefings across Marketing, Distribution & Sales, Product, Finance, Technology, and Strategy & Business Ops (60% India / 40% Global) using a 2-phase context + 5-dimensional analytical lens, newsroom style, and automated provenance/destination sync.
 ---
 
 # Business News Analyst
 
-Synthesize verified daily developments for students and business professionals across six functional sections—**Marketing**, **Distribution & Sales**, **Product**, **Finance**, **Technology**, and **Strategy & Business Ops**—targeting a **60% India / 40% Global** mix.
+Synthesize verified daily developments for students and business professionals across six functional sections—**Marketing**, **Distribution & Sales**, **Product**, **Finance**, **Technology**, and **Strategy & Business Ops**—targeting a **60% India / 40% Global** mix (`7 India / 5 Global` across 12 stories).
+
+## Companion Skills to Enforce
+1. [source-verification](../source-verification/SKILL.md) — Credibility tiering, sponsor/advertorial rejection, exact URL-lock, and numeric provenance.
+2. [newsroom-style](../newsroom-style/SKILL.md) — Inverted-pyramid ledes (`<= 35` words), `"said"` attribution, numerals for money/percentages, and short structured paragraphs.
+3. [ai-writing-detox](../ai-writing-detox/SKILL.md) & [writing-clearly-and-concisely](../writing-clearly-and-concisely/SKILL.md) — Active voice, concrete nouns/verbs, and zero AI-slop filler (*delve, landscape, leverage, robust, comprehensive, ecosystem, paradigm, synergy, aggressively, massive*).
+
+---
 
 ## Steps
 
-### Step 1: Load Iteration Memory & Verification Rules
-1. Read the last 5 entries in `workspace/iteration_log.md` before curating stories and apply all logged calibration rules.
-2. Activate and enforce [`.agents/skills/source-verification/SKILL.md`](../source-verification/SKILL.md) for source credibility tiering, spam/advertorial rejection, and strict URL/fact provenance.
+### Step 1: Load Persistent Calibration & Telemetry
+1. Read `## Pinned Calibration Rules` and the last 4 `## Run Date:` entries in [workspace/iteration_log.md](../../../workspace/iteration_log.md).
+2. Apply all active commercial-plumbing rules, depth/region auto-adjustments, and human signal-rating notes before selecting or drafting stories.
 
-### Step 2: Gather Vetted News from Credible Sources Only
-Run `scripts/fetch_business_news.ps1` (backed by the unified `config/sources.json` registry) and prefer Tier 1A official/regulatory feeds and Tier 1B/Tier 2 editorial sources:
-1. **Marketing News**: ET BrandEquity, ET Retail, Indian Retailer, Marketing Week, Modern Retail, Adweek (excluding TV ratings), HBR (excluding sponsored posts), Exchange4Media / afaqs! / AdAge / WARC (via verification search where paywalled/no-RSS).
-2. **Distribution & Sales**: ET Retail, Indian Retailer, Logistics Insider, Mint Industry/Companies, Hindu BusinessLine, Business Standard, Inc42 (commerce/logistics), Supply Chain Dive, Retail Dive, FreightWaves, Modern Retail.
-3. **Product News**: Inc42, Entrackr, YourStory, Indian Retailer, FoodNavigator Asia, TechCrunch, Product Hunt (commercial/B2B only), Fast Company, Retail Dive, OpenAI / Google AI official blogs.
-4. **Finance**: RBI, SEBI, PIB/Ministry of Finance, Federal Reserve, SEC EDGAR/Press, Mint (Companies, Markets, Economy), Moneycontrol (business/markets/economy only), Business Standard, Financial Express, Hindu BusinessLine, CNBC, WSJ / FT / Nikkei Asia / Reuters.
-5. **Technology**: ET Tech, MediaNama, Inc42/Entrackr, Mint/Moneycontrol Tech, MIT Technology Review, Ars Technica (tech only), IEEE Spectrum, InfoQ, Techmeme, VentureBeat, OpenAI / Google AI / DeepMind official blogs.
-6. **Strategy & Business Ops**: ET Corporate Trends, Mint Industry/Companies, Hindu BusinessLine Companies, Business Standard, Nikkei Asia, CNBC World Business, FT / Bloomberg.
+### Step 2: Gather & Enrich Vetted Candidates (Stage 1 + Stage 2)
+Run either the local orchestrator (`scripts/run_daily_intelligence.ps1`) or the cloud pipeline (`node scripts/cloud_daily_intelligence.js`), both backed by `config/sources.json`:
+1. **Feed Ingestion**: Fetches enabled Tier 1A official, Tier 1B editorial, Tier 2 trade/startup, and Tier 3 primary-vendor feeds into `workspace/daily_inputs/vetted_feeds_YYYY-MM-DD.json`.
+2. **Stage 2 Enrichment (`node scripts/extract_articles.js`)**:
+   - Resolves Google News redirects, extracts `JSON-LD` (`NewsArticle`), `<link rel="canonical">`, author bylines, paywall markers, and full article text (`bodyText`).
+   - Clusters multi-source corroboration and runs `inferStoryRegion()` so syndicated global wire stories on Indian desks (e.g., Reuters/ANI US or Japan items) classify accurately as `Global` rather than skewing `India%`.
+   - Backfills blocked, paywalled, or shallow candidates into `workspace/daily_inputs/vetted_articles_YYYY-MM-DD.json`.
 
-### Step 3: Curate & Analyze Each Story (Comprehensive Summary + 5-Dimensional Lens)
-Target **8–12 high-signal stories per daily briefing** (~**60% India / ~40% Global**). Do **not** force artificial quotas into quiet sections—select only genuinely new, material stories across the 6 sections.
+### Step 3: Curate & Draft Stories (Phase A + Phase B)
+Select **10–12 high-signal, non-duplicate stories** (`7 India / 5 Global` where available; 2 per section across the 6 sections without forcing weak filler):
 
-For every selected story, provide:
-
-#### Phase A: Comprehensive News Context & Narrative (~400 words)
-A thorough, strictly grounded journalistic narrative detailing:
-- **Background & Industry Context**: The macro environment, historical context, and market conditions preceding the event.
-- **Key Entities & What Happened**: Specific company actions, executives named, exact figures/currencies, deal sizes, volume numbers, and dates verified from full article text or official announcements.
-- **Commercial & Competitive Nuances**: Incumbent vs. challenger dynamics, supply-chain constraints, and channel/market reactions.
+#### Phase A: Comprehensive News Context & Narrative (`285–370 words` across 3 paragraphs when `fullTextAvailable: true`)
+1. **Paragraph 1 — Inverted-Pyramid Lede & Core Action (`95–120w`)**: Open with a `<= 35`-word lede answering Who, What, When, Where, and quantitative scale, followed by named executives, exact figures/currencies, and dates.
+2. **Paragraph 2 — Baseline & Operational Mechanics (`100–130w`)**: Detail historical context, deal/pricing/regulatory structures, and timelines grounded strictly in `bodyText`.
+3. **Paragraph 3 — Commercial Nuance & Competitive Context (`90–120w`)**: Detail competitor/channel reactions, supply-chain constraints, and corroborating sources.
+*(If `fullTextAvailable: false`, keep Phase A concise at `80–150 words` strictly from verified summary facts and note limited full-text visibility.)*
 
 #### Phase B: The 5-Dimensional Strategic Analytical Lens
-1. **What Changed (The Delta)**: Baseline before vs. current state with concrete metrics, deal multiples, dates, and named entities.
-2. **How It Changed (The Mechanism)**: The underlying regulatory, algorithmic, pricing, channel/supply-chain, or organizational driver behind the shift.
-3. **Strategic Impact**: First-order and second-order effects on margins, industry consolidation, distributor/partner ROIC, competitive moats, or sector value chains.
-4. **Core Lesson (What We Can Learn)**: The transferable strategic principle or mental model.
-5. **Cross-Industry Application (Lateral Transfer)**: 2 specific, non-obvious operational ways a business in completely different fields can adopt this mechanic.
+1. **What Changed (The Delta)**: Baseline before vs. current state with concrete metrics, multiples, dates, and named entities.
+2. **How It Changed (The Mechanism)**: Underlying regulatory, pricing, channel/supply-chain, or organizational driver.
+3. **Strategic Impact**: Effects on margins, ROIC, channel conflict, or competitive moats.
+4. **Core Lesson (What We Can Learn)**: Transferable strategic principle.
+5. **Cross-Industry Application (Lateral Transfer)**: 2 specific, non-obvious operational transfers to unrelated sectors.
 
----
+### Step 4: Six Functional Sections & Story-Locked Synthesis
+Cover all 6 canonical sections (`## 1. Marketing News` through `## 6. Strategy & Business Ops`) using `* **[Source | Region | Date | URL]**: Source | Region | Date | [url](url)` metadata (or `[[CANDIDATE_ID]]` tokens resolved deterministically).
+- Generate **Executive Synthesis: The Macro Cross-Currents** (3 numbered themes) *strictly from the 10–12 finalized stories*—never cite unselected candidates from the wider feed pool.
+- Include `**Calibration Rules Applied**: <summary>` in the briefing header and conclude with `## 7. Calibration & Iteration Check`.
 
-### Step 4: Cover All Six Functional Business Sections
-
-#### 1. Marketing News
-- New launch events, brand campaigns & collabs, creator/influencer tactics, retail media, Price-Pack Architecture (PPA), promotional elasticity, and FMCG/retail consumer demand shifts.
-
-#### 2. Distribution & Sales
-- Supply-chain & logistics bottlenecks (3PL, cold chain, freight), distributor ROIC (`Net Margin % x Inventory Turns`), credit days, fill rates, primary/secondary/tertiary velocity, and omnichannel conflict (General Trade/kirana vs. Modern Trade vs. Quick Commerce vs. D2C).
-
-#### 3. Product News
-- New SKU, product, or B2B/SaaS launches, category extensions, reformulations, pricing-tier experiments, and specific underserved customer or market whitespaces being addressed.
-
-#### 4. Finance
-- M&A deals & valuation multiples (`EV/EBITDA`, `EV/Revenue`), PE/VC/private credit flows, IPOs & lock-in overhangs, RBI/SEBI/Fed/SEC rules, fiscal/trade/tariff policies, and structural Indian equity market shifts (FII/DII flows, sector re-ratings, capital cycles).
-
-#### 5. Technology
-- Frontier AI releases, enterprise AI architecture (build vs. buy, RAG/agents), cloud FinOps & token/compute economics, semiconductors, cybersecurity, India DPI (UPI, ONDC, DPDP Act), robotics, and implementation blueprints.
-
-#### 6. Strategy & Business Ops
-- Corporate turnarounds, manufacturing & workforce restructurings, CEO/board governance shifts, cross-border supply-chain realignments, non-M&A capex programs, and an **Executive Synthesis** connecting overarching themes across all 6 sections.
-
----
-
-### Step 5: Quality Verification and Iteration Check
-1. Verify every story carries `[Source Name | Region | Date | URL]` matching `workspace/daily_inputs/vetted_feeds_YYYY-MM-DD.json` verbatim.
-2. Confirm zero sponsored advertorials, zero viral `/trends/` posts, and zero unverified numbers from snippet-only guessing.
-3. Include an **Executive Synthesis** connecting the macro cross-currents across all 6 sections.
-4. Conclude with a **Calibration & Iteration Check** asking for a 1–5 signal rating and adjustments to log into `workspace/iteration_log.md`.
+### Step 5: Verify, Compile Web Data & Sync Destinations
+1. **Deterministic Gate**: Run `node scripts/verify_briefing.js --briefing workspace/briefings/briefing_YYYY-MM-DD.md --strict` to confirm `errors=0` (`URL_NOT_IN_SOURCES`, `ANCHOR_HREF_MISMATCH`, `SPONSOR_CONTENT`, `NO_STORIES_PARSED`) and audit warnings (`SHALLOW_NARRATIVE`, `REGION_MIX_DRIFT`, `UNVERIFIED_NUMBERS`, `INCOMPLETE_SYNTHESIS`).
+2. **Web Portal Compilation**: Run `node scripts/build_web_data.js` to emit `data/latest.json`, `data/archive.json`, `data/briefings/*.json`, and `briefing_data.js` across `data/`, `docs/data/`, and `web/data/`.
+3. **Idempotent Destination Sync**: Run `node scripts/sync_destinations.js --input data/latest.json` (or `scripts/sync_briefing_to_destinations.ps1`) to publish verified stories to Google Sheets (`Feed_Ledger`) and Notion (`412c9631-ecc0-809c-968f-d9e6ebcaac04` with URL/Headline deduplication and 1900-char block chunking).
+4. **Telemetry Update**: Record run metrics and next-run adjustments in `workspace/iteration_log.md`.

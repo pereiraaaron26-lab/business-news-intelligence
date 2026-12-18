@@ -1,8 +1,22 @@
 ﻿# Business News Analyst - Persistent Iteration Log
 
+## Pinned Calibration Rules
+- **4-Pillar Commercial Plumbing**: Maintain Primary/Secondary/Tertiary offtake, Gross-to-Net waterfall, Distributor ROIC, and Omnichannel conflict checks across Section 1 (Marketing) and Section 2 (Distribution & Sales).
+- **Moneycontrol Pro & FMCG Margin Defenses**: Keep Moneycontrol / MC Pro coverage and FMCG loyalty/pricing-tier shifts integrated into Sections 1, 2, and 4.
+- **Region Mix & Grounded Depth**: Target **7 India / 5 Global** (60% / 40%), `285–370w` 3-paragraph Phase A narratives on rich full-text stories, inverted-pyramid ledes (`<=35w`), active newsroom attribution (`said`), and zero AI-slop terminology.
+
 ## Run Date: 2026-11-06 (Iteration #3 Moneycontrol Pro Integration)
 - **Signal Rating**: 5/5 (Moneycontrol Pro Enabled)
 - **Adjustments for Next Run**:
   1. Ingest live Moneycontrol & Moneycontrol Pro coverage across Section 1 (Channel Economics/GTM checks), Section 2 (M&A deal metrics, corporate finance), and Section 4 (platform leverage).
   2. Maintain 4-Pillar Commercial Plumbing (Primary/Secondary/Tertiary offtake, Gross-to-Net waterfall, Distributor ROIC, Omnichannel conflict).
   3. Keep FMCG margin defenses & loyalty rewards program shifts permanently integrated into Section 1.
+
+## Run Date: 2026-12-18 (Automated Telemetry)
+- **Model**: gemini-3.5-flash
+- **Verification**: PASS (errors=0, warnings=0, exactUrls=12/12)
+- **Narrative Depth**: Avg 262w | Full-Text Avg 262w (0 shallow)
+- **Region Mix**: India 7 (58.3%) / Global 5 (41.7%)
+- **Signal Rating**: Pending human review (1-5)
+- **Auto-Adjustments for Next Run**:
+  1. Expand rich full-text Phase A narratives toward 285-350w across 3 paragraphs (last avg 262w, 0 shallow).

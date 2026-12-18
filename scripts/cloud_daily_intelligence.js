@@ -355,8 +355,74 @@ function readIterationRules() {
   const logPath = path.join(ROOT_DIR, 'workspace', 'iteration_log.md');
   if (!fs.existsSync(logPath)) return 'Standard 6-section calibration (60% India / 40% Global).';
   const content = fs.readFileSync(logPath, 'utf-8').trim();
-  const sections = content.split(/\r?\n(?=##\s+Run Date:)/);
-  return sections.slice(-5).join('\n\n').slice(0, 2000);
+  const pinnedMatch = content.match(/##\s+Pinned Calibration Rules[\s\S]*?(?=\r?\n##\s+Run Date:|$)/i);
+  const pinned = pinnedMatch ? pinnedMatch[0].trim() : '';
+  const runSections = content.split(/\r?\n(?=##\s+Run Date:)/).filter(s => /^##\s+Run Date:/i.test(s.trim()));
+  const recentRuns = runSections.slice(-4).join('\n\n');
+  return [pinned, recentRuns].filter(Boolean).join('\n\n').slice(0, 2400);
+}
+
+function buildAutoAdjustments(report) {
+  const adjustments = [];
+  const avgFull = report.depthMetrics?.averageFullTextWordCount || 0;
+  const shallow = report.depthMetrics?.shallowNarrativeCount || 0;
+  const globalPct = report.regionMix?.GlobalPct ?? 0;
+
+  if (shallow > 0 || avgFull < 275) {
+    adjustments.push(`Expand rich full-text Phase A narratives toward 285-350w across 3 paragraphs (last avg ${avgFull}w, ${shallow} shallow).`);
+  }
+  if (globalPct < 35) {
+    adjustments.push(`Increase Global story share toward 40% (5 of 12 stories; last Global=${globalPct}%).`);
+  } else if (globalPct > 48) {
+    adjustments.push(`Increase India story share toward 60% (7 of 12 stories; last Global=${globalPct}%).`);
+  }
+  if (report.warningCount > 0 && shallow === 0 && globalPct >= 35 && globalPct <= 48) {
+    adjustments.push(`Resolve remaining ${report.warningCount} verification warning(s): ${report.warnings.slice(0, 2).join('; ')}`);
+  }
+  if (adjustments.length === 0) {
+    adjustments.push('Maintain 7 India / 5 Global mix, 3-paragraph Phase A newsroom structure, and zero unverified claims.');
+  }
+  return adjustments;
+}
+
+function appendIterationTelemetry(runDate, report, meta = {}) {
+  const logPath = path.join(ROOT_DIR, 'workspace', 'iteration_log.md');
+  let content = fs.existsSync(logPath)
+    ? fs.readFileSync(logPath, 'utf-8')
+    : '# Business News Analyst - Persistent Iteration Log\n';
+
+  // Preserve any existing human Signal Rating if re-running on the same date
+  const sectionRegex = new RegExp(`##\\s+Run Date:\\s+${runDate}[^\\r\\n]*[\\s\\S]*?(?=\\r?\\n##\\s+Run Date:|$)`, 'i');
+  const existingMatch = content.match(sectionRegex);
+  let signalRating = 'Pending human review (1-5)';
+  if (existingMatch) {
+    const ratingLine = existingMatch[0].match(/-\s+\*\*Signal Rating\*\*:\s*([^\r\n]+)/i);
+    if (ratingLine && !/pending/i.test(ratingLine[1])) {
+      signalRating = ratingLine[1].trim();
+    }
+  }
+
+  const adjustments = buildAutoAdjustments(report);
+  const block = [
+    `## Run Date: ${runDate} (Automated Telemetry)`,
+    `- **Model**: ${meta.modelUsed || GEMINI_MODEL}`,
+    `- **Verification**: ${report.passed ? 'PASS' : 'FAIL'} (errors=${report.errorCount}, warnings=${report.warningCount}, exactUrls=${report.exactUrlMatches}/${report.totalStories})`,
+    `- **Narrative Depth**: Avg ${report.depthMetrics?.averageNarrativeWordCount || 0}w | Full-Text Avg ${report.depthMetrics?.averageFullTextWordCount || 0}w (${report.depthMetrics?.shallowNarrativeCount || 0} shallow)`,
+    `- **Region Mix**: India ${report.regionMix?.India || 0} (${report.regionMix?.IndiaPct || 0}%) / Global ${report.regionMix?.Global || 0} (${report.regionMix?.GlobalPct || 0}%)`,
+    `- **Signal Rating**: ${signalRating}`,
+    `- **Auto-Adjustments for Next Run**:`,
+    ...adjustments.map((adj, idx) => `  ${idx + 1}. ${adj}`)
+  ].join('\n');
+
+  if (existingMatch) {
+    content = content.replace(sectionRegex, block);
+  } else {
+    content = `${content.trimEnd()}\n\n${block}\n`;
+  }
+
+  fs.mkdirSync(path.dirname(logPath), { recursive: true });
+  fs.writeFileSync(logPath, content, 'utf-8');
+  return logPath;
 }
 
 function buildCandidatePack(articlesPayload) {
@@ -901,6 +967,9 @@ async function main() {
     fs.writeFileSync(targetBriefingPath, finalMarkdown, 'utf-8');
     console.log(`Saved verified briefing -> ${targetBriefingPath}`);
 
+    const logPath = appendIterationTelemetry(dateStamp, report, { modelUsed: pass1Model });
+    console.log(`Updated calibration telemetry -> ${logPath}`);
+
     // Step 5: Compile Web Data & Sync Portal Files
     console.log(`\n[Step 5/6] Compiling web data (build_web_data.js)...`);
     execSync(`node "${path.join(__dirname, 'build_web_data.js')}"`, { stdio: 'inherit' });
@@ -942,6 +1011,8 @@ module.exports = {
   ingestAllFeeds,
   resolveCandidatePlaceholders,
   compileRegex,
+  readIterationRules,
+  appendIterationTelemetry,
   buildGeminiPrompt,
   buildRepairPrompt,
   assembleFullBriefing,
