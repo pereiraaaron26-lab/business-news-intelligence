@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-18T08:37:41.559Z",
+  "generatedAt": "2026-12-18T08:48:07.588Z",
   "dateStamp": "2026-12-18",
   "sourceFeedsFile": "workspace/daily_inputs/vetted_feeds_2026-12-18.json",
   "stats": {
-    "rawFeedItems": 539,
-    "clustersWithCorroboration": 25,
+    "rawFeedItems": 540,
+    "clustersWithCorroboration": 24,
     "retainedTotal": 30,
     "sponsorBlockedTotal": 0,
-    "backfillSkippedTotal": 10,
-    "botBlockedTotal": 6,
+    "backfillSkippedTotal": 9,
+    "botBlockedTotal": 5,
     "schemaFoundCount": 29,
     "fullTextAvailableCount": 30,
     "paywalledCount": 0,
@@ -915,15 +915,15 @@
         {
           "source": "Hindu BusinessLine Markets",
           "region": "India",
-          "title": "Sillverton Industries IPO subscribed 4 times, Svatantra Microfin issue crosses 1x on final day",
-          "url": "https://www.thehindubusinessline.com/markets/sillverton-industries-ipo-subscribed-4-times-svatantra-microfin-issue-crosses-1x-on-final-day/article71830306.ece",
+          "title": "Carlsberg IPO Day 2 Live Updates: IPO sees full subscription",
+          "url": "https://www.thehindubusinessline.com/markets/carlsberg-ipo-day-2-subscription-status-live-news-updates/article71829753.ece",
           "credibilityTier": "Tier1_Editorial"
         },
         {
           "source": "Hindu BusinessLine Markets",
           "region": "India",
-          "title": "Carlsberg IPO Day 2 Live Updates: IPO sees full subscription",
-          "url": "https://www.thehindubusinessline.com/markets/carlsberg-ipo-day-2-subscription-status-live-news-updates/article71829753.ece",
+          "title": "Sillverton Industries IPO subscribed 4 times, Svatantra Microfin issue crosses 1x on final day",
+          "url": "https://www.thehindubusinessline.com/markets/sillverton-industries-ipo-subscribed-4-times-svatantra-microfin-issue-crosses-1x-on-final-day/article71830306.ece",
           "credibilityTier": "Tier1_Editorial"
         }
       ],
@@ -1806,6 +1806,16 @@
       "extractedWordCount": 89
     },
     {
+      "category": "Product",
+      "region": "India",
+      "source": "YourStory",
+      "title": "Artha Venture Fund closes Fund II at Rs 619 Cr",
+      "fetchStatus": "http-403",
+      "isBlocked": true,
+      "isPaywalled": false,
+      "extractedWordCount": 0
+    },
+    {
       "category": "Finance",
       "region": "Global",
       "source": "Reuters Business",
@@ -1820,26 +1830,6 @@
       "region": "Global",
       "source": "SEC Press Releases",
       "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
-      "fetchStatus": "http-403",
-      "isBlocked": true,
-      "isPaywalled": false,
-      "extractedWordCount": 0
-    },
-    {
-      "category": "Finance",
-      "region": "Global",
-      "source": "Reuters Business",
-      "title": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports",
-      "fetchStatus": "http-401",
-      "isBlocked": true,
-      "isPaywalled": false,
-      "extractedWordCount": 0
-    },
-    {
-      "category": "Strategy_Ops",
-      "region": "India",
-      "source": "MediaNama",
-      "title": "Amazon Pay India CEO Vikas Bansal quits to start his own venture",
       "fetchStatus": "http-403",
       "isBlocked": true,
       "isPaywalled": false,

@@ -2,15 +2,15 @@
   "passed": true,
   "totalStories": 12,
   "errorCount": 0,
-  "warningCount": 12,
+  "warningCount": 0,
   "exactUrlMatches": 12,
   "canonicalUrlMatches": 0,
   "missingUrls": 0,
   "depthMetrics": {
-    "averageNarrativeWordCount": 210,
-    "averageFullTextWordCount": 210,
+    "averageNarrativeWordCount": 262,
+    "averageFullTextWordCount": 262,
     "fullTextStories": 12,
-    "shallowNarrativeCount": 12
+    "shallowNarrativeCount": 0
   },
   "regionMix": {
     "India": 7,
@@ -19,212 +19,175 @@
     "GlobalPct": 41.7
   },
   "errors": [],
-  "warnings": [
-    "[SHALLOW_NARRATIVE] Story 1 (JLR India Localizes Defender Assembly in Pune to Dri): Phase A narrative is 235w (< 250w target despite 1000w full text)",
-    "[SHALLOW_NARRATIVE] Story 2 (Carlsberg Quantifies Commercial Lift of Early Brand ): Phase A narrative is 204w (< 250w target despite 1018w full text)",
-    "[SHALLOW_NARRATIVE] Story 3 (BigBasket Net Loss Widens 66% to Rs 3,073 Crore Amid): Phase A narrative is 224w (< 250w target despite 991w full text)",
-    "[SHALLOW_NARRATIVE] Story 4 (Sysco Finalizes $29 Billion Purchase of Jetro Restau): Phase A narrative is 199w (< 250w target despite 568w full text)",
-    "[SHALLOW_NARRATIVE] Story 5 (CRED Trims FY26 Operating Loss 46% to Rs 159 Crore a): Phase A narrative is 224w (< 250w target despite 500w full text)",
-    "[SHALLOW_NARRATIVE] Story 6 (Scout Motors Commits $800 Million to Build Electrifi): Phase A narrative is 193w (< 250w target despite 539w full text)",
-    "[SHALLOW_NARRATIVE] Story 7 (SEBI Board to Evaluate MII Leadership Tenure Caps, F): Phase A narrative is 224w (< 250w target despite 875w full text)",
-    "[SHALLOW_NARRATIVE] Story 8 (Chicago Fed President Warns AI Data Center Spend Cre): Phase A narrative is 198w (< 250w target despite 358w full text)",
-    "[SHALLOW_NARRATIVE] Story 9 (Meta Deploys Muse AI Agent in India Across 20 Mercha): Phase A narrative is 196w (< 250w target despite 753w full text)",
-    "[SHALLOW_NARRATIVE] Story 10 (Enterprise AI Token Costs Surge 10x as TCS and Gartn): Phase A narrative is 213w (< 250w target despite 1009w full text)",
-    "[SHALLOW_NARRATIVE] Story 11 (Mahanagar Gas Allocates Rs 1,800 Crore Capex to Targ): Phase A narrative is 198w (< 250w target despite 1079w full text)",
-    "[SHALLOW_NARRATIVE] Story 12 (Multibillion-Dollar US Airport Terminal Upgrades Fai): Phase A narrative is 208w (< 250w target despite 1025w full text)"
-  ],
+  "warnings": [],
   "stories": [
     {
       "index": 1,
       "section": "Marketing News",
-      "headline": "JLR India Localizes Defender Assembly in Pune to Drive Record 9,000-Unit Sales",
+      "headline": "JLR India Drives Defender Sales Growth Through Experiential Marketing and Local Pune Manufacturing",
       "url": "https://brandequity.economictimes.indiatimes.com/news/marketing/defender-banks-on-brand-experiences-and-local-storytelling-as-sales-rise-in-india/136829918",
       "urlMatchType": "exact",
       "matchedSource": "ET Brand Equity",
       "matchedRegion": "India",
       "fullTextAvailable": true,
-      "narrativeWordCount": 235,
-      "currencyClaimsChecked": 3,
+      "narrativeWordCount": 292,
+      "currencyClaimsChecked": 2,
       "unverifiedNumbers": [],
-      "findings": [
-        "[SHALLOW_NARRATIVE] Story 1 (JLR India Localizes Defender Assembly in Pune to Dri): Phase A narrative is 235w (< 250w target despite 1000w full text)"
-      ]
+      "findings": []
     },
     {
       "index": 2,
       "section": "Marketing News",
-      "headline": "Carlsberg Quantifies Commercial Lift of Early Brand Cues in Creator-Led Campaigns",
-      "url": "https://digiday.com/marketing/marketers-seeking-distinctive-ads-mull-limits-of-creator-led-production/",
+      "headline": "Walmart Tests Prestige Beauty Demand via FabFitFun Partnership in 3,000 Stores",
+      "url": "https://www.modernretail.co/marketing/how-walmart-is-testing-the-premium-beauty-proposition/",
       "urlMatchType": "exact",
       "matchedSource": "Modern Retail",
       "matchedRegion": "Global",
       "fullTextAvailable": true,
-      "narrativeWordCount": 204,
-      "currencyClaimsChecked": 1,
+      "narrativeWordCount": 252,
+      "currencyClaimsChecked": 2,
       "unverifiedNumbers": [],
-      "findings": [
-        "[SHALLOW_NARRATIVE] Story 2 (Carlsberg Quantifies Commercial Lift of Early Brand ): Phase A narrative is 204w (< 250w target despite 1018w full text)"
-      ]
+      "findings": []
     },
     {
       "index": 3,
       "section": "Distribution & Sales",
-      "headline": "BigBasket Net Loss Widens 66% to Rs 3,073 Crore Amid Quick-Commerce Market Share Erosion",
-      "url": "https://www.moneycontrol.com/news/business/tata-s-bigbasket-predicament-losses-mount-to-rs-3-073-crore-as-quick-commerce-rivals-race-ahead-14106998.html",
+      "headline": "L Catterton Leads ₹330 Crore Funding Round in Logistics Startup Prozo",
+      "url": "https://www.moneycontrol.com/news/business/startup/l-catterton-leads-rs-330-crore-funding-round-in-logistics-startup-prozo-14106947.html",
       "urlMatchType": "exact",
       "matchedSource": "Moneycontrol",
       "matchedRegion": "India",
       "fullTextAvailable": true,
-      "narrativeWordCount": 224,
-      "currencyClaimsChecked": 7,
+      "narrativeWordCount": 267,
+      "currencyClaimsChecked": 1,
       "unverifiedNumbers": [],
-      "findings": [
-        "[SHALLOW_NARRATIVE] Story 3 (BigBasket Net Loss Widens 66% to Rs 3,073 Crore Amid): Phase A narrative is 224w (< 250w target despite 991w full text)"
-      ]
+      "findings": []
     },
     {
       "index": 4,
       "section": "Distribution & Sales",
-      "headline": "Sysco Finalizes $29 Billion Purchase of Jetro Restaurant Depot After FTC Clearance",
+      "headline": "Sysco Completes $29 Billion Acquisition of Jetro Restaurant Depot After FTC Clearance",
       "url": "https://www.freightwaves.com/news/sysco-closes-29b-deal-following-8-month-ftc-probe",
       "urlMatchType": "exact",
       "matchedSource": "FreightWaves",
       "matchedRegion": "Global",
       "fullTextAvailable": true,
-      "narrativeWordCount": 199,
-      "currencyClaimsChecked": 7,
+      "narrativeWordCount": 269,
+      "currencyClaimsChecked": 6,
       "unverifiedNumbers": [],
-      "findings": [
-        "[SHALLOW_NARRATIVE] Story 4 (Sysco Finalizes $29 Billion Purchase of Jetro Restau): Phase A narrative is 199w (< 250w target despite 568w full text)"
-      ]
+      "findings": []
     },
     {
       "index": 5,
       "section": "Product News",
-      "headline": "CRED Trims FY26 Operating Loss 46% to Rs 159 Crore as Annualized ARPU Crosses Rs 2,000",
-      "url": "https://inc42.com/buzz/cred-slashes-fy26-operating-loss-46-to-%E2%82%B9159-cr-revenue-up-4/",
+      "headline": "Dream11 Pivots Away from Real-Money Gaming to Launch AI Platform for Sports Fans",
+      "url": "https://inc42.com/buzz/dream11-to-begin-new-innings-with-ai-platform-for-sports-fans/",
       "urlMatchType": "exact",
       "matchedSource": "Inc42",
       "matchedRegion": "India",
       "fullTextAvailable": true,
-      "narrativeWordCount": 224,
-      "currencyClaimsChecked": 9,
+      "narrativeWordCount": 257,
+      "currencyClaimsChecked": 0,
       "unverifiedNumbers": [],
-      "findings": [
-        "[SHALLOW_NARRATIVE] Story 5 (CRED Trims FY26 Operating Loss 46% to Rs 159 Crore a): Phase A narrative is 224w (< 250w target despite 500w full text)"
-      ]
+      "findings": []
     },
     {
       "index": 6,
       "section": "Product News",
-      "headline": "Scout Motors Commits $800 Million to Build Electrified Audi Vehicles in South Carolina",
+      "headline": "Scout Motors Expands South Carolina Plant to Build Off-Road Audi EV for U.S. Market",
       "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
       "urlMatchType": "exact",
       "matchedSource": "TechCrunch",
       "matchedRegion": "Global",
       "fullTextAvailable": true,
-      "narrativeWordCount": 193,
-      "currencyClaimsChecked": 3,
+      "narrativeWordCount": 255,
+      "currencyClaimsChecked": 4,
       "unverifiedNumbers": [],
-      "findings": [
-        "[SHALLOW_NARRATIVE] Story 6 (Scout Motors Commits $800 Million to Build Electrifi): Phase A narrative is 193w (< 250w target despite 539w full text)"
-      ]
+      "findings": []
     },
     {
       "index": 7,
       "section": "Finance",
-      "headline": "SEBI Board to Evaluate MII Leadership Tenure Caps, FPI Relief, and SME IPO Reforms",
+      "headline": "SEBI Board Evaluates MII Tenure Limits, FPI Disclosure Relief, and SME IPO Overhaul",
       "url": "https://www.moneycontrol.com/news/business/markets/sebi-board-to-take-up-exchange-ceo-tenure-fpi-disclosure-relief-sme-ipo-framework-review-among-key-proposals-14106782.html",
       "urlMatchType": "exact",
       "matchedSource": "Moneycontrol",
       "matchedRegion": "India",
       "fullTextAvailable": true,
-      "narrativeWordCount": 224,
-      "currencyClaimsChecked": 4,
+      "narrativeWordCount": 292,
+      "currencyClaimsChecked": 5,
       "unverifiedNumbers": [],
-      "findings": [
-        "[SHALLOW_NARRATIVE] Story 7 (SEBI Board to Evaluate MII Leadership Tenure Caps, F): Phase A narrative is 224w (< 250w target despite 875w full text)"
-      ]
+      "findings": []
     },
     {
       "index": 8,
       "section": "Finance",
-      "headline": "Chicago Fed President Warns AI Data Center Spend Creates Persistent Demand Inflation",
-      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "headline": "Small Businesses Deploy Prediction Markets to Hedge Operating Risks Amid Liquidity Constraints",
+      "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
       "urlMatchType": "exact",
       "matchedSource": "CNBC Finance & Deals",
       "matchedRegion": "Global",
       "fullTextAvailable": true,
-      "narrativeWordCount": 198,
+      "narrativeWordCount": 255,
       "currencyClaimsChecked": 0,
       "unverifiedNumbers": [],
-      "findings": [
-        "[SHALLOW_NARRATIVE] Story 8 (Chicago Fed President Warns AI Data Center Spend Cre): Phase A narrative is 198w (< 250w target despite 358w full text)"
-      ]
+      "findings": []
     },
     {
       "index": 9,
       "section": "Technology",
-      "headline": "Meta Deploys Muse AI Agent in India Across 20 Merchant Partners via Open Protocol",
+      "headline": "Meta Launches Personal AI Agent Muse in India with 20 Brand Partners and Poppy Protocol",
       "url": "https://www.moneycontrol.com/artificial-intelligence/ai-agents-like-muse-a-different-paradigm-than-chatbots-india-incredibly-important-for-adoption-meta-s-vishal-shah-article-14106988.html",
       "urlMatchType": "exact",
       "matchedSource": "Moneycontrol",
       "matchedRegion": "India",
       "fullTextAvailable": true,
-      "narrativeWordCount": 196,
+      "narrativeWordCount": 266,
       "currencyClaimsChecked": 2,
       "unverifiedNumbers": [],
-      "findings": [
-        "[SHALLOW_NARRATIVE] Story 9 (Meta Deploys Muse AI Agent in India Across 20 Mercha): Phase A narrative is 196w (< 250w target despite 753w full text)"
-      ]
+      "findings": []
     },
     {
       "index": 10,
       "section": "Technology",
-      "headline": "Enterprise AI Token Costs Surge 10x as TCS and Gartner Highlight Margin Friction",
+      "headline": "Enterprise AI Token Costs Surge 5x to 10x, Prompting Stricter Operational Guardrails",
       "url": "https://www.moneycontrol.com/artificial-intelligence/ai-is-paying-off-for-businesses-but-scaling-it-is-proving-expensive-article-14106977.html",
       "urlMatchType": "exact",
       "matchedSource": "Moneycontrol",
       "matchedRegion": "India",
       "fullTextAvailable": true,
-      "narrativeWordCount": 213,
+      "narrativeWordCount": 260,
       "currencyClaimsChecked": 3,
       "unverifiedNumbers": [],
-      "findings": [
-        "[SHALLOW_NARRATIVE] Story 10 (Enterprise AI Token Costs Surge 10x as TCS and Gartn): Phase A narrative is 213w (< 250w target despite 1009w full text)"
-      ]
+      "findings": []
     },
     {
       "index": 11,
       "section": "Strategy & Business Ops",
-      "headline": "Mahanagar Gas Allocates Rs 1,800 Crore Capex to Target 25% Renewable Revenue Share",
+      "headline": "Mahanagar Gas Targets ₹1,800 Crore FY28 Capex, Sees No Further CNG Price Hikes",
       "url": "https://www.moneycontrol.com/news/business/mahanagar-gas-sees-no-further-cng-png-price-hikes-targets-rs-1-800-crore-capex-in-fy28-says-md-14107006.html",
       "urlMatchType": "exact",
       "matchedSource": "Moneycontrol",
       "matchedRegion": "India",
       "fullTextAvailable": true,
-      "narrativeWordCount": 198,
-      "currencyClaimsChecked": 3,
+      "narrativeWordCount": 267,
+      "currencyClaimsChecked": 2,
       "unverifiedNumbers": [],
-      "findings": [
-        "[SHALLOW_NARRATIVE] Story 11 (Mahanagar Gas Allocates Rs 1,800 Crore Capex to Targ): Phase A narrative is 198w (< 250w target despite 1079w full text)"
-      ]
+      "findings": []
     },
     {
       "index": 12,
       "section": "Strategy & Business Ops",
-      "headline": "Multibillion-Dollar US Airport Terminal Upgrades Fail to Curb Flight Delay Rates",
-      "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+      "headline": "Stellantis Denies Capital Raise and Supplier Payment Deferrals Amid Stock Lows",
+      "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
       "urlMatchType": "exact",
       "matchedSource": "CNBC World Business",
       "matchedRegion": "Global",
       "fullTextAvailable": true,
-      "narrativeWordCount": 208,
-      "currencyClaimsChecked": 2,
+      "narrativeWordCount": 215,
+      "currencyClaimsChecked": 1,
       "unverifiedNumbers": [],
-      "findings": [
-        "[SHALLOW_NARRATIVE] Story 12 (Multibillion-Dollar US Airport Terminal Upgrades Fai): Phase A narrative is 208w (< 250w target despite 1025w full text)"
-      ]
+      "findings": []
     }
   ]
 }

@@ -1,7 +1,7 @@
 # Grounded Article Candidates & SEO Schema Report (2026-12-18)
-Generated UTC: 2026-12-18T08:37:41.559Z
-Raw Feeds: 539 | Corroborated Clusters: 25 | Retained: 30 | Sponsor-Blocked: 0 | Backfill-Skipped: 10
-Schema (JSON-LD): 29/30 | Full Text: 30/30 | Paywalled: 0 | Bot-Blocked (total tried): 6 | Bylined: 29
+Generated UTC: 2026-12-18T08:48:07.588Z
+Raw Feeds: 540 | Corroborated Clusters: 24 | Retained: 30 | Sponsor-Blocked: 0 | Backfill-Skipped: 9
+Schema (JSON-LD): 29/30 | Full Text: 30/30 | Paywalled: 0 | Bot-Blocked (total tried): 5 | Bylined: 29
 Google News Resolved: 1/1 | Region Mix: India 18 (60%) / Global 12 (40%)
 
 ## Marketing (5 candidates)
