@@ -65,8 +65,8 @@ function parseBriefingStories(markdown) {
       let anchorText = '';
       let href = '';
 
-      // Supports both [Source | Date | URL] and [Source | Region | Date | URL]
-      const metaLineMatch = sChunk.match(/\*\s+\*\*\[Source[^\]]*\]\*\*:\s*([^\r\n]+)/i);
+      // Supports both [Source | Date | URL] and [Source | Region | Date | URL], with * or - bullets
+      const metaLineMatch = sChunk.match(/[-*]?\s*\*\*\[?Source[^\]:\r\n]*\]?\*\*:\s*([^\r\n]+)/i);
       if (metaLineMatch) {
         const line = metaLineMatch[1];
         const parts = line.split('|').map(p => p.trim());

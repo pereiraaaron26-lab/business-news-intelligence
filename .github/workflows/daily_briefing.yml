@@ -59,6 +59,16 @@ jobs:
           fi
           node scripts/cloud_daily_intelligence.js $FLAGS
 
+      - name: Upload Verification Debug Artifacts on Failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-briefing-debug
+          path: |
+            workspace/briefings/*.rejected.md
+            workspace/daily_inputs/verification_*.json
+          if-no-files-found: ignore
+
       - name: Commit and Push Updated Briefings & Web Assets
         run: |
           git config --global user.name "Antigravity Cloud Analyst"

@@ -383,10 +383,10 @@ Calibration Notes from iteration_log.md:
 ${iterationRules}
 
 STRICT GROUNDING & ANTI-HALLUCINATION RULES (MANDATORY):
-1. Select **8 to 12 genuinely material, non-duplicate stories** across the 6 functional sections below targeting **~60% India / ~40% Global**. Do NOT force weak filler into quiet sections.
-2. **NO INVENTED URLs**: On the source line for EVERY story, output ONLY the exact placeholder token \`[[CANDIDATE_ID]]\` like:
+1. **STRICT QUOTA (10 TO 12 STORIES TOTAL)**: Select **at most 10 to 12 genuinely material, non-duplicate stories TOTAL across all 6 sections** (roughly 1–2 stories per section, targeting ~60% India / ~40% Global). Do NOT output more than 12 stories total, and do NOT force weak filler into quiet sections.
+2. **NO INVENTED URLs**: On the source line for EVERY story, output the EXACT double-bracket token \`[[CANDIDATE_ID]]\` alone after the colon, like:
    \`* **[Source | Region | Date | URL]**: [[MKT-01]]\`
-   Our pipeline replaces \`[[CANDIDATE_ID]]\` with the verified canonical URL from disk.
+   Do NOT write single brackets \`[MKT-01]\` and do NOT write raw \`https://\` URLs. Our pipeline replaces \`[[CANDIDATE_ID]]\` with the verified canonical URL from disk.
 3. **STRICT FACT & NUMBER GROUNDING**:
    - Every rupee/dollar figure, percentage, executive name, company action, and date MUST come verbatim from the candidate's \`summary\`, \`articleBody\`, or \`corroboratingSources\`.
    - Never convert currencies unless the article explicitly states both currencies. Never invent unstated multiples, percentages, or company names.
@@ -478,7 +478,8 @@ async function generateBriefingWithGemini(articlesPayload, iterationRules) {
 }
 
 /**
- * Deterministically replaces [[CANDIDATE_ID]] tokens with exact verified canonical metadata & URL.
+ * Deterministically replaces [[CANDIDATE_ID]] (or single-bracket/bare candidate IDs on source lines)
+ * with exact verified canonical metadata & URL.
  */
 function resolveCandidatePlaceholders(markdown, articlesPayload) {
   const byId = new Map();
@@ -486,17 +487,43 @@ function resolveCandidatePlaceholders(markdown, articlesPayload) {
     byId.set(a.candidateId.toUpperCase(), a);
   }
   const unresolved = [];
-  const resolved = markdown.replace(/\[\[([A-Z]+-\d+)\]\]/g, (full, rawId) => {
+  const replaceLineToken = (linePrefix, rawId, originalToken) => {
     const rec = byId.get(rawId.toUpperCase());
     if (!rec) {
       unresolved.push(rawId);
-      return full;
+      return originalToken;
     }
     const cleanDate = (rec.datePublished || rec.publishedAt || dateStamp).slice(0, 10);
     const url = rec.canonicalUrl || rec.rawFeedUrl;
+    // If Gemini already wrote "Source | Region | Date | " before the token, only emit the markdown link
+    if (linePrefix && linePrefix.includes('|')) {
+      return `[${url}](${url})`;
+    }
     return `${rec.source} | ${rec.region} | ${cleanDate} | [${url}](${url})`;
+  };
+
+  // First pass: line-aware replacement for double-bracket [[ID]], single-bracket [ID], or bare ID on Source lines
+  const lines = markdown.split(/\r?\n/);
+  const outLines = lines.map(line => {
+    if (/^\s*[-*]?\s*\*\*\[?Source/i.test(line)) {
+      const colonIdx = line.indexOf(':');
+      if (colonIdx !== -1) {
+        const beforeColon = line.slice(0, colonIdx + 1);
+        let afterColon = line.slice(colonIdx + 1);
+        if (/\[\[([A-Z]+-\d+)\]\]/.test(afterColon)) {
+          afterColon = afterColon.replace(/\[\[([A-Z]+-\d+)\]\]/g, (m, id) => replaceLineToken(afterColon.slice(0, afterColon.indexOf(m)), id, m));
+        } else if (/\[([A-Z]+-\d+)\](?!\()/.test(afterColon)) {
+          afterColon = afterColon.replace(/\[([A-Z]+-\d+)\](?!\()/g, (m, id) => replaceLineToken(afterColon.slice(0, afterColon.indexOf(m)), id, m));
+        } else if (/\b((?:MKT|DIST|PROD|FIN|TECH|OPS)-\d+)\b/i.test(afterColon)) {
+          afterColon = afterColon.replace(/`?\b((?:MKT|DIST|PROD|FIN|TECH|OPS)-\d+)\b`?/gi, (m, id) => replaceLineToken(afterColon.slice(0, afterColon.indexOf(m)), id, m));
+        }
+        return `${beforeColon}${afterColon}`;
+      }
+    }
+    return line.replace(/\[\[([A-Z]+-\d+)\]\]/g, (full, rawId) => replaceLineToken('', rawId, full));
   });
-  return { markdown: resolved, unresolved };
+
+  return { markdown: outLines.join('\n'), unresolved };
 }
 
 async function main() {
@@ -640,6 +667,8 @@ async function main() {
     fs.writeFileSync(reportPath, JSON.stringify(report, null, 2), 'utf-8');
     console.log(`Verification: ${report.passed ? 'PASS' : 'FAIL'} (errors=${report.errorCount}, warnings=${report.warningCount}, exactUrls=${report.exactUrlMatches}/${report.totalStories})`);
     if (!report.passed) {
+      console.error('Verification Errors Sample:');
+      report.errors.slice(0, 10).forEach(e => console.error(`  - ${e}`));
       const draftPath = targetBriefingPath.replace(/\.md$/, '.rejected.md');
       fs.writeFileSync(draftPath, resolvedMarkdown, 'utf-8');
       throw new Error(`Briefing failed verification (${report.errorCount} errors). Saved draft to ${draftPath}. See ${reportPath}.`);
