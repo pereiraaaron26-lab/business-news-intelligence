@@ -6,6 +6,9 @@ const state = {
   archive: [],
   activeEditionId: null,
   latestEditionId: null,
+  latestGeneratedAt: null,
+  lastUpdateCheckAt: 0,
+  pendingLatest: null,
   data: null,
   filteredStories: [],
   activeCat: 'all',
@@ -114,6 +117,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   initTheme();
   await loadInitialData();
   setupEvents();
+  setupAutoRefresh();
   renderAll();
 });
 
@@ -191,9 +195,12 @@ function toggleTheme() {
 /* =====================================================================
    Data Loading & Archive Switching
    ===================================================================== */
-async function fetchJsonSafe(url) {
+async function fetchJsonSafe(url, bustCache = false) {
   try {
-    const res = await fetch(url, { cache: 'no-cache' });
+    const targetUrl = bustCache
+      ? `${url}${url.includes('?') ? '&' : '?'}t=${Date.now()}`
+      : url;
+    const res = await fetch(targetUrl, { cache: 'no-store' });
     if (!res.ok) return null;
     return await res.json();
   } catch {
@@ -202,15 +209,16 @@ async function fetchJsonSafe(url) {
 }
 
 async function loadInitialData() {
-  const archiveFromNet = await fetchJsonSafe('data/archive.json');
+  const archiveFromNet = await fetchJsonSafe('data/archive.json', true);
   state.archive = Array.isArray(archiveFromNet)
     ? archiveFromNet
     : (Array.isArray(window.BUSINESS_INTELLIGENCE_ARCHIVE) ? window.BUSINESS_INTELLIGENCE_ARCHIVE : []);
 
-  const latestFromNet = await fetchJsonSafe('data/latest.json');
+  const latestFromNet = await fetchJsonSafe('data/latest.json', true);
   const latestFallback = window.BUSINESS_INTELLIGENCE_DATA || null;
   const latestData = latestFromNet || latestFallback;
   state.latestEditionId = latestData?.briefingId || state.archive[0]?.id || null;
+  state.latestGeneratedAt = latestData?.generatedAt || null;
 
   const urlParams = new URLSearchParams(window.location.search);
   const requestedDate = urlParams.get('date');
@@ -235,7 +243,7 @@ async function loadInitialData() {
 async function loadEditionData(editionId) {
   if (!editionId) return null;
   if (editionId === state.latestEditionId) {
-    const netLatest = await fetchJsonSafe('data/latest.json');
+    const netLatest = await fetchJsonSafe('data/latest.json', true);
     if (netLatest) return netLatest;
     if (window.BUSINESS_INTELLIGENCE_DATA?.briefingId === editionId) {
       return window.BUSINESS_INTELLIGENCE_DATA;
@@ -791,6 +799,67 @@ function supportsTopLayerExit() {
   return Boolean(window.CSS?.supports?.('overlay', 'auto') && canTransitionDisplay());
 }
 
+function applyLatestUpdate(latestData) {
+  if (!latestData) return;
+  const wasViewingLatest = !state.activeEditionId || state.activeEditionId === state.latestEditionId;
+
+  state.latestEditionId = latestData.briefingId || state.latestEditionId;
+  state.latestGeneratedAt = latestData.generatedAt || state.latestGeneratedAt;
+
+  if (wasViewingLatest) {
+    state.data = latestData;
+    state.activeEditionId = state.latestEditionId;
+    state.activeSignal = 'all';
+    if (!(latestData.stories || []).some(s => Boolean(s.region))) {
+      state.activeRegion = 'all';
+    }
+  }
+
+  populateArchiveSelect();
+  renderAll();
+}
+
+async function checkForLatestUpdate(force = false) {
+  const now = Date.now();
+  if (!force && now - state.lastUpdateCheckAt < 60000) return;
+  state.lastUpdateCheckAt = now;
+
+  const latestFromNet = await fetchJsonSafe('data/latest.json', true);
+  if (!latestFromNet) return;
+
+  const idChanged = latestFromNet.briefingId && latestFromNet.briefingId !== state.latestEditionId;
+  const genChanged = latestFromNet.generatedAt && latestFromNet.generatedAt !== state.latestGeneratedAt;
+  if (!idChanged && !genChanged) return;
+
+  const archiveFromNet = await fetchJsonSafe('data/archive.json', true);
+  if (Array.isArray(archiveFromNet)) {
+    state.archive = archiveFromNet;
+  }
+
+  if (dom.readerDialog?.open) {
+    state.pendingLatest = latestFromNet;
+    return;
+  }
+
+  applyLatestUpdate(latestFromNet);
+}
+
+function setupAutoRefresh() {
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') {
+      checkForLatestUpdate(false);
+    }
+  });
+  window.addEventListener('focus', () => {
+    checkForLatestUpdate(false);
+  });
+  setInterval(() => {
+    if (document.visibilityState === 'visible') {
+      checkForLatestUpdate(true);
+    }
+  }, 10 * 60 * 1000);
+}
+
 async function closeReaderDialog() {
   const dialog = dom.readerDialog;
   if (!dialog || !dialog.open) return;
@@ -821,6 +890,14 @@ function setupReaderEvents() {
   dialog.addEventListener('cancel', (event) => {
     event.preventDefault();
     closeReaderDialog();
+  });
+
+  dialog.addEventListener('close', () => {
+    if (state.pendingLatest) {
+      const pending = state.pendingLatest;
+      state.pendingLatest = null;
+      applyLatestUpdate(pending);
+    }
   });
 
   // Light-dismiss fallback for browsers without native `closedby` (e.g. Safari)

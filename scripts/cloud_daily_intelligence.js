@@ -46,9 +46,20 @@ const INGEST_ONLY = process.argv.includes('--ingest-only');
 const SKIP_SYNC = process.argv.includes('--skip-sync');
 const REUSE_INPUTS = process.argv.includes('--reuse-inputs');
 
+const BRIEFING_TIMEZONE = process.env.BRIEFING_TIMEZONE || 'Asia/Kolkata';
 const today = new Date();
-const dateStamp = today.toISOString().split('T')[0];
-const formattedDate = today.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+const dateStamp = new Intl.DateTimeFormat('en-CA', {
+  timeZone: BRIEFING_TIMEZONE,
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit'
+}).format(today);
+const formattedDate = new Intl.DateTimeFormat('en-US', {
+  timeZone: BRIEFING_TIMEZONE,
+  month: 'long',
+  day: 'numeric',
+  year: 'numeric'
+}).format(today);
 const cutoffMs = Date.now() - HOURS_LOOKBACK * 60 * 60 * 1000;
 
 const BROWSER_UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36';

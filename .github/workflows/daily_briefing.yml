@@ -1,9 +1,12 @@
-name: 10 AM Daily Business Intelligence Automation
+name: Daily Business Intelligence Automation
 
 on:
   schedule:
-    # 04:30 UTC = 10:00 AM IST (Indian Standard Time, UTC+5:30)
-    - cron: '30 4 * * *'
+    # Off-peak UTC minutes (avoid :00/:30 runner spikes); idempotency guard skips duplicates:
+    # 01:17 UTC = 06:47 AM IST | 01:47 UTC = 07:17 AM IST | 04:17 UTC = 09:47 AM IST
+    - cron: '17 1 * * *'
+    - cron: '47 1 * * *'
+    - cron: '17 4 * * *'
   workflow_dispatch:
     inputs:
       ingest_only:
@@ -13,6 +16,11 @@ on:
         type: boolean
       skip_sync:
         description: 'Skip pushing to Google Sheets and Notion'
+        required: false
+        default: false
+        type: boolean
+      skip_if_exists:
+        description: 'Skip run if today (IST) already has a verified briefing on main'
         required: false
         default: false
         type: boolean
@@ -38,17 +46,34 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Check Daily Idempotency (IST)
+        id: guard
+        run: |
+          TODAY_IST=$(TZ='Asia/Kolkata' date +%Y-%m-%d)
+          BRIEFING_FILE="workspace/briefings/briefing_${TODAY_IST}.md"
+          echo "today_ist=$TODAY_IST" >> "$GITHUB_OUTPUT"
+          echo "briefing_file=$BRIEFING_FILE" >> "$GITHUB_OUTPUT"
+          if [ -f "$BRIEFING_FILE" ] && { [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.skip_if_exists }}" = "true" ]; }; then
+            echo "Verified briefing already exists for $TODAY_IST ($BRIEFING_FILE); skipping duplicate run."
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Setup Node.js
+        if: steps.guard.outputs.should_run == 'true'
         uses: actions/setup-node@v4
         with:
           node-version: 20
 
       - name: Execute Cloud Daily Intelligence Pipeline
+        if: steps.guard.outputs.should_run == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           SHEETS_WEBHOOK_URL: ${{ secrets.SHEETS_WEBHOOK_URL }}
           MC_PRO_COOKIE: ${{ secrets.MC_PRO_COOKIE }}
+          BRIEFING_TIMEZONE: Asia/Kolkata
         run: |
           FLAGS=""
           if [ "${{ inputs.ingest_only }}" = "true" ]; then
@@ -70,6 +95,7 @@ jobs:
           if-no-files-found: ignore
 
       - name: Commit and Push Updated Briefings & Web Assets
+        if: steps.guard.outputs.should_run == 'true'
         run: |
           git config --global user.name "Antigravity Cloud Analyst"
           git config --global user.email "analyst@antigravity.internal"
@@ -78,17 +104,21 @@ jobs:
             echo "No new briefings or inputs to commit."
           else
             git commit -m "chore(briefing): daily business intelligence update [skip ci]"
+            git pull --rebase origin main
             git push origin main
           fi
 
       - name: Setup Pages
+        if: steps.guard.outputs.should_run == 'true'
         uses: actions/configure-pages@v4
 
       - name: Upload Pages Artifact
+        if: steps.guard.outputs.should_run == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: 'docs'
 
       - name: Deploy to GitHub Pages
+        if: steps.guard.outputs.should_run == 'true'
         id: deployment
         uses: actions/deploy-pages@v4
