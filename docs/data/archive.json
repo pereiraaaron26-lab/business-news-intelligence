@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-19",
+    "date": "December 19, 2026",
+    "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
+    "totalStories": 12,
+    "averageWordCount": 336,
+    "regionMix": {
+      "India": 7,
+      "Global": 5
+    },
+    "macroThemes": [
+      "Macroeconomic Cost Pressures and Central Bank Responses: Federal Reserve officials identified persistent capital expenditures in artificial intelligence infrastructure as a primary driver of macroeconomic inflation, prompting a benchmark interest rate increase to between 4% and 4.25%. Concurrently, US core producer price inflation reached 4.9% due to persistent supply bottlenecks and import tariffs, raising capital borrowing costs across industrial sectors.",
+      "Digital Distribution and AI Intermediaries: Artificial intelligence engines and large language models emerged as primary discovery intermediaries during the holiday shopping season, shifting consumer research away from traditional search ads and brand websites. In India, the IRDAI advanced digital distribution reforms through the beta launch of Bima Sugam, allowing consumers to compare motor insurance policies across 12 carriers without intermediary broker commissions.",
+      "Enterprise Restructuring and Strategic Portfolio Shifts: Founder Nitish Mittersain resigned from the board of Nazara Technologies following an acquisition-driven global expansion that lifted Q2 FY27 revenue to Rs 803 crore. Simultaneously, Scout Motors expanded its South Carolina factory investment by $800 million to contract-manufacture off-road Audi vehicles in the United States, insulating operations from vehicle import tariffs."
+    ]
+  },
+  {
     "id": "2026-12-18",
     "date": "December 18, 2026",
     "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",

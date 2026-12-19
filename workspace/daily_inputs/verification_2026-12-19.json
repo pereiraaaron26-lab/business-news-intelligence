@@ -1,0 +1,208 @@
+{
+  "passed": true,
+  "totalStories": 12,
+  "errorCount": 0,
+  "warningCount": 4,
+  "exactUrlMatches": 12,
+  "canonicalUrlMatches": 0,
+  "missingUrls": 0,
+  "depthMetrics": {
+    "averageNarrativeWordCount": 336,
+    "averageFullTextWordCount": 336,
+    "fullTextStories": 12,
+    "shallowNarrativeCount": 3
+  },
+  "regionMix": {
+    "India": 7,
+    "IndiaPct": 58.3,
+    "Global": 5,
+    "GlobalPct": 41.7
+  },
+  "errors": [],
+  "warnings": [
+    "[SHALLOW_NARRATIVE] Story 4 (US Core Producer Inflation Reaches 4.9% as AI Supply): Phase A narrative is 161w (< 250w target despite 432w full text)",
+    "[UNVERIFIED_NUMBERS] Story 7 (Battery Smart Files Draft Papers for Rs 1,650 Crore ): figures not found in source text -> Rs 1,272 crore",
+    "[SHALLOW_NARRATIVE] Story 9 (Boutique AI-Native IT Services Providers Challenge D): Phase A narrative is 151w (< 250w target despite 897w full text)",
+    "[SHALLOW_NARRATIVE] Story 11 (Nazara Technologies Founder Resigns from Board Follo): Phase A narrative is 220w (< 250w target despite 778w full text)"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "section": "Marketing News",
+      "headline": "Purplle Approaches Rs 2,000 Crore Revenue Threshold in FY26 as Net Losses Expand to Rs 97 Crore",
+      "url": "https://entrackr.com/fintrackr/purplle-nears-rs-2000-cr-revenue-threshold-in-fy26-losses-widen-41-12921139",
+      "urlMatchType": "exact",
+      "matchedSource": "Entrackr",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 265,
+      "currencyClaimsChecked": 21,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 2,
+      "section": "Marketing News",
+      "headline": "Generative AI Assistants Shift Holiday Discovery Workflows Away from Traditional Search Ads and Brand Sites",
+      "url": "https://www.adweek.com/brand-marketing/ai-is-the-new-holiday-tastemaker/",
+      "urlMatchType": "exact",
+      "matchedSource": "Adweek",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 316,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 3,
+      "section": "Distribution & Sales",
+      "headline": "India Launches Bima Sugam Beta Engine as IRDAI Enforces Direct-to-Consumer Insurance Distribution Reforms",
+      "url": "https://www.moneycontrol.com/news/business/insurance/insurance-outlook-2027-how-bima-sugam-ai-and-distribution-reforms-can-bring-more-indians-under-protection-14107160.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Moneycontrol",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 316,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 4,
+      "section": "Distribution & Sales",
+      "headline": "US Core Producer Inflation Reaches 4.9% as AI Supply Demand Shocks and Tariff Costs Pressure Supply Chains",
+      "url": "https://www.cfodive.com/news/core-producer-prices-rise-49-spurred-tariffs-ai-supply-shocks-fed-federal-reserve/885972/",
+      "urlMatchType": "exact",
+      "matchedSource": "Supply Chain Dive",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 161,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 4 (US Core Producer Inflation Reaches 4.9% as AI Supply): Phase A narrative is 161w (< 250w target despite 432w full text)"
+      ]
+    },
+    {
+      "index": 5,
+      "section": "Product News",
+      "headline": "India Executes First International Commercial Flight Powered by Domestic Sustainable Aviation Fuel",
+      "url": "https://www.thehindubusinessline.com/economy/logistics/india-launches-first-international-commercial-flight-powered-by-saf/article71831531.ece",
+      "urlMatchType": "exact",
+      "matchedSource": "Hindu BusinessLine Companies",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 323,
+      "currencyClaimsChecked": 1,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 6,
+      "section": "Product News",
+      "headline": "VW Spinoff Scout Motors Expands South Carolina Plant with $800 Million to Manufacture US Audi Vehicles",
+      "url": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+      "urlMatchType": "exact",
+      "matchedSource": "TechCrunch",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 599,
+      "currencyClaimsChecked": 3,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 7,
+      "section": "Finance",
+      "headline": "Battery Smart Files Draft Papers for Rs 1,650 Crore Public Offering to Fund Expansion and Debt Paydown",
+      "url": "https://www.moneycontrol.com/news/business/ipo/tiger-global-backed-battery-smart-files-draft-papers-for-rs-1-650-crore-ipo-14107396.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Moneycontrol",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 318,
+      "currencyClaimsChecked": 16,
+      "unverifiedNumbers": [
+        "Rs 1,272 crore"
+      ],
+      "findings": [
+        "[UNVERIFIED_NUMBERS] Story 7 (Battery Smart Files Draft Papers for Rs 1,650 Crore ): figures not found in source text -> Rs 1,272 crore"
+      ]
+    },
+    {
+      "index": 8,
+      "section": "Finance",
+      "headline": "Federal Reserve Officials Cite AI Data Center Investments as Persistent Overheating Inflation Drivers",
+      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "urlMatchType": "exact",
+      "matchedSource": "CNBC Finance & Deals",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 348,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 9,
+      "section": "Technology",
+      "headline": "Boutique AI-Native IT Services Providers Challenge Dominant Outsourcing Incumbents on Enterprise Contracts",
+      "url": "https://www.moneycontrol.com/artificial-intelligence/how-ai-is-helping-a-new-breed-of-it-firms-take-on-the-likes-of-tcs-infosys-hcltech-article-14107409.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Moneycontrol",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 151,
+      "currencyClaimsChecked": 1,
+      "unverifiedNumbers": [],
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 9 (Boutique AI-Native IT Services Providers Challenge D): Phase A narrative is 151w (< 250w target despite 897w full text)"
+      ]
+    },
+    {
+      "index": 10,
+      "section": "Technology",
+      "headline": "Navi Technologies Integrates UPI Acquisition Funnel to Fuel Digital Personal Lending Expansion",
+      "url": "https://inc42.com/buzz/can-navis-upi-flywheel-keep-its-lending-engine-growing/",
+      "urlMatchType": "exact",
+      "matchedSource": "Inc42",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 475,
+      "currencyClaimsChecked": 8,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 11,
+      "section": "Strategy & Business Ops",
+      "headline": "Nazara Technologies Founder Resigns from Board Following Acquisition-Driven Platform Expansion",
+      "url": "https://www.moneycontrol.com/news/business/startup/nazara-founder-nitish-mittersain-resigns-from-company-board-after-27-year-stint-14107380.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Moneycontrol",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 220,
+      "currencyClaimsChecked": 5,
+      "unverifiedNumbers": [],
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 11 (Nazara Technologies Founder Resigns from Board Follo): Phase A narrative is 220w (< 250w target despite 778w full text)"
+      ]
+    },
+    {
+      "index": 12,
+      "section": "Strategy & Business Ops",
+      "headline": "Major US Airlines Reallocate Cabin Footprint Toward Premium Seating to Protect Yield Margins",
+      "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+      "urlMatchType": "exact",
+      "matchedSource": "CNBC World Business",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 545,
+      "currencyClaimsChecked": 2,
+      "unverifiedNumbers": [],
+      "findings": []
+    }
+  ]
+}
