@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-20",
+    "date": "December 20, 2026",
+    "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
+    "totalStories": 12,
+    "averageWordCount": 311,
+    "regionMix": {
+      "India": 7,
+      "Global": 5
+    },
+    "macroThemes": [
+      "Infrastructure Expansion and Sovereign Digital Scaling: Essar Ports secured an ₹8,000-crore tender for a multi-modal logistics hub in Greater Noida to streamline freight corridors, while POWERGRID inaugurated a 14 MW data centre in Manesar and South Korea launched its \"AI for All\" initiative to bolster domestic capabilities. These physical and digital infrastructure investments underscore a national push to secure supply-chain resilience and technological sovereignty across emerging industrial markets.",
+      "Corporate Debt Issuance and Alternative Liquidity Dynamics: Global enterprises raised over $600 billion to finance artificial intelligence capital expenditures, driving investment banks to allocate a larger share of high-grade bond sales to hedge funds such as Brevan Howard, Citadel, and Millennium Management as traditional institutional buyers experience fatigue. Concurrently, electric vehicle battery provider Battery Smart filed a DRHP for a ₹1,650-crore IPO, and Purplle expanded its top-line revenue toward the Rs 2,000 crore threshold while managing widening net losses.",
+      "Omnichannel Integration and Strategic Leadership Transitions: Darden Restaurants partnered exclusively with Uber Eats to expand its customer acquisition channels while reporting strong same-store sales growth at Olive Garden, and JLR India localized Defender production in Pune to drive cumulative sales past 9,000 units. Furthermore, Mary Kay appointed Deanna Fell as chief supply chain officer to unify global operations, and former Paytm President Bhavesh Gupta assumed leadership of Rishihood University's Innovation Council."
+    ]
+  },
+  {
     "id": "2026-12-19",
     "date": "December 19, 2026",
     "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
