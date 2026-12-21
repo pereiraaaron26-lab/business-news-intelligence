@@ -1,0 +1,200 @@
+{
+  "passed": true,
+  "totalStories": 12,
+  "errorCount": 0,
+  "warningCount": 2,
+  "exactUrlMatches": 12,
+  "canonicalUrlMatches": 0,
+  "missingUrls": 0,
+  "depthMetrics": {
+    "averageNarrativeWordCount": 288,
+    "averageFullTextWordCount": 288,
+    "fullTextStories": 12,
+    "shallowNarrativeCount": 2
+  },
+  "regionMix": {
+    "India": 7,
+    "IndiaPct": 58.3,
+    "Global": 5,
+    "GlobalPct": 41.7
+  },
+  "errors": [],
+  "warnings": [
+    "[SHALLOW_NARRATIVE] Story 3 (UAE Retailer PAPITA.co Launches Direct-to-Consumer C): Phase A narrative is 230w (< 250w target despite 566w full text)",
+    "[SHALLOW_NARRATIVE] Story 6 (Actor Timothée Chalamet Issues Call for AI Industry ): Phase A narrative is 233w (< 250w target despite 592w full text)"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "section": "Marketing News",
+      "headline": "TVS Eurogrip and Regional Brands Shift Under-the-Hood Marketing Strategies Beyond Direct Translation",
+      "url": "https://brandequity.economictimes.indiatimes.com/news/marketing/bws-south-2026-regional-storytelling-goes-beyond-language-as-brands-seek-deeper-consumer-connections/136862958",
+      "urlMatchType": "exact",
+      "matchedSource": "ET Brand Equity",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 312,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 2,
+      "section": "Marketing News",
+      "headline": "Satya Nadella Challenges AI Frontier Labs Over Rising Cyber Defense Pricing Models",
+      "url": "https://www.livemint.com/companies/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense-11797811721607.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Companies",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 306,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 3,
+      "section": "Distribution & Sales",
+      "headline": "UAE Retailer PAPITA.co Launches Direct-to-Consumer Cross-Border Electronics Channel in India",
+      "url": "https://www.livemint.com/industry/retail/uaebased-papita-co-in-india-doorstep-delivery-with-prepaid-customs-duties-for-consumer-electronics-what-all-it-offers-11797698757684.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Industry",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 230,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 3 (UAE Retailer PAPITA.co Launches Direct-to-Consumer C): Phase A narrative is 230w (< 250w target despite 566w full text)"
+      ]
+    },
+    {
+      "index": 4,
+      "section": "Distribution & Sales",
+      "headline": "Mexico Freight Theft Drops 27.6% as Transborder Logistics Networks Face Violent Cargo Attacks",
+      "url": "https://www.freightwaves.com/news/borderlands-mexico-cargo-theft-falls-27-6-but-violent-attacks-persist",
+      "urlMatchType": "exact",
+      "matchedSource": "FreightWaves",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 258,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 5,
+      "section": "Product News",
+      "headline": "Birla Estates Enters Central Noida with ₹5,300 Crore Luxury Housing Joint Development Agreement",
+      "url": "https://www.livemint.com/industry/real-estate/central-noida-set-for-realty-boost-birla-estates-unveils-rs-5-300-cr-premium-housing-project-with-3-4-bhk-flats-11797666443187.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Industry",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 316,
+      "currencyClaimsChecked": 1,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 6,
+      "section": "Product News",
+      "headline": "Actor Timothée Chalamet Issues Call for AI Industry Guardrails on Broadcast Television",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "urlMatchType": "exact",
+      "matchedSource": "TechCrunch",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 233,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 6 (Actor Timothée Chalamet Issues Call for AI Industry ): Phase A narrative is 233w (< 250w target despite 592w full text)"
+      ]
+    },
+    {
+      "index": 7,
+      "section": "Finance",
+      "headline": "SEBI Board Prepares Capital Market Reforms Across FPI Rules and SME IPO Investment Caps",
+      "url": "https://www.thehindubusinessline.com/markets/sebi-board-may-scrap-additional-fpi-disclosures-halve-sme-ipo-entry-size/article71838348.ece",
+      "urlMatchType": "exact",
+      "matchedSource": "Hindu BusinessLine Markets",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 252,
+      "currencyClaimsChecked": 7,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 8,
+      "section": "Finance",
+      "headline": "Special Forces Soldier Convicted of Wire Fraud in First Polymarket Insider Trading Case",
+      "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+      "urlMatchType": "exact",
+      "matchedSource": "CNBC Finance & Deals",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 341,
+      "currencyClaimsChecked": 1,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 9,
+      "section": "Technology",
+      "headline": "POWERGRID Enters Commercial Data Center Market with ₹440 Crore Manesar Infrastructure Facility",
+      "url": "https://www.livemint.com/industry/infrastructure/inside-powergrid-s-440-crore-data-centre-why-the-14-mw-facility-matters-for-india-s-digital-infra-push-explained-11797689341540.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Industry",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 337,
+      "currencyClaimsChecked": 1,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 10,
+      "section": "Technology",
+      "headline": "OpenAI Outlines Shift to Software Factory Architecture and AI-Driven Code Workflows",
+      "url": "https://www.infoq.com/news/2026/12/openai-software-factory/",
+      "urlMatchType": "exact",
+      "matchedSource": "InfoQ",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 258,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 11,
+      "section": "Strategy & Business Ops",
+      "headline": "JK Tyre Announces ₹6,000 Crore Capex Program to Expand Manufacturing Capacity by 25%",
+      "url": "https://www.thehindubusinessline.com/companies/jk-tyre-lines-up-6000-crore-capex-over-3-years-to-expand-capacity-by-25-cmd-singhania/article71837485.ece",
+      "urlMatchType": "exact",
+      "matchedSource": "Hindu BusinessLine Companies",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 284,
+      "currencyClaimsChecked": 1,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 12,
+      "section": "Strategy & Business Ops",
+      "headline": "AMNS India Targets 30% Automotive Steel Market Share with ₹9,000 Crore Hazira Complex",
+      "url": "https://www.thehindubusinessline.com/companies/amns-india-targets-up-to-30-share-of-automotive-steel-market-by-2030/article71839933.ece",
+      "urlMatchType": "exact",
+      "matchedSource": "Hindu BusinessLine Companies",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 323,
+      "currencyClaimsChecked": 3,
+      "unverifiedNumbers": [],
+      "findings": []
+    }
+  ]
+}

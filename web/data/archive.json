@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-21",
+    "date": "December 21, 2026",
+    "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
+    "totalStories": 12,
+    "averageWordCount": 288,
+    "regionMix": {
+      "India": 7,
+      "Global": 5
+    },
+    "macroThemes": [
+      "Capital Infrastructure and Expansion Programs: Major industrial and utility enterprises are deploying multi-billion-dollar investments to scale domestic capacity, exemplified by JK Tyre committing ₹6,000 crore to boost tire production by 25 percent, AMNS India commissioning a ₹9,000 crore Hazira complex to target 30 percent automotive steel market share, and POWERGRID entering the commercial cloud market with a ₹440 crore Manesar data center.",
+      "Artificial Intelligence Governance and Cost Pressures: Enterprise technology ecosystems face acute friction regarding frontier artificial intelligence pricing and deployment velocity, as Microsoft CEO Satya Nadella criticized high-margin security software token pricing, OpenAI re-architected its software factory around automated code review workflows, and public figures like Timothée Chalamet and legislative leaders demanded binding regulatory guardrails.",
+      "Regulatory Reforms and Market Compliance Evolution: Financial and logistics regulators are actively reshaping compliance frameworks to reduce transaction friction, demonstrated by SEBI proposing capital market reforms to halve SME IPO entry thresholds and scrap granular FPI disclosures, alongside Mexico cutting national cargo truck theft by 27.6 percent while transport corridors navigate persistent armed violence."
+    ]
+  },
+  {
     "id": "2026-12-20",
     "date": "December 20, 2026",
     "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
