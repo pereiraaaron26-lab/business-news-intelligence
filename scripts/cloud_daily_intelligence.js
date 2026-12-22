@@ -566,32 +566,51 @@ ${JSON.stringify(candidatePack, null, 2)}
 `;
 }
 
+async function discoverGeminiFallbackModels() {
+  try {
+    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models?key=${GEMINI_API_KEY}`);
+    if (!res.ok) return [];
+    const data = await res.json();
+    return (data.models || [])
+      .filter(m => Array.isArray(m.supportedGenerationMethods) && m.supportedGenerationMethods.includes('generateContent'))
+      .map(m => String(m.name || '').replace(/^models\//, ''))
+      .filter(name => /^gemini-(3|2\.5)/i.test(name) && /flash/i.test(name) && !/image|tts|audio|live|computer/i.test(name));
+  } catch {
+    return [];
+  }
+}
+
 async function callGeminiApi(prompt, options = {}) {
   if (!GEMINI_API_KEY) throw new Error('GEMINI_API_KEY environment variable is missing.');
-  const modelsToTry = Array.from(new Set([
+  const baseModels = [
     options.model || GEMINI_MODEL,
+    'gemini-3.6-flash',
     GEMINI_FALLBACK_MODEL,
-    'gemini-2.5-flash',
-    'gemini-2.5-flash-lite'
-  ].filter(Boolean)));
+    'gemini-3-flash-preview'
+  ].filter(Boolean);
+  let modelsToTry = Array.from(new Set(baseModels));
+  let discoveredFallbacks = false;
+
   const temperature = options.temperature ?? 0.15;
   const maxOutputTokens = options.maxOutputTokens ?? 32768;
   const thinkingLevel = options.thinkingLevel || 'LOW';
   const timeoutMs = options.timeoutMs ?? 180000;
-  const maxAttemptsPerModel = 2;
+  const maxAttemptsPerModel = 3;
 
   let lastError = null;
   for (let i = 0; i < modelsToTry.length; i++) {
     const model = modelsToTry[i];
-    const generationConfig = {
-      temperature,
-      maxOutputTokens
-    };
-    if (/gemini-3/i.test(model) && thinkingLevel) {
-      generationConfig.thinkingConfig = { thinkingLevel };
-    }
+    let includeTemperature = true;
 
     for (let attempt = 1; attempt <= maxAttemptsPerModel; attempt++) {
+      const generationConfig = { maxOutputTokens };
+      if (includeTemperature) {
+        generationConfig.temperature = temperature;
+      }
+      if (/gemini-3/i.test(model) && thinkingLevel) {
+        generationConfig.thinkingConfig = { thinkingLevel };
+      }
+
       console.log(`[Gemini API] Requesting ${options.label || 'synthesis'} from ${model} (attempt ${attempt}/${maxAttemptsPerModel}, maxOutputTokens=${maxOutputTokens}, thinking=${thinkingLevel})...`);
       const controller = new AbortController();
       const timer = setTimeout(() => controller.abort(), timeoutMs);
@@ -610,14 +629,10 @@ async function callGeminiApi(prompt, options = {}) {
       } catch (err) {
         lastError = err;
         if (attempt < maxAttemptsPerModel) {
-          const waitMs = 4000 * attempt;
+          const waitMs = 5000 * attempt;
           console.warn(`[Gemini API] ${model} network error (${err.name || 'Error'}: ${err.message}); retrying in ${waitMs / 1000}s...`);
           await sleep(waitMs);
           continue;
-        }
-        if (i + 1 < modelsToTry.length) {
-          console.warn(`[Gemini API] ${model} failed (${err.name || 'Error'}: ${err.message}); falling back to ${modelsToTry[i + 1]}...`);
-          await sleep(1500);
         }
         break;
       } finally {
@@ -626,7 +641,15 @@ async function callGeminiApi(prompt, options = {}) {
 
       if (!response.ok) {
         const errText = await response.text();
-        lastError = new Error(`Gemini API (${model}) failed (${response.status}): ${errText}`);
+        const errObj = new Error(`Gemini API (${model}) failed (${response.status}): ${errText}`);
+        if (response.status === 400 && includeTemperature && /temperature/i.test(errText)) {
+          includeTemperature = false;
+          console.warn(`[Gemini API] ${model} rejected temperature parameter; retrying without temperature...`);
+          continue;
+        }
+        if (response.status !== 404 || !lastError) {
+          lastError = errObj;
+        }
         const isTransient = response.status === 429 || response.status >= 500;
         if (isTransient && attempt < maxAttemptsPerModel) {
           const waitMs = 5000 * attempt;
@@ -634,12 +657,23 @@ async function callGeminiApi(prompt, options = {}) {
           await sleep(waitMs);
           continue;
         }
-        if ((response.status === 404 || isTransient) && i + 1 < modelsToTry.length) {
-          console.warn(`[Gemini API] Falling back to ${modelsToTry[i + 1]} after HTTP ${response.status}...`);
-          await sleep(1500);
+        if (response.status === 404 || isTransient) {
+          if (!discoveredFallbacks && i + 1 >= modelsToTry.length) {
+            discoveredFallbacks = true;
+            const discovered = await discoverGeminiFallbackModels();
+            const additions = discovered.filter(m => !modelsToTry.includes(m));
+            if (additions.length > 0) {
+              console.log(`[Gemini API] Discovered alternate models: ${additions.join(', ')}`);
+              modelsToTry.push(...additions);
+            }
+          }
+          if (i + 1 < modelsToTry.length) {
+            console.warn(`[Gemini API] Falling back to ${modelsToTry[i + 1]} after HTTP ${response.status}...`);
+            await sleep(1500);
+          }
           break;
         }
-        throw lastError;
+        throw errObj;
       }
 
       const data = await response.json();
