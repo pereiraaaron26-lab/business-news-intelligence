@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T11:28:25.469Z",
+  "generatedAt": "2026-12-22T11:43:26.031Z",
   "schemaVersion": "2.0.0",
   "briefingId": "2026-11-10",
   "briefingDate": "November 10, 2026",
@@ -83,7 +83,34 @@
         "mechanism": "Price-Skimming Export Architecture. Rather than diluting BOM quality to hit Indian mass price points, the business model captures 70%+ gross margins in Western markets, insulating the brand from Indian distributor discount pressure.",
         "strategicImpact": "Establishes a blueprint for Indian hardware founders to build export-first luxury products; circumvents the domestic General Trade margin waterfall where distributors demand 15-20% margins on slow-moving inventory.",
         "coreLesson": "When building high-BOM premium products in emerging economies, treating the domestic market as a vanity showcase while exporting to high-GDP markets protects unit gross margins.",
-        "lateralTransfer": "- *Specialty Coffee / Tea*: Indian craft roasters price limited-run single-origin beans at $40/tin for export to Tokyo and London while maintaining minimal boutique presence in Mumbai.\n   - *SaaS / B2B Software*: Bootstrapped Indian developer tools price strictly in US dollars ($99/seat/mo) to capture Western willingness-to-pay while ignoring domestic discounting requests."
+        "lateralTransfer": "- *Specialty Coffee / Tea*: Indian craft roasters price limited-run single-origin beans at $40/tin for export to Tokyo and London while maintaining minimal boutique presence in Mumbai.\n   - *SaaS / B2B Software*: Bootstrapped Indian developer tools price strictly in US dollars ($99/seat/mo) to capture Western willingness-to-pay while ignoring domestic discounting requests.",
+        "items": [
+          {
+            "index": 1,
+            "label": "What Changed (The Delta)",
+            "value": "Deepinder Goyal announced luxury wellness hardware \"Temple\" priced at $1,500 (Rs 1.25 lakh), explicitly budgeting for less than 1% of unit sales from India while targeting 99% international export volume."
+          },
+          {
+            "index": 2,
+            "label": "How It Changed (The Mechanism)",
+            "value": "Price-Skimming Export Architecture. Rather than diluting BOM quality to hit Indian mass price points, the business model captures 70%+ gross margins in Western markets, insulating the brand from Indian distributor discount pressure."
+          },
+          {
+            "index": 3,
+            "label": "Strategic Impact",
+            "value": "Establishes a blueprint for Indian hardware founders to build export-first luxury products; circumvents the domestic General Trade margin waterfall where distributors demand 15-20% margins on slow-moving inventory."
+          },
+          {
+            "index": 4,
+            "label": "Core Lesson (What We Can Learn)",
+            "value": "When building high-BOM premium products in emerging economies, treating the domestic market as a vanity showcase while exporting to high-GDP markets protects unit gross margins."
+          },
+          {
+            "index": 5,
+            "label": "Cross-Industry Lateral Transfer",
+            "value": "- *Specialty Coffee / Tea*: Indian craft roasters price limited-run single-origin beans at $40/tin for export to Tokyo and London while maintaining minimal boutique presence in Mumbai.\n   - *SaaS / B2B Software*: Bootstrapped Indian developer tools price strictly in US dollars ($99/seat/mo) to capture Western willingness-to-pay while ignoring domestic discounting requests."
+          }
+        ]
       }
     },
     {
@@ -115,7 +142,34 @@
         "mechanism": "Cash Conversion Cycle (CCC) Compression. In-house automated packaging reduced production turnaround from 120 days to 14 days, cutting inventory carrying costs and eliminating 30% contract manufacturer tolling margins.",
         "strategicImpact": "99.4% on-time retail fill rates eliminated retailer vendor chargebacks, allowing Azuna to expand physical retail presence across Target and Walmart without paying destructive slotting fees.",
         "coreLesson": "In physical consumer goods, enterprise valuation is unlocked not in ad creative, but in the proprietary plumbing of manufacturing and inventory velocity.",
-        "lateralTransfer": "- *Consumer Electronics*: IoT hardware startups that build internal surface-mount technology (SMT) lines reduce prototyping iteration time from months to days.\n   - *Specialty Chemicals*: Industrial lubricant distributors that blend formulations on-site reduce freight bulk weight costs by 40% compared to shipping pre-diluted barrels."
+        "lateralTransfer": "- *Consumer Electronics*: IoT hardware startups that build internal surface-mount technology (SMT) lines reduce prototyping iteration time from months to days.\n   - *Specialty Chemicals*: Industrial lubricant distributors that blend formulations on-site reduce freight bulk weight costs by 40% compared to shipping pre-diluted barrels.",
+        "items": [
+          {
+            "index": 1,
+            "label": "What Changed (The Delta)",
+            "value": "Home-care disruptor Azuna scaled past $100M+ in annual revenue with sustained profitability by eliminating third-party co-packers and building proprietary automated manufacturing facilities."
+          },
+          {
+            "index": 2,
+            "label": "How It Changed (The Mechanism)",
+            "value": "Cash Conversion Cycle (CCC) Compression. In-house automated packaging reduced production turnaround from 120 days to 14 days, cutting inventory carrying costs and eliminating 30% contract manufacturer tolling margins."
+          },
+          {
+            "index": 3,
+            "label": "Strategic Impact",
+            "value": "99.4% on-time retail fill rates eliminated retailer vendor chargebacks, allowing Azuna to expand physical retail presence across Target and Walmart without paying destructive slotting fees."
+          },
+          {
+            "index": 4,
+            "label": "Core Lesson (What We Can Learn)",
+            "value": "In physical consumer goods, enterprise valuation is unlocked not in ad creative, but in the proprietary plumbing of manufacturing and inventory velocity."
+          },
+          {
+            "index": 5,
+            "label": "Cross-Industry Lateral Transfer",
+            "value": "- *Consumer Electronics*: IoT hardware startups that build internal surface-mount technology (SMT) lines reduce prototyping iteration time from months to days.\n   - *Specialty Chemicals*: Industrial lubricant distributors that blend formulations on-site reduce freight bulk weight costs by 40% compared to shipping pre-diluted barrels."
+          }
+        ]
       }
     },
     {
@@ -146,7 +200,34 @@
         "mechanism": "Channel Decoupling & PPA Segmentation. Successful firms dismantled unified distributor supply chains, creating dedicated dark-store replenishment fleets and custom multi-pack SKUs that prevent cross-channel price wars.",
         "strategicImpact": "Protects traditional distributor ROIC (`Net Margin % x Inventory Turns`) by halting retailer margin revolt while enabling profitable participation in hyper-growth instant delivery networks.",
         "coreLesson": "When new retail channels emerge with fundamentally different unit economics, attempting to force existing distribution plumbing into the new channel destroys blended gross margins.",
-        "lateralTransfer": "- *Commercial Banking*: Banks decouple digital neobank deposit acquisition from branch wealth management to prevent cannibalizing high-touch fee income.\n   - *Pharmaceutical Distribution*: Drug manufacturers develop distinct institutional hospital packaging sizes to prevent gray-market diversion into retail community pharmacies."
+        "lateralTransfer": "- *Commercial Banking*: Banks decouple digital neobank deposit acquisition from branch wealth management to prevent cannibalizing high-touch fee income.\n   - *Pharmaceutical Distribution*: Drug manufacturers develop distinct institutional hospital packaging sizes to prevent gray-market diversion into retail community pharmacies.",
+        "items": [
+          {
+            "index": 1,
+            "label": "What Changed (The Delta)",
+            "value": "HBR study across 250+ global CPG firms revealed that only 22% of omnichannel digital transformations achieved target EBITDA margins, primarily due to channel cannibalization and 18-24% quick-commerce take rates."
+          },
+          {
+            "index": 2,
+            "label": "How It Changed (The Mechanism)",
+            "value": "Channel Decoupling & PPA Segmentation. Successful firms dismantled unified distributor supply chains, creating dedicated dark-store replenishment fleets and custom multi-pack SKUs that prevent cross-channel price wars."
+          },
+          {
+            "index": 3,
+            "label": "Strategic Impact",
+            "value": "Protects traditional distributor ROIC (`Net Margin % x Inventory Turns`) by halting retailer margin revolt while enabling profitable participation in hyper-growth instant delivery networks."
+          },
+          {
+            "index": 4,
+            "label": "Core Lesson (What We Can Learn)",
+            "value": "When new retail channels emerge with fundamentally different unit economics, attempting to force existing distribution plumbing into the new channel destroys blended gross margins."
+          },
+          {
+            "index": 5,
+            "label": "Cross-Industry Lateral Transfer",
+            "value": "- *Commercial Banking*: Banks decouple digital neobank deposit acquisition from branch wealth management to prevent cannibalizing high-touch fee income.\n   - *Pharmaceutical Distribution*: Drug manufacturers develop distinct institutional hospital packaging sizes to prevent gray-market diversion into retail community pharmacies."
+          }
+        ]
       }
     },
     {
@@ -176,7 +257,34 @@
         "mechanism": "Public Market Multiple Compression. Public equity institutional allocators refuse to value AI foundation model developers like 85% gross margin SaaS firms when inference compute and cloud capex push gross margins down to 40%.",
         "strategicImpact": "Establishes a hard valuation ceiling for pre-IPO AI startups; signals that public markets will impose significant valuation haircuts on late-stage private funding rounds.",
         "coreLesson": "Private venture valuations can ignore GAAP unit economics in search of market share, but the public IPO market inevitably forces valuation convergence with structural gross margin realities.",
-        "lateralTransfer": "- *Fintech Lending*: Buy-Now-Pay-Later (BNPL) startups forced to reset IPO valuations from 30x revenue down to 3x tangible book value when credit losses surfaced.\n   - *Electric Vehicle Startups*: EV manufacturers forced to slash IPO valuation multiples when capital markets realized automotive manufacturing margins were structurally 12%, not 80%."
+        "lateralTransfer": "- *Fintech Lending*: Buy-Now-Pay-Later (BNPL) startups forced to reset IPO valuations from 30x revenue down to 3x tangible book value when credit losses surfaced.\n   - *Electric Vehicle Startups*: EV manufacturers forced to slash IPO valuation multiples when capital markets realized automotive manufacturing margins were structurally 12%, not 80%.",
+        "items": [
+          {
+            "index": 1,
+            "label": "What Changed (The Delta)",
+            "value": "Anthropic circulated and abruptly retracted a preliminary $69.3B IPO filing document after Wall Street syndicate banks resisted a 55x forward ARR multiple amid 4.5% risk-free interest rates."
+          },
+          {
+            "index": 2,
+            "label": "How It Changed (The Mechanism)",
+            "value": "Public Market Multiple Compression. Public equity institutional allocators refuse to value AI foundation model developers like 85% gross margin SaaS firms when inference compute and cloud capex push gross margins down to 40%."
+          },
+          {
+            "index": 3,
+            "label": "Strategic Impact",
+            "value": "Establishes a hard valuation ceiling for pre-IPO AI startups; signals that public markets will impose significant valuation haircuts on late-stage private funding rounds."
+          },
+          {
+            "index": 4,
+            "label": "Core Lesson (What We Can Learn)",
+            "value": "Private venture valuations can ignore GAAP unit economics in search of market share, but the public IPO market inevitably forces valuation convergence with structural gross margin realities."
+          },
+          {
+            "index": 5,
+            "label": "Cross-Industry Lateral Transfer",
+            "value": "- *Fintech Lending*: Buy-Now-Pay-Later (BNPL) startups forced to reset IPO valuations from 30x revenue down to 3x tangible book value when credit losses surfaced.\n   - *Electric Vehicle Startups*: EV manufacturers forced to slash IPO valuation multiples when capital markets realized automotive manufacturing margins were structurally 12%, not 80%."
+          }
+        ]
       }
     },
     {
@@ -208,7 +316,34 @@
         "mechanism": "Floating-Rate Debt Service Squeeze & IT Procurement Rationalization. 8x EBITDA debt loads became unserviceable when interest rates rose and enterprise clients slashed software seat expansion under FinOps audits.",
         "strategicImpact": "Forces private equity sponsors to inject fresh rescue equity into mature software portfolio companies or surrender equity ownership to distressed debt funds in debt-for-equity swaps.",
         "coreLesson": "When corporate leverage is built on floating-rate debt, even sticky enterprise recurring revenue cannot protect equity value if debt service costs exceed operating cash flow.",
-        "lateralTransfer": "- *Commercial Office Real Estate*: Regional bank syndicates selling distressed office building mortgages at 50% discounts to opportunistically recapitalize balance sheets.\n   - *Healthcare / Hospital Buyouts*: Private equity hospital acquisitions facing debt restructurings as nursing labor inflation outpaces fixed Medicare reimbursement rates."
+        "lateralTransfer": "- *Commercial Office Real Estate*: Regional bank syndicates selling distressed office building mortgages at 50% discounts to opportunistically recapitalize balance sheets.\n   - *Healthcare / Hospital Buyouts*: Private equity hospital acquisitions facing debt restructurings as nursing labor inflation outpaces fixed Medicare reimbursement rates.",
+        "items": [
+          {
+            "index": 1,
+            "label": "What Changed (The Delta)",
+            "value": "JPMorgan weighed discounting hung enterprise software buyout debt packages to 85-88 cents on the dollar, taking substantial write-downs to clear bank balance sheets as software LBO debt costs hit 10.5%."
+          },
+          {
+            "index": 2,
+            "label": "How It Changed (The Mechanism)",
+            "value": "Floating-Rate Debt Service Squeeze & IT Procurement Rationalization. 8x EBITDA debt loads became unserviceable when interest rates rose and enterprise clients slashed software seat expansion under FinOps audits."
+          },
+          {
+            "index": 3,
+            "label": "Strategic Impact",
+            "value": "Forces private equity sponsors to inject fresh rescue equity into mature software portfolio companies or surrender equity ownership to distressed debt funds in debt-for-equity swaps."
+          },
+          {
+            "index": 4,
+            "label": "Core Lesson (What We Can Learn)",
+            "value": "When corporate leverage is built on floating-rate debt, even sticky enterprise recurring revenue cannot protect equity value if debt service costs exceed operating cash flow."
+          },
+          {
+            "index": 5,
+            "label": "Cross-Industry Lateral Transfer",
+            "value": "- *Commercial Office Real Estate*: Regional bank syndicates selling distressed office building mortgages at 50% discounts to opportunistically recapitalize balance sheets.\n   - *Healthcare / Hospital Buyouts*: Private equity hospital acquisitions facing debt restructurings as nursing labor inflation outpaces fixed Medicare reimbursement rates."
+          }
+        ]
       }
     },
     {
@@ -240,7 +375,34 @@
         "mechanism": "Regulatory Lock-In Expiry & LP DPI Mandates. Early VC/PE sponsors are structurally compelled to execute bulk exits to return cash to limited partners, creating temporary supply-demand imbalances in secondary trading.",
         "strategicImpact": "ECM desks are coordinating off-market block trades at 3-5% discounts to prevent open-market retail panic; fundamentally tests domestic mutual fund systemic cash absorption capacity.",
         "coreLesson": "A successful IPO is not complete on listing day; the ultimate test of a public company’s valuation resilience occurs when pre-IPO sponsors liquidate their holdings during lock-in expiry windows.",
-        "lateralTransfer": "- *Commercial Venture Debt*: Venture debt lenders demanding equity warrant exercise rights 30 days before major corporate acquisition milestones to lock in cash exits.\n   - *Cryptocurrency / Tokenomics*: Protocol foundations staggering vesting schedules over 48 months to prevent developer token dumping from crashing decentralized exchange liquidity pools."
+        "lateralTransfer": "- *Commercial Venture Debt*: Venture debt lenders demanding equity warrant exercise rights 30 days before major corporate acquisition milestones to lock in cash exits.\n   - *Cryptocurrency / Tokenomics*: Protocol foundations staggering vesting schedules over 48 months to prevent developer token dumping from crashing decentralized exchange liquidity pools.",
+        "items": [
+          {
+            "index": 1,
+            "label": "What Changed (The Delta)",
+            "value": "$35 billion in pre-IPO shareholder equity across 116 listed Indian companies (including Jio, NSE, and Zetwerk) unlocked for secondary trading, creating a massive supply-side equity overhang."
+          },
+          {
+            "index": 2,
+            "label": "How It Changed (The Mechanism)",
+            "value": "Regulatory Lock-In Expiry & LP DPI Mandates. Early VC/PE sponsors are structurally compelled to execute bulk exits to return cash to limited partners, creating temporary supply-demand imbalances in secondary trading."
+          },
+          {
+            "index": 3,
+            "label": "Strategic Impact",
+            "value": "ECM desks are coordinating off-market block trades at 3-5% discounts to prevent open-market retail panic; fundamentally tests domestic mutual fund systemic cash absorption capacity."
+          },
+          {
+            "index": 4,
+            "label": "Core Lesson (What We Can Learn)",
+            "value": "A successful IPO is not complete on listing day; the ultimate test of a public company’s valuation resilience occurs when pre-IPO sponsors liquidate their holdings during lock-in expiry windows."
+          },
+          {
+            "index": 5,
+            "label": "Cross-Industry Lateral Transfer",
+            "value": "- *Commercial Venture Debt*: Venture debt lenders demanding equity warrant exercise rights 30 days before major corporate acquisition milestones to lock in cash exits.\n   - *Cryptocurrency / Tokenomics*: Protocol foundations staggering vesting schedules over 48 months to prevent developer token dumping from crashing decentralized exchange liquidity pools."
+          }
+        ]
       }
     },
     {
@@ -270,7 +432,34 @@
         "mechanism": "Fixed Infrastructure Depreciation & Power Inflation. The mismatch between multi-year fixed physical capex (power grids, cooling systems) and 18-month silicon depreciation curves destroyed infrastructure operating margins.",
         "strategicImpact": "SoftBank suspended speculative datacenter build-outs, enforcing take-or-pay contract requirements; signals an industry-wide transition away from unhedged neo-cloud capex speculation.",
         "coreLesson": "Investing in computing revolutions through asset-heavy physical hardware exposes investors to brutal depreciation risk; the enduring economic rents belong to companies that own consumer intent and IP, not the underlying compute electricity.",
-        "lateralTransfer": "- *Semiconductor Foundries*: Independent chip foundries requiring fabless designers to fund upfront mask costs to protect foundries against sudden design obsolescence.\n   - *Aviation Leasing*: Aircraft lessors demanding variable power-by-the-hour engine maintenance reserves to protect against sudden regulatory fleet groundings."
+        "lateralTransfer": "- *Semiconductor Foundries*: Independent chip foundries requiring fabless designers to fund upfront mask costs to protect foundries against sudden design obsolescence.\n   - *Aviation Leasing*: Aircraft lessors demanding variable power-by-the-hour engine maintenance reserves to protect against sudden regulatory fleet groundings.",
+        "items": [
+          {
+            "index": 1,
+            "label": "What Changed (The Delta)",
+            "value": "SoftBank posted a $7.1 billion quarterly loss as commercial power tariffs surged 30%+ and early GPU server clusters suffered severe impairment write-downs due to rapid technological obsolescence."
+          },
+          {
+            "index": 2,
+            "label": "How It Changed (The Mechanism)",
+            "value": "Fixed Infrastructure Depreciation & Power Inflation. The mismatch between multi-year fixed physical capex (power grids, cooling systems) and 18-month silicon depreciation curves destroyed infrastructure operating margins."
+          },
+          {
+            "index": 3,
+            "label": "Strategic Impact",
+            "value": "SoftBank suspended speculative datacenter build-outs, enforcing take-or-pay contract requirements; signals an industry-wide transition away from unhedged neo-cloud capex speculation."
+          },
+          {
+            "index": 4,
+            "label": "Core Lesson (What We Can Learn)",
+            "value": "Investing in computing revolutions through asset-heavy physical hardware exposes investors to brutal depreciation risk; the enduring economic rents belong to companies that own consumer intent and IP, not the underlying compute electricity."
+          },
+          {
+            "index": 5,
+            "label": "Cross-Industry Lateral Transfer",
+            "value": "- *Semiconductor Foundries*: Independent chip foundries requiring fabless designers to fund upfront mask costs to protect foundries against sudden design obsolescence.\n   - *Aviation Leasing*: Aircraft lessors demanding variable power-by-the-hour engine maintenance reserves to protect against sudden regulatory fleet groundings."
+          }
+        ]
       }
     },
     {
@@ -302,7 +491,34 @@
         "mechanism": "Asset-Light Staging Infrastructure. Uber transformed underutilized commercial parking real estate (40% vacant off-peak) into autonomous fleet maintenance, charging, and staging depots without buying physical real estate.",
         "strategicImpact": "Establishes a dominant infrastructure moat for autonomous robotaxis; locks AV developers (Waymo, Cruise) into Uber’s ecosystem by controlling urban fleet turnaround real estate.",
         "coreLesson": "Future digital platforms achieve insurmountable moats not merely through user software algorithms, but by controlling the scarce physical bottleneck assets necessary for autonomous execution.",
-        "lateralTransfer": "- *Drone Delivery Networks*: Autonomous delivery drone operators partnering with commercial flat-roof shopping centers to create distributed charging and battery-swap perches.\n   - *Dark Store Logistics*: Quick-commerce platforms partnering with dormant basement parking garages to build underground micro-fulfillment hubs at 70% lower rent."
+        "lateralTransfer": "- *Drone Delivery Networks*: Autonomous delivery drone operators partnering with commercial flat-roof shopping centers to create distributed charging and battery-swap perches.\n   - *Dark Store Logistics*: Quick-commerce platforms partnering with dormant basement parking garages to build underground micro-fulfillment hubs at 70% lower rent.",
+        "items": [
+          {
+            "index": 1,
+            "label": "What Changed (The Delta)",
+            "value": "Uber launched an integrated parking reservation service following its SpotHero acquisition, securing software-orchestrated booking access across 8,500 urban garages and parking facilities."
+          },
+          {
+            "index": 2,
+            "label": "How It Changed (The Mechanism)",
+            "value": "Asset-Light Staging Infrastructure. Uber transformed underutilized commercial parking real estate (40% vacant off-peak) into autonomous fleet maintenance, charging, and staging depots without buying physical real estate."
+          },
+          {
+            "index": 3,
+            "label": "Strategic Impact",
+            "value": "Establishes a dominant infrastructure moat for autonomous robotaxis; locks AV developers (Waymo, Cruise) into Uber’s ecosystem by controlling urban fleet turnaround real estate."
+          },
+          {
+            "index": 4,
+            "label": "Core Lesson (What We Can Learn)",
+            "value": "Future digital platforms achieve insurmountable moats not merely through user software algorithms, but by controlling the scarce physical bottleneck assets necessary for autonomous execution."
+          },
+          {
+            "index": 5,
+            "label": "Cross-Industry Lateral Transfer",
+            "value": "- *Drone Delivery Networks*: Autonomous delivery drone operators partnering with commercial flat-roof shopping centers to create distributed charging and battery-swap perches.\n   - *Dark Store Logistics*: Quick-commerce platforms partnering with dormant basement parking garages to build underground micro-fulfillment hubs at 70% lower rent."
+          }
+        ]
       }
     },
     {
@@ -333,7 +549,34 @@
         "mechanism": "ROIC Capital Allocation Discipline. The fund fled the hyperscaler \"prisoner’s dilemma\" capex cycle ($45B/year spend on depreciating compute) to reallocate into Netflix's high-margin, free-cash-flow streaming model.",
         "strategicImpact": "Signals to institutional and retail investors that mega-cap AI infrastructure capex is entering an overcapacity correction phase; validates consumer pricing power over tech infrastructure spending.",
         "coreLesson": "When industry leaders enter a defensive capital expenditure arms race that threatens return on capital, disciplined allocators take profits and rotate to cash-flow compounders.",
-        "lateralTransfer": "- *Telecommunications*: Investors selling telecom operators spending billions on speculative 5G network towers to buy defensive fiber-optic broadband utilities with locked 20-year subscriber contracts.\n   - *Automotive Sector*: Allocating capital away from legacy automakers burning billions on uncompetitive bespoke EV battery factories toward pure-play hybrid manufacturers capturing immediate cash margins."
+        "lateralTransfer": "- *Telecommunications*: Investors selling telecom operators spending billions on speculative 5G network towers to buy defensive fiber-optic broadband utilities with locked 20-year subscriber contracts.\n   - *Automotive Sector*: Allocating capital away from legacy automakers burning billions on uncompetitive bespoke EV battery factories toward pure-play hybrid manufacturers capturing immediate cash margins.",
+        "items": [
+          {
+            "index": 1,
+            "label": "What Changed (The Delta)",
+            "value": "India’s top value fund, Parag Parikh Flexi Cap, completely exited Meta, trimmed Microsoft, and initiated a new stake in Netflix, locking in multi-year gains and reducing overseas exposure to US AI hyperscaler capex."
+          },
+          {
+            "index": 2,
+            "label": "How It Changed (The Mechanism)",
+            "value": "ROIC Capital Allocation Discipline. The fund fled the hyperscaler \"prisoner’s dilemma\" capex cycle ($45B/year spend on depreciating compute) to reallocate into Netflix's high-margin, free-cash-flow streaming model."
+          },
+          {
+            "index": 3,
+            "label": "Strategic Impact",
+            "value": "Signals to institutional and retail investors that mega-cap AI infrastructure capex is entering an overcapacity correction phase; validates consumer pricing power over tech infrastructure spending."
+          },
+          {
+            "index": 4,
+            "label": "Core Lesson (What We Can Learn)",
+            "value": "When industry leaders enter a defensive capital expenditure arms race that threatens return on capital, disciplined allocators take profits and rotate to cash-flow compounders."
+          },
+          {
+            "index": 5,
+            "label": "Cross-Industry Lateral Transfer",
+            "value": "- *Telecommunications*: Investors selling telecom operators spending billions on speculative 5G network towers to buy defensive fiber-optic broadband utilities with locked 20-year subscriber contracts.\n   - *Automotive Sector*: Allocating capital away from legacy automakers burning billions on uncompetitive bespoke EV battery factories toward pure-play hybrid manufacturers capturing immediate cash margins."
+          }
+        ]
       }
     },
     {
@@ -364,7 +607,34 @@
         "mechanism": "Aerospace Supply-Chain Bullwhip Effect. Assembly line halts created massive inventory backlogs across Tier-2/3 component suppliers, threatening widespread supplier insolvency and forcing OEM overhead cuts.",
         "strategicImpact": "Entrenches European rival Airbus’s dominant narrowbody market share through 2030; causes multi-year global airline seat capacity shortages that artificially support airline passenger yields.",
         "coreLesson": "In complex multi-tier manufacturing duopolies, a breakdown in core shop-floor quality control cascades into billions of dollars in supplier working-capital destruction and balance-sheet dilution.",
-        "lateralTransfer": "- *Automotive Manufacturing*: Legacy automakers slowing electric vehicle assembly lines must renegotiate battery cell off-take contracts to prevent catastrophic supplier factory idleness fees.\n   - *Semiconductor Equipment*: Toolmakers (ASML, Applied Materials) managing customer delivery delays by structuring consignment inventory agreements with sub-tier optical component vendors."
+        "lateralTransfer": "- *Automotive Manufacturing*: Legacy automakers slowing electric vehicle assembly lines must renegotiate battery cell off-take contracts to prevent catastrophic supplier factory idleness fees.\n   - *Semiconductor Equipment*: Toolmakers (ASML, Applied Materials) managing customer delivery delays by structuring consignment inventory agreements with sub-tier optical component vendors.",
+        "items": [
+          {
+            "index": 1,
+            "label": "What Changed (The Delta)",
+            "value": "Boeing announced 2,500 corporate job cuts as 737 MAX assembly velocity plummeted below FAA caps following a machinists' strike, while the company executed a $21B equity raise to protect its investment-grade rating."
+          },
+          {
+            "index": 2,
+            "label": "How It Changed (The Mechanism)",
+            "value": "Aerospace Supply-Chain Bullwhip Effect. Assembly line halts created massive inventory backlogs across Tier-2/3 component suppliers, threatening widespread supplier insolvency and forcing OEM overhead cuts."
+          },
+          {
+            "index": 3,
+            "label": "Strategic Impact",
+            "value": "Entrenches European rival Airbus’s dominant narrowbody market share through 2030; causes multi-year global airline seat capacity shortages that artificially support airline passenger yields."
+          },
+          {
+            "index": 4,
+            "label": "Core Lesson (What We Can Learn)",
+            "value": "In complex multi-tier manufacturing duopolies, a breakdown in core shop-floor quality control cascades into billions of dollars in supplier working-capital destruction and balance-sheet dilution."
+          },
+          {
+            "index": 5,
+            "label": "Cross-Industry Lateral Transfer",
+            "value": "- *Automotive Manufacturing*: Legacy automakers slowing electric vehicle assembly lines must renegotiate battery cell off-take contracts to prevent catastrophic supplier factory idleness fees.\n   - *Semiconductor Equipment*: Toolmakers (ASML, Applied Materials) managing customer delivery delays by structuring consignment inventory agreements with sub-tier optical component vendors."
+          }
+        ]
       }
     }
   ]

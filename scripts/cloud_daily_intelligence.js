@@ -514,6 +514,7 @@ For EVERY story inside its section use this exact heading format:
 <3 substantive paragraphs totaling 285-370 words (95-130 words per paragraph) when fullTextAvailable is true and extractedWordCount >= 350; do not stop at ~200 words when full articleBody facts are available>
 
 #### The 5-Dimensional Strategic Analytical Lens
+(Keep these EXACT 5 numbered bold headers verbatim; weave Commercial Plumbing, Gross-to-Net Waterfall, Distributor ROIC, Omnichannel Conflict, and Margin Defenses into the content rather than renaming the 5 numbered headers.)
 1. **What Changed (The Delta)**: <Quantitative before/after strictly from source>
 2. **How It Changed (The Mechanism)**: <Pricing, regulatory, supply-chain, or operational driver>
 3. **Strategic Impact**: <Margins, ROIC, channel conflict, competitive moats>

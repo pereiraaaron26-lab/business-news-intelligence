@@ -857,7 +857,6 @@ body {
   min-width: 0;
   min-height: 0;
   height: 100%;
-  overflow: hidden;
   display: flex;
   flex-direction: column;
   position: relative;
@@ -876,7 +875,6 @@ body {
   padding: 1.25rem 1.35rem 1.05rem;
   box-shadow: 0 2px 6px var(--shadow);
   transform: rotateY(0deg);
-  z-index: 2;
 }
 
 .clipping:not(.is-flipped):hover .clipping__face--front {
@@ -896,12 +894,10 @@ body {
   padding: 1.35rem 1.35rem 1.05rem;
   box-shadow: 0 8px 22px var(--shadow-lift);
   transform: rotateY(180deg);
-  z-index: 1;
 }
 
 .clipping.is-flipped .clipping__face--back {
   pointer-events: auto;
-  z-index: 3;
 }
 
 .clipping:not(.is-flipped) .clipping__face--back {

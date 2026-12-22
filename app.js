@@ -760,6 +760,27 @@ function renderFilterMetadata() {
   }
 }
 
+function getStoryLensItems(story) {
+  const lens = story?.lens || {};
+  if (Array.isArray(lens.items) && lens.items.length > 0) {
+    return lens.items
+      .filter(item => item && item.value)
+      .map((item, idx) => ({
+        num: item.index || idx + 1,
+        label: item.label || `Dimension ${idx + 1}`,
+        value: item.value
+      }));
+  }
+
+  return [
+    { num: 1, label: 'Delta', value: lens.delta },
+    { num: 2, label: 'Mechanism', value: lens.mechanism },
+    { num: 3, label: 'Impact', value: lens.strategicImpact },
+    { num: 4, label: 'Core Lesson', value: lens.coreLesson },
+    { num: 5, label: 'Lateral Transfer', value: lens.lateralTransfer }
+  ].filter(item => Boolean(item.value));
+}
+
 function buildClippingMarkup(story) {
   const normVert = normalizeVertical(story.vertical);
   const cat = CATEGORY_MAP[normVert] || {
@@ -839,11 +860,15 @@ function buildClippingMarkup(story) {
 
           <div class="clipping__scroll">
             <dl class="postit__lens">
-              ${story.lens?.delta ? `<div class="postit__row"><dt class="postit__label">1. Delta</dt><dd style="display:inline;margin:0">${formatRichLensText(story.lens.delta)}</dd></div>` : ''}
-              ${story.lens?.mechanism ? `<div class="postit__row"><dt class="postit__label">2. Mechanism</dt><dd style="display:inline;margin:0">${formatRichLensText(story.lens.mechanism)}</dd></div>` : ''}
-              ${story.lens?.strategicImpact ? `<div class="postit__row"><dt class="postit__label">3. Impact</dt><dd style="display:inline;margin:0">${formatRichLensText(story.lens.strategicImpact)}</dd></div>` : ''}
-              ${story.lens?.coreLesson ? `<div class="postit__row"><dt class="postit__label">4. Core Lesson</dt><dd style="display:inline;margin:0">${formatRichLensText(story.lens.coreLesson)}</dd></div>` : ''}
-              ${story.lens?.lateralTransfer ? `<div class="postit__row"><dt class="postit__label">5. Lateral Transfer</dt><dd style="display:inline;margin:0">${formatRichLensText(story.lens.lateralTransfer)}</dd></div>` : ''}
+              ${(() => {
+                const lensItems = getStoryLensItems(story);
+                if (lensItems.length === 0) {
+                  return '<div class="postit__row">No 5-D strategic breakdown available for this story.</div>';
+                }
+                return lensItems.map(item => `
+                  <div class="postit__row"><dt class="postit__label">${escapeHtml(`${item.num}. ${item.label}`)}</dt><dd style="display:inline;margin:0">${formatRichLensText(item.value)}</dd></div>
+                `).join('');
+              })()}
             </dl>
           </div>
 
@@ -1143,20 +1168,16 @@ function populateReader(story) {
   }
 
   if (dom.readerLens) {
-    const items = [
-      { label: '1. What Changed (The Delta)', value: story.lens?.delta },
-      { label: '2. How It Changed (The Mechanism)', value: story.lens?.mechanism },
-      { label: '3. Strategic Impact', value: story.lens?.strategicImpact },
-      { label: '4. Core Lesson', value: story.lens?.coreLesson },
-      { label: '5. Cross-Industry Lateral Transfer', value: story.lens?.lateralTransfer }
-    ].filter(item => Boolean(item.value));
+    const items = getStoryLensItems(story);
 
-    dom.readerLens.innerHTML = items.map(item => `
-      <div class="reader__lens-item">
-        <dt>${escapeHtml(item.label)}</dt>
-        <dd>${formatRichLensText(item.value)}</dd>
-      </div>
-    `).join('');
+    dom.readerLens.innerHTML = items.length > 0
+      ? items.map(item => `
+        <div class="reader__lens-item">
+          <dt>${escapeHtml(`${item.num}. ${item.label}`)}</dt>
+          <dd>${formatRichLensText(item.value)}</dd>
+        </div>
+      `).join('')
+      : '<div class="reader__lens-item"><dd>No 5-D strategic breakdown available for this story.</dd></div>';
   }
 
   if (dom.readerExtLink) {
@@ -1197,11 +1218,7 @@ async function copyActiveStoryMarkdown() {
     splitParagraphs(story.narrative).join('\n\n'),
     '',
     '#### Phase B: 5-Dimensional Strategic Lens',
-    story.lens?.delta ? `1. **The Delta**: ${story.lens.delta}` : '',
-    story.lens?.mechanism ? `2. **The Mechanism**: ${story.lens.mechanism}` : '',
-    story.lens?.strategicImpact ? `3. **Strategic Impact**: ${story.lens.strategicImpact}` : '',
-    story.lens?.coreLesson ? `4. **Core Lesson**: ${story.lens.coreLesson}` : '',
-    story.lens?.lateralTransfer ? `5. **Lateral Transfer**:\n${story.lens.lateralTransfer}` : ''
+    ...getStoryLensItems(story).map(item => `${item.num}. **${item.label}**: ${item.value}`)
   ].filter(Boolean).join('\n');
 
   try {
