@@ -1,8 +1,8 @@
 ﻿# Business News Analyst - Persistent Iteration Log
 
 ## Pinned Calibration Rules
-- **4-Pillar Commercial Plumbing**: Maintain Primary/Secondary/Tertiary offtake, Gross-to-Net waterfall, Distributor ROIC, and Omnichannel conflict checks across Section 1 (Marketing) and Section 2 (Distribution & Sales).
-- **Moneycontrol Pro & FMCG Margin Defenses**: Keep Moneycontrol / MC Pro coverage and FMCG loyalty/pricing-tier shifts integrated into Sections 1, 2, and 4.
+- **Consumer & Retail Framing Scope**: Apply Commercial Plumbing (primary/secondary offtake, distributor ROIC, omnichannel conflict) and FMCG margin-defense checks ONLY inside the body/analysis of relevant consumer, retail, or FMCG stories in Sections 1–2. NEVER force FMCG/offtake terminology onto unrelated tech, antitrust, AI, or macro stories, and NEVER rename the canonical 5-D Lens headings (`What Changed (The Delta)`, `How It Changed (The Mechanism)`, `Strategic Impact`, `Core Lesson`, `Cross-Industry Application`).
+- **Moneycontrol Pro Coverage**: Keep Moneycontrol / MC Pro sources integrated across Sections 1, 2, and 4 when relevant.
 - **Region Mix & Grounded Depth**: Target **7 India / 5 Global** (60% / 40%), `285–370w` 3-paragraph Phase A narratives on rich full-text stories, inverted-pyramid ledes (`<=35w`), active newsroom attribution (`said`), and zero AI-slop terminology.
 
 ## Run Date: 2026-11-06 (Iteration #3 Moneycontrol Pro Integration)

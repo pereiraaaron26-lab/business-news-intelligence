@@ -98,6 +98,12 @@ function parseBriefingStories(markdown) {
       const deltaMatch = sChunk.match(/1\.\s+\*\*What Changed[^\*]*\*\*:\s*([\s\S]*?)(?=\r?\n\d+\.\s+\*\*|\r?\n---|\r?\n###|$)/i);
       if (deltaMatch) delta = deltaMatch[1].trim();
 
+      const hasMechanism = /2\.\s+\*\*How It Changed[^\*]*\*\*:/i.test(sChunk);
+      const hasImpact = /3\.\s+\*\*Strategic Impact[^\*]*\*\*:/i.test(sChunk);
+      const hasLesson = /4\.\s+\*\*Core Lesson[^\*]*\*\*:/i.test(sChunk);
+      const hasLateral = /5\.\s+\*\*Cross-Industry[^\*]*\*\*:/i.test(sChunk);
+      const hasCanonicalLens = Boolean(delta && hasMechanism && hasImpact && hasLesson && hasLateral);
+
       stories.push({
         sectionNumber: secNum,
         sectionTitle: secTitle,
@@ -109,7 +115,8 @@ function parseBriefingStories(markdown) {
         href,
         narrative,
         narrativeWordCount: countWords(narrative),
-        delta
+        delta,
+        hasCanonicalLens
       });
     }
   }
@@ -336,6 +343,13 @@ function verifyBriefingMarkdown(markdown, articlesPayload = null, feedsArray = n
     // 3. Sponsor / Advertorial check
     if (SPONSOR_URL_REGEX.test(s.href) || (auditRecord && auditRecord.isSponsored)) {
       const msg = `[SPONSOR_CONTENT] ${label}: story originates from sponsored/advertorial content (${auditRecord ? auditRecord.rawFeedUrl : s.href})`;
+      errors.push(msg);
+      findings.push(msg);
+    }
+
+    // 3b. Canonical 5-D Strategic Lens header check
+    if (!s.hasCanonicalLens) {
+      const msg = `[NON_CANONICAL_LENS] ${label}: 5-D Lens must use the exact numbered headers (1. What Changed (The Delta), 2. How It Changed (The Mechanism), 3. Strategic Impact, 4. Core Lesson, 5. Cross-Industry Application).`;
       errors.push(msg);
       findings.push(msg);
     }

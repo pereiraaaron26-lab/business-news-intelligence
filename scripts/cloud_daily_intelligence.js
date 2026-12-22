@@ -558,6 +558,7 @@ RULES:
 3. Expand every shallow full-text Phase A narrative to 285–370 words across 3 substantive paragraphs using ONLY verified facts from \`articleBody\`.
 4. Ensure 7 India and 5 Global stories overall across Sections 1-6.
 5. Follow the Newsroom Style & Anti-Slop rules (no banned words like landscape, comprehensive, leverage, leveraged, robust, ecosystem, massive, aggressively, significantly).
+6. Keep the EXACT 5-Dimensional Lens numbered headers: \`1. **What Changed (The Delta)**:\`, \`2. **How It Changed (The Mechanism)**:\`, \`3. **Strategic Impact**:\`, \`4. **Core Lesson (What We Can Learn)**:\`, \`5. **Cross-Industry Application (Lateral Transfer)**:\`. Never rename them to Commercial Plumbing / FMCG / Distributor ROIC.
 
 CURRENT DRAFT (Note: URLs must be converted back to [[CANDIDATE_ID]] tokens from the pack):
 ${currentMarkdown}
@@ -586,8 +587,8 @@ async function callGeminiApi(prompt, options = {}) {
   const baseModels = [
     options.model || GEMINI_MODEL,
     'gemini-3.6-flash',
-    GEMINI_FALLBACK_MODEL,
-    'gemini-3-flash-preview'
+    'gemini-3-flash-preview',
+    GEMINI_FALLBACK_MODEL
   ].filter(Boolean);
   let modelsToTry = Array.from(new Set(baseModels));
   let discoveredFallbacks = false;

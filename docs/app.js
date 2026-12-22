@@ -762,22 +762,12 @@ function renderFilterMetadata() {
 
 function getStoryLensItems(story) {
   const lens = story?.lens || {};
-  if (Array.isArray(lens.items) && lens.items.length > 0) {
-    return lens.items
-      .filter(item => item && item.value)
-      .map((item, idx) => ({
-        num: item.index || idx + 1,
-        label: item.label || `Dimension ${idx + 1}`,
-        value: item.value
-      }));
-  }
-
   return [
-    { num: 1, label: 'Delta', value: lens.delta },
-    { num: 2, label: 'Mechanism', value: lens.mechanism },
-    { num: 3, label: 'Impact', value: lens.strategicImpact },
-    { num: 4, label: 'Core Lesson', value: lens.coreLesson },
-    { num: 5, label: 'Lateral Transfer', value: lens.lateralTransfer }
+    { num: 1, label: 'What Changed (The Delta)', shortLabel: 'Delta', value: lens.delta },
+    { num: 2, label: 'How It Changed (The Mechanism)', shortLabel: 'Mechanism', value: lens.mechanism },
+    { num: 3, label: 'Strategic Impact', shortLabel: 'Strategic Impact', value: lens.strategicImpact },
+    { num: 4, label: 'Core Lesson', shortLabel: 'Core Lesson', value: lens.coreLesson },
+    { num: 5, label: 'Cross-Industry Lateral Transfer', shortLabel: 'Lateral Transfer', value: lens.lateralTransfer }
   ].filter(item => Boolean(item.value));
 }
 
@@ -866,7 +856,7 @@ function buildClippingMarkup(story) {
                   return '<div class="postit__row">No 5-D strategic breakdown available for this story.</div>';
                 }
                 return lensItems.map(item => `
-                  <div class="postit__row"><dt class="postit__label">${escapeHtml(`${item.num}. ${item.label}`)}</dt><dd style="display:inline;margin:0">${formatRichLensText(item.value)}</dd></div>
+                  <div class="postit__row"><dt class="postit__label">${escapeHtml(`${item.num}. ${item.shortLabel}`)}</dt><dd style="display:inline;margin:0">${formatRichLensText(item.value)}</dd></div>
                 `).join('');
               })()}
             </dl>

@@ -282,57 +282,21 @@ function parseMarkdownBriefing(filePath, options = {}) {
       let strategicImpact = '';
       let coreLesson = '';
       let lateralTransfer = '';
-      let lensItems = [];
 
-      const lensBlockMatch = sChunk.match(/####\s+The 5-Dimensional[^\r\n]*\r?\n([\s\S]*?)(?=\r?\n---|\r?\n###|\r?\n##|$)/i);
-      const lensSource = lensBlockMatch ? lensBlockMatch[1] : sChunk;
-
-      const deltaMatch = lensSource.match(/1\.\s+\*\*What Changed\s*\((?:The\s+)?Delta\)\*\*:\s*([\s\S]*?)(?=\r?\n\d+\.\s+\*\*|\r?\n---|\r?\n###|$)/i);
+      const deltaMatch = sChunk.match(/1\.\s+\*\*What Changed\s*\((?:The\s+)?Delta\)\*\*:\s*([\s\S]*?)(?=\r?\n\d+\.\s+\*\*|\r?\n---|\r?\n###|$)/i);
       if (deltaMatch) delta = deltaMatch[1].trim();
 
-      const mechMatch = lensSource.match(/2\.\s+\*\*How It Changed\s*\((?:The\s+)?Mechanism\)\*\*:\s*([\s\S]*?)(?=\r?\n\d+\.\s+\*\*|\r?\n---|\r?\n###|$)/i);
+      const mechMatch = sChunk.match(/2\.\s+\*\*How It Changed\s*\((?:The\s+)?Mechanism\)\*\*:\s*([\s\S]*?)(?=\r?\n\d+\.\s+\*\*|\r?\n---|\r?\n###|$)/i);
       if (mechMatch) mechanism = mechMatch[1].trim();
 
-      const impactMatch = lensSource.match(/3\.\s+\*\*Strategic Impact\*\*:\s*([\s\S]*?)(?=\r?\n\d+\.\s+\*\*|\r?\n---|\r?\n###|$)/i);
+      const impactMatch = sChunk.match(/3\.\s+\*\*Strategic Impact\*\*:\s*([\s\S]*?)(?=\r?\n\d+\.\s+\*\*|\r?\n---|\r?\n###|$)/i);
       if (impactMatch) strategicImpact = impactMatch[1].trim();
 
-      const lessonMatch = lensSource.match(/4\.\s+\*\*Core Lesson[^*]*\*\*:\s*([\s\S]*?)(?=\r?\n\d+\.\s+\*\*|\r?\n---|\r?\n###|$)/i);
+      const lessonMatch = sChunk.match(/4\.\s+\*\*Core Lesson[^*]*\*\*:\s*([\s\S]*?)(?=\r?\n\d+\.\s+\*\*|\r?\n---|\r?\n###|$)/i);
       if (lessonMatch) coreLesson = lessonMatch[1].trim();
 
-      const lateralMatch = lensSource.match(/5\.\s+\*\*Cross-Industry[^*]*\*\*:\s*([\s\S]*?)(?=\r?\n---|\r?\n###|\r?\n##|$)/i);
+      const lateralMatch = sChunk.match(/5\.\s+\*\*Cross-Industry[^*]*\*\*:\s*([\s\S]*?)(?=\r?\n---|\r?\n###|\r?\n##|$)/i);
       if (lateralMatch) lateralTransfer = lateralMatch[1].trim();
-
-      // Generic numbered fallback for briefings using custom analytical pillar headings (e.g. 2026-12-22)
-      if (lensBlockMatch) {
-        const numberedMatches = Array.from(
-          lensSource.matchAll(/(?:^|\r?\n)(\d+)\.\s+\*\*([^*]+)\*\*:\s*([\s\S]*?)(?=\r?\n\d+\.\s+\*\*|$)/g)
-        );
-        lensItems = numberedMatches
-          .map(m => ({
-            index: Number(m[1]),
-            label: m[2].trim(),
-            value: m[3].trim()
-          }))
-          .filter(item => item.value.length > 0);
-
-        if (!delta && !mechanism && !strategicImpact && !coreLesson && !lateralTransfer && lensItems.length > 0) {
-          delta = lensItems[0]?.value || '';
-          mechanism = lensItems[1]?.value || '';
-          strategicImpact = lensItems[2]?.value || '';
-          coreLesson = lensItems[3]?.value || '';
-          lateralTransfer = lensItems[4]?.value || '';
-        }
-      }
-
-      if (lensItems.length === 0) {
-        lensItems = [
-          { index: 1, label: 'Delta', value: delta },
-          { index: 2, label: 'Mechanism', value: mechanism },
-          { index: 3, label: 'Impact', value: strategicImpact },
-          { index: 4, label: 'Core Lesson', value: coreLesson },
-          { index: 5, label: 'Lateral Transfer', value: lateralTransfer }
-        ].filter(item => Boolean(item.value));
-      }
 
       const signalText = `${headline}\n${delta}\n${mechanism}\n${strategicImpact}\n${narrative}`;
       const signals = deriveSignals(signalText, sourcesSignals);
@@ -362,8 +326,7 @@ function parseMarkdownBriefing(filePath, options = {}) {
           mechanism,
           strategicImpact,
           coreLesson,
-          lateralTransfer,
-          items: lensItems
+          lateralTransfer
         }
       });
     }
