@@ -568,18 +568,21 @@ ${JSON.stringify(candidatePack, null, 2)}
 
 async function callGeminiApi(prompt, options = {}) {
   if (!GEMINI_API_KEY) throw new Error('GEMINI_API_KEY environment variable is missing.');
-  const modelsToTry = Array.from(new Set([options.model || GEMINI_MODEL, GEMINI_FALLBACK_MODEL].filter(Boolean)));
+  const modelsToTry = Array.from(new Set([
+    options.model || GEMINI_MODEL,
+    GEMINI_FALLBACK_MODEL,
+    'gemini-2.5-flash',
+    'gemini-2.5-flash-lite'
+  ].filter(Boolean)));
   const temperature = options.temperature ?? 0.15;
   const maxOutputTokens = options.maxOutputTokens ?? 32768;
   const thinkingLevel = options.thinkingLevel || 'LOW';
   const timeoutMs = options.timeoutMs ?? 180000;
+  const maxAttemptsPerModel = 2;
 
   let lastError = null;
   for (let i = 0; i < modelsToTry.length; i++) {
     const model = modelsToTry[i];
-    console.log(`[Gemini API] Requesting ${options.label || 'synthesis'} from ${model} (maxOutputTokens=${maxOutputTokens}, thinking=${thinkingLevel})...`);
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), timeoutMs);
     const generationConfig = {
       temperature,
       maxOutputTokens
@@ -588,51 +591,69 @@ async function callGeminiApi(prompt, options = {}) {
       generationConfig.thinkingConfig = { thinkingLevel };
     }
 
-    let response;
-    try {
-      response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${GEMINI_API_KEY}`, {
-        method: 'POST',
-        signal: controller.signal,
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          contents: [{ parts: [{ text: prompt }] }],
-          generationConfig
-        })
-      });
-    } catch (err) {
-      lastError = err;
-      if (i + 1 < modelsToTry.length) {
-        console.warn(`[Gemini API] ${model} failed (${err.name || 'Error'}: ${err.message}); falling back to ${modelsToTry[i + 1]}...`);
-        await sleep(1500);
-        continue;
-      }
-      throw err;
-    } finally {
-      clearTimeout(timer);
-    }
+    for (let attempt = 1; attempt <= maxAttemptsPerModel; attempt++) {
+      console.log(`[Gemini API] Requesting ${options.label || 'synthesis'} from ${model} (attempt ${attempt}/${maxAttemptsPerModel}, maxOutputTokens=${maxOutputTokens}, thinking=${thinkingLevel})...`);
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), timeoutMs);
 
-    if (!response.ok) {
-      const errText = await response.text();
-      lastError = new Error(`Gemini API (${model}) failed (${response.status}): ${errText}`);
-      if ((response.status === 404 || response.status === 429 || response.status >= 500) && i + 1 < modelsToTry.length) {
-        console.warn(`[Gemini API] Falling back to ${modelsToTry[i + 1]} after HTTP ${response.status}...`);
-        await sleep(1500);
-        continue;
+      let response;
+      try {
+        response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${GEMINI_API_KEY}`, {
+          method: 'POST',
+          signal: controller.signal,
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            contents: [{ parts: [{ text: prompt }] }],
+            generationConfig
+          })
+        });
+      } catch (err) {
+        lastError = err;
+        if (attempt < maxAttemptsPerModel) {
+          const waitMs = 4000 * attempt;
+          console.warn(`[Gemini API] ${model} network error (${err.name || 'Error'}: ${err.message}); retrying in ${waitMs / 1000}s...`);
+          await sleep(waitMs);
+          continue;
+        }
+        if (i + 1 < modelsToTry.length) {
+          console.warn(`[Gemini API] ${model} failed (${err.name || 'Error'}: ${err.message}); falling back to ${modelsToTry[i + 1]}...`);
+          await sleep(1500);
+        }
+        break;
+      } finally {
+        clearTimeout(timer);
       }
-      throw lastError;
-    }
 
-    const data = await response.json();
-    const candidate = data?.candidates?.[0];
-    const finishReason = candidate?.finishReason || 'UNKNOWN';
-    const usage = data?.usageMetadata || {};
-    console.log(`[Gemini API] ${model} finishReason=${finishReason}, outTokens=${usage.candidatesTokenCount || '?'}, thoughtTokens=${usage.thoughtsTokenCount || 0}`);
-    const text = candidate?.content?.parts?.[0]?.text;
-    if (!text) {
-      lastError = new Error(`Empty response received from Gemini API (${model}).`);
-      continue;
+      if (!response.ok) {
+        const errText = await response.text();
+        lastError = new Error(`Gemini API (${model}) failed (${response.status}): ${errText}`);
+        const isTransient = response.status === 429 || response.status >= 500;
+        if (isTransient && attempt < maxAttemptsPerModel) {
+          const waitMs = 5000 * attempt;
+          console.warn(`[Gemini API] ${model} returned HTTP ${response.status}; retrying in ${waitMs / 1000}s...`);
+          await sleep(waitMs);
+          continue;
+        }
+        if ((response.status === 404 || isTransient) && i + 1 < modelsToTry.length) {
+          console.warn(`[Gemini API] Falling back to ${modelsToTry[i + 1]} after HTTP ${response.status}...`);
+          await sleep(1500);
+          break;
+        }
+        throw lastError;
+      }
+
+      const data = await response.json();
+      const candidate = data?.candidates?.[0];
+      const finishReason = candidate?.finishReason || 'UNKNOWN';
+      const usage = data?.usageMetadata || {};
+      console.log(`[Gemini API] ${model} finishReason=${finishReason}, outTokens=${usage.candidatesTokenCount || '?'}, thoughtTokens=${usage.thoughtsTokenCount || 0}`);
+      const text = candidate?.content?.parts?.[0]?.text;
+      if (!text) {
+        lastError = new Error(`Empty response received from Gemini API (${model}).`);
+        break;
+      }
+      return { text, modelUsed: model, finishReason };
     }
-    return { text, modelUsed: model, finishReason };
   }
   throw lastError || new Error('Gemini API request failed.');
 }
