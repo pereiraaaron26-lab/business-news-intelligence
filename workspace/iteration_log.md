@@ -47,3 +47,12 @@
 - **Signal Rating**: Pending human review (1-5)
 - **Auto-Adjustments for Next Run**:
   1. Expand rich full-text Phase A narratives toward 285-350w across 3 paragraphs (last avg 288w, 2 shallow).
+
+## Run Date: 2026-12-22 (Automated Telemetry)
+- **Model**: gemini-3.5-flash-lite
+- **Verification**: PASS (errors=0, warnings=3, exactUrls=12/12)
+- **Narrative Depth**: Avg 281w | Full-Text Avg 281w (0 shallow)
+- **Region Mix**: India 12 (100%) / Global 0 (0%)
+- **Signal Rating**: Pending human review (1-5)
+- **Auto-Adjustments for Next Run**:
+  1. Increase Global story share toward 40% (5 of 12 stories; last Global=0%).

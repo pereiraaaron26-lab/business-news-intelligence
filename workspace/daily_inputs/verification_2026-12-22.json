@@ -1,0 +1,206 @@
+{
+  "passed": true,
+  "totalStories": 12,
+  "errorCount": 0,
+  "warningCount": 3,
+  "exactUrlMatches": 12,
+  "canonicalUrlMatches": 0,
+  "missingUrls": 0,
+  "depthMetrics": {
+    "averageNarrativeWordCount": 281,
+    "averageFullTextWordCount": 281,
+    "fullTextStories": 12,
+    "shallowNarrativeCount": 0
+  },
+  "regionMix": {
+    "India": 12,
+    "IndiaPct": 100,
+    "Global": 0,
+    "GlobalPct": 0
+  },
+  "errors": [],
+  "warnings": [
+    "[UNVERIFIED_NUMBERS] Story 3 (VIP Industries Deploys Connected TV and Retail Analy): figures not found in source text -> ₹9,000, ₹40,000",
+    "[UNVERIFIED_NUMBERS] Story 8 (Acko Files DRHP for ₹1,250 Crore IPO to Strengthen I): figures not found in source text -> ₹3,000 crore",
+    "[REGION_MIX_DRIFT] Region mix is India 12 (100%) / Global 0 (0%), outside target 60/40 band (30-50% Global)"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "section": "Marketing",
+      "headline": "Ferrero Expands Premium India Portfolio with Kinder Bueno Debut",
+      "url": "https://brandequity.economictimes.indiatimes.com/news/marketing/ferrero-deepens-india-play-as-it-looks-to-expand-its-global-brand-portfolio/136901976",
+      "urlMatchType": "exact",
+      "matchedSource": "ET Brand Equity",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 289,
+      "currencyClaimsChecked": 1,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 2,
+      "section": "Marketing",
+      "headline": "Acko Prioritizes Always-On CTV Over Burst Campaigns to Capture Urban Households",
+      "url": "https://brandequity.economictimes.indiatimes.com/news/media/always-on-vs-burst-campaigns-which-ctv-strategy-worked-better-in-2026/136942731",
+      "urlMatchType": "exact",
+      "matchedSource": "ET Brand Equity",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 261,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 3,
+      "section": "Distribution & Sales",
+      "headline": "VIP Industries Deploys Connected TV and Retail Analytics for Savoy Paris Luxury Launch",
+      "url": "https://brandequity.economictimes.indiatimes.com/news/media/establishing-a-link-between-ctv-exposure-and-store-visit-remains-difficult-vip-industries-sameer-wanchoo/136943872",
+      "urlMatchType": "exact",
+      "matchedSource": "ET Brand Equity",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 264,
+      "currencyClaimsChecked": 6,
+      "unverifiedNumbers": [
+        "₹9,000",
+        "₹40,000"
+      ],
+      "findings": [
+        "[UNVERIFIED_NUMBERS] Story 3 (VIP Industries Deploys Connected TV and Retail Analy): figures not found in source text -> ₹9,000, ₹40,000"
+      ]
+    },
+    {
+      "index": 4,
+      "section": "Distribution & Sales",
+      "headline": "India’s Bilateral Trade Pacts Spur Surge in Grade-A Industrial Warehousing Demand",
+      "url": "https://www.moneycontrol.com/news/business/real-estate/india-us-trade-deal-pacts-with-eu-and-canada-could-drive-manufacturing-led-demand-for-warehouses-industrial-parks-14109342.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Moneycontrol",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 274,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 5,
+      "section": "Product",
+      "headline": "Triton Investment Advisors Closes Second Fund at ₹275 Crore to Back B2B Startups",
+      "url": "https://inc42.com/buzz/triton-investment-advisors-closes-second-fund-at-%E2%82%B9275-cr/",
+      "urlMatchType": "exact",
+      "matchedSource": "Inc42",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 261,
+      "currencyClaimsChecked": 7,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 6,
+      "section": "Product",
+      "headline": "Reliance Jio Withdraws ₹198 Prepaid Plan, Elevating Entry Cost for Unlimited 5G",
+      "url": "https://www.livemint.com/industry/telecom/jio-discontinues-198-prepaid-plan-with-unlimited-5g-subscribers-now-need-349-recharge-11797843006048.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Industry",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 290,
+      "currencyClaimsChecked": 2,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 7,
+      "section": "Finance",
+      "headline": "Traya Secures ₹500 Crore from Verlinvest at ₹3,200 Crore Valuation for Expansion",
+      "url": "https://www.livemint.com/companies/news/traya-raises-rs-500-crore-verlinvest-at-rs-3200-crore-valuation-11797910940298.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Companies",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 256,
+      "currencyClaimsChecked": 4,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 8,
+      "section": "Finance",
+      "headline": "Acko Files DRHP for ₹1,250 Crore IPO to Strengthen Insurance Capital Reserves",
+      "url": "https://entrackr.com/news/acko-files-drhp-for-rs-1250-cr-fresh-issue-amazon-lightspeed-among-ofs-sellers-12935343",
+      "urlMatchType": "exact",
+      "matchedSource": "Entrackr",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 297,
+      "currencyClaimsChecked": 9,
+      "unverifiedNumbers": [
+        "₹3,000 crore"
+      ],
+      "findings": [
+        "[UNVERIFIED_NUMBERS] Story 8 (Acko Files DRHP for ₹1,250 Crore IPO to Strengthen I): figures not found in source text -> ₹3,000 crore"
+      ]
+    },
+    {
+      "index": 9,
+      "section": "Technology",
+      "headline": "Anthropic Research Curbs Spark Global Backlash and Raise Sovereign AI Stakes in India",
+      "url": "https://www.moneycontrol.com/artificial-intelligence/anthropic-s-ai-research-curbs-could-pose-fresh-challenges-for-india-s-ai-startups-article-14109259.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Moneycontrol",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 286,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 10,
+      "section": "Technology",
+      "headline": "CCI Examines Antitrust Complaint Against Meta Over WhatsApp AI Agent Restrictions",
+      "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents/articleshow/136945027.cms",
+      "urlMatchType": "exact",
+      "matchedSource": "ET Tech",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 303,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 11,
+      "section": "Strategy & Ops",
+      "headline": "Zydus Wellness Expands Portfolio Mix and Premium Offerings to Mitigate Weather Volatility",
+      "url": "https://www.moneycontrol.com/news/business/zydus-wellness-to-focus-on-new-products-widen-portfolio-to-drive-growth-ceo-tarun-arora-14109268.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Moneycontrol",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 282,
+      "currencyClaimsChecked": 1,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 12,
+      "section": "Strategy & Ops",
+      "headline": "Nazara Technologies Founder Nitish Mittersain Offloads 2.42% Stake Worth ₹350 Crore",
+      "url": "https://inc42.com/buzz/nazaras-nitish-mittersain-sells-stake-worth-%E2%82%B9350-cr-after-board-exit/",
+      "urlMatchType": "exact",
+      "matchedSource": "Inc42",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 312,
+      "currencyClaimsChecked": 7,
+      "unverifiedNumbers": [],
+      "findings": []
+    }
+  ]
+}

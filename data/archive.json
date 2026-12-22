@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-22",
+    "date": "December 22, 2026",
+    "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
+    "totalStories": 12,
+    "averageWordCount": 281,
+    "regionMix": {
+      "India": 12,
+      "Global": 0
+    },
+    "macroThemes": [
+      "Consumer Portfolio Diversification and Premiumization Strategies: Confectionery and wellness brands such as Ferrero India and Zydus Wellness are shifting capital toward premium tiers, localized R&D, and refrigerated retail infrastructure to capture surging urban disposable income and mitigate weather-induced volume volatility. Concurrently, VIP Industries and Traya are deploying targeted connected TV campaigns and physical diagnostic centers to drive high-margin customer acquisition across metropolitan markets.",
+      "Regulatory Enforcement and Platform Gatekeeping Friction: Digital giants and financial platforms face mounting regulatory intervention as India's Competition Commission reviews Meta over WhatsApp AI agent restrictions, and SEBI processes public offering filings from Acko. Meanwhile, domestic AI startups navigate algorithmic export controls following Anthropic's pretraining research restrictions, accelerating the demand for sovereign infrastructure.",
+      "Telecommunications Tariff Adjustments and Industrial Logistics Expansion: Reliance Jio eliminated its entry-level unlimited 5G prepaid plan to protect average revenue per user, forcing subscribers toward higher-priced recharge tiers. In parallel, bilateral trade agreements with Western economies are accelerating Grade-A industrial warehousing absorption across manufacturing clusters managed by firms like Welspun One and Horizon Industrial Parks."
+    ]
+  },
+  {
     "id": "2026-12-21",
     "date": "December 21, 2026",
     "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
