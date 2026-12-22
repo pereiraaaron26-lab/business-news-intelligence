@@ -12,13 +12,17 @@
         document.documentElement.setAttribute('data-theme', savedScheme);
         if (savedScheme === 'dark') document.documentElement.classList.add('dark');
       }
+      var params = new URLSearchParams(window.location.search);
+      if (params.get('embed') === '1') {
+        document.documentElement.setAttribute('data-embed', 'true');
+      }
     } catch (e) {}
   </script>
-  <title>Business News Archive — 5-Dimensional Strategic Lens</title>
-  <meta name="description" content="A daily business-news briefing for founders, executives, and allocators. In-depth context narratives paired with 5-dimensional strategic breakdowns across Marketing, Finance, Technology, and Strategy.">
+  <title>The Strategic Dispatch — Daily Business Intelligence</title>
+  <meta name="description" content="A daily business newspaper briefing for founders, executives, and allocators. Verified reporting paired with flippable 5-dimensional strategic Post-It notes.">
   <link rel="canonical" href="https://pereiraaaron26-lab.github.io/business-news-intelligence/">
 
-  <!-- Custom Paper & Ink Wabi-Sabi Stylesheet -->
+  <!-- Editorial Broadsheet & Post-It Stylesheet -->
   <link rel="stylesheet" href="styles.css">
 
   <!-- Offline / Local fallback data bundle -->
@@ -26,22 +30,32 @@
 </head>
 <body>
 
-  <a href="#main-content" class="skip-link visually-hidden">Skip to briefing stories</a>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to front page stories</a>
 
   <div class="shell">
 
-    <!-- Top Navigation -->
-    <header class="site-header">
-      <nav class="topnav" aria-label="Primary">
-        <a href="./" class="topnav__brand">Daily Business Intelligence</a>
+    <!-- Newspaper Masthead & Edition Folio -->
+    <header class="masthead">
+      <div class="masthead__bar">
+        <span class="masthead__desk">India &amp; Global Business Desk · 5-Dimensional Intelligence</span>
 
-        <div class="topnav__actions">
+        <div class="masthead__actions">
           <div class="archive-picker">
             <label for="archive-select" class="visually-hidden">Briefing edition date</label>
             <select id="archive-select" class="archive-select" aria-label="Briefing edition date">
               <option value="latest">Latest Edition</option>
             </select>
           </div>
+
+          <button type="button" class="flip-all-btn" id="flip-all-btn" aria-pressed="false" title="Flip all visible stories to their 5-D Post-It notes">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 12a9 9 0 0 1 15-6.7L21 8"></path>
+              <path d="M21 3v5h-5"></path>
+              <path d="M21 12a9 9 0 0 1-15 6.7L3 16"></path>
+              <path d="M3 21v-5h5"></path>
+            </svg>
+            <span>Flip All Notes</span>
+          </button>
 
           <button class="themetoggle" id="themetoggle" type="button" aria-label="Switch color theme">
             <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -53,46 +67,50 @@
             </svg>
           </button>
         </div>
-      </nav>
+      </div>
+
+      <div class="masthead__nameplate-wrap">
+        <h1 id="hero-title" class="masthead__nameplate">
+          The Strategic <span class="masthead__accent">Dispatch</span>
+        </h1>
+        <p class="masthead__deck">
+          Full verified reporting on the front — tap any clipping anywhere to flip it like a desk Post-It for its 5-dimensional strategic breakdown.
+        </p>
+      </div>
+
+      <div class="masthead__folio">
+        <div class="folio__left">
+          <span class="folio__edition" id="hero-edition-badge">Daily Edition</span>
+          <span class="folio__sep" aria-hidden="true">·</span>
+          <span class="folio__meta" id="hero-meta">Loading briefing edition…</span>
+        </div>
+        <div class="folio__right">
+          <span class="folio__verified" id="hero-verified" hidden></span>
+        </div>
+      </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero__badges">
-        <span class="hanko" id="hero-edition-badge">Daily Digest</span>
-        <span class="hero__verified" id="hero-verified" hidden></span>
-      </div>
-      <h1 id="hero-title">Business <span class="hl--ochre">News Archive</span></h1>
-      <p>
-        A daily business-news briefing for founders, executives, and allocators. Every card carries the
-        verified reporting — and the 5-dimensional strategic angle an operator needs to understand.
-      </p>
-      <p class="hero__meta" id="hero-meta">
-        Loading briefing edition…
-      </p>
-    </section>
-
-    <!-- Executive Synthesis & Macro Themes -->
-    <section class="synthesis" id="synthesis-section" aria-labelledby="synthesis-heading" hidden>
-      <div class="synthesis__head">
-        <div class="synthesis__title-wrap">
-          <h2 id="synthesis-heading" class="synthesis__title">Executive Synthesis</h2>
-          <span class="synthesis__sub" id="synthesis-sub">Macro Cross-Currents</span>
+    <!-- Front-Page Macro Wire (Executive Synthesis) -->
+    <section class="wire" id="synthesis-section" aria-labelledby="synthesis-heading" hidden>
+      <div class="wire__head">
+        <div class="wire__title-wrap">
+          <h2 id="synthesis-heading" class="wire__title">Today’s Macro Wire</h2>
+          <span class="wire__sub" id="synthesis-sub">Cross-Currents</span>
         </div>
-        <button type="button" class="synthesis__toggle" id="synthesis-toggle" aria-expanded="true" aria-controls="synthesis-grid">
-          Hide themes
+        <button type="button" class="wire__toggle" id="synthesis-toggle" aria-expanded="false" aria-controls="synthesis-grid">
+          Show Macro Wire
         </button>
       </div>
-      <div class="synthesis__grid" id="synthesis-grid">
-        <!-- Macro theme cards injected by app.js -->
+      <div class="wire__grid" id="synthesis-grid" hidden>
+        <!-- Macro theme columns injected by app.js -->
       </div>
     </section>
 
-    <!-- Controls: Filter Chips, Region/Signal Filters & Search -->
-    <section class="controls" aria-label="Filter and search stories">
-      <div class="chips" id="chips-container" role="group" aria-label="Filter by category">
+    <!-- Section Tabs, Region/Signal Filters & Search -->
+    <section class="controls" aria-label="Section navigation and filters">
+      <div class="section-tabs" id="chips-container" role="group" aria-label="Filter by newspaper section">
         <button type="button" class="chip is-on" data-cat="all" aria-pressed="true">
-          All <span class="chip__n" id="chip-count-all">0</span>
+          All Stories <span class="chip__n" id="chip-count-all">0</span>
         </button>
         <button type="button" class="chip" data-cat="Marketing" aria-pressed="false" style="--accent:var(--indigo);--tint:var(--wash-indigo)">
           <span class="chip__dot" aria-hidden="true"></span>
@@ -132,7 +150,7 @@
 
         <div class="controls__filters">
           <div class="region-chips" id="region-chips" role="group" aria-label="Filter by region" hidden>
-            <button type="button" class="pill is-on" data-region="all" aria-pressed="true">All Regions</button>
+            <button type="button" class="pill is-on" data-region="all" aria-pressed="true">All Desks</button>
             <button type="button" class="pill" data-region="India" aria-pressed="false">India <span class="chip__n" id="region-count-india">0</span></button>
             <button type="button" class="pill" data-region="Global" aria-pressed="false">Global <span class="chip__n" id="region-count-global">0</span></button>
           </div>
@@ -146,17 +164,20 @@
         </div>
       </div>
 
-      <p class="results-status" id="results-status" aria-live="polite"></p>
+      <div class="status-bar">
+        <p class="results-status" id="results-status" aria-live="polite"></p>
+        <p class="interactive-hint"><strong>Tap anywhere</strong> on a clipping to flip between Summary &amp; 5-D Note</p>
+      </div>
     </section>
 
-    <!-- Cards Grid Container -->
-    <main class="cards-grid" id="main-content" tabindex="-1">
-      <!-- Article cards injected by app.js -->
+    <!-- Newspaper Broadsheet Content -->
+    <main class="broadsheet" id="main-content" tabindex="-1">
+      <!-- Front page + flippable clippings injected by app.js -->
     </main>
 
-    <!-- Clean Minimal Footer -->
+    <!-- Colophon Footer -->
     <footer class="footer">
-      <div>Daily Business Intelligence Archive · 5-Dimensional Strategic Synthesis</div>
+      <div>The Strategic Dispatch · Daily Business Intelligence &amp; 5-D Field Notes</div>
       <div id="footer-edition">Updated Daily</div>
     </footer>
 
@@ -167,7 +188,7 @@
     <div class="reader__surface">
       <header class="reader__header">
         <div class="reader__header-meta">
-          <span class="card__tag" id="reader-tag"></span>
+          <span class="clipping__tag" id="reader-tag"></span>
           <span class="reader__meta-line" id="reader-meta-line"></span>
         </div>
         <button type="button" class="reader__close" id="reader-close" autofocus aria-label="Close full analysis">
@@ -186,12 +207,12 @@
         </div>
 
         <section class="reader__section" aria-labelledby="reader-phase-a-heading">
-          <h2 class="reader__kicker" id="reader-phase-a-heading">Phase A · Comprehensive News Context</h2>
+          <h2 class="reader__kicker" id="reader-phase-a-heading">Phase A · Verified News Dispatch</h2>
           <div class="reader__narrative" id="reader-narrative"></div>
         </section>
 
         <section class="reader__section" aria-labelledby="reader-phase-b-heading">
-          <h2 class="reader__kicker" id="reader-phase-b-heading">Phase B · 5-Dimensional Strategic Lens</h2>
+          <h2 class="reader__kicker" id="reader-phase-b-heading">Phase B · 5-Dimensional Strategic Breakdown</h2>
           <dl class="reader__lens" id="reader-lens"></dl>
         </section>
       </div>

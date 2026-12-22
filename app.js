@@ -1,5 +1,5 @@
 /**
- * Business News Archive - Clean Wabi-Sabi Client Application
+ * The Strategic Dispatch — Editorial Broadsheet & Flippable Post-It App
  */
 
 const state = {
@@ -11,6 +11,7 @@ const state = {
   pendingLatest: null,
   data: null,
   filteredStories: [],
+  flippedIds: new Set(),
   activeCat: 'all',
   activeRegion: 'all',
   activeSignal: 'all',
@@ -20,6 +21,7 @@ const state = {
 
 const dom = {
   archiveSelect: document.getElementById('archive-select'),
+  flipAllBtn: document.getElementById('flip-all-btn'),
   themetoggle: document.getElementById('themetoggle'),
   heroEditionBadge: document.getElementById('hero-edition-badge'),
   heroVerified: document.getElementById('hero-verified'),
@@ -292,8 +294,8 @@ async function switchEdition(editionId) {
 
   state.data = loaded;
   state.activeEditionId = loaded.briefingId || editionId;
+  state.flippedIds.clear();
 
-  // Reset signal/region filters if unavailable in the switched edition
   state.activeSignal = 'all';
   const hasRegions = (loaded.stories || []).some(s => Boolean(s.region));
   if (!hasRegions) state.activeRegion = 'all';
@@ -321,6 +323,10 @@ function setupEvents() {
     dom.themetoggle.addEventListener('click', toggleTheme);
   }
 
+  if (dom.flipAllBtn) {
+    dom.flipAllBtn.addEventListener('click', toggleFlipAll);
+  }
+
   if (dom.archiveSelect) {
     dom.archiveSelect.addEventListener('change', (e) => {
       switchEdition(e.target.value);
@@ -332,7 +338,7 @@ function setupEvents() {
       const expanded = dom.synthesisToggle.getAttribute('aria-expanded') === 'true';
       const next = !expanded;
       dom.synthesisToggle.setAttribute('aria-expanded', String(next));
-      dom.synthesisToggle.textContent = next ? 'Hide themes' : 'Show themes';
+      dom.synthesisToggle.textContent = next ? 'Hide Macro Wire' : 'Show Macro Wire';
       dom.synthesisGrid.hidden = !next;
     });
   }
@@ -369,14 +375,32 @@ function setupEvents() {
 
   if (dom.cardsContainer) {
     dom.cardsContainer.addEventListener('click', (e) => {
+      const flipTrigger = e.target.closest('[data-flip-story]');
+      if (flipTrigger) {
+        toggleStoryFlip(flipTrigger.dataset.flipStory, flipTrigger);
+        return;
+      }
+
       const openTrigger = e.target.closest('[data-open-story]');
       if (openTrigger) {
         openReader(openTrigger.dataset.openStory);
         return;
       }
+
       const resetTrigger = e.target.closest('#reset-filters-btn');
       if (resetTrigger) {
         resetAllFilters();
+        return;
+      }
+
+      // Tap anywhere on a clipping surface to flip (unless clicking a link/button or selecting text)
+      if (e.target.closest('a, button, input, select')) return;
+      const selection = window.getSelection ? window.getSelection().toString().trim() : '';
+      if (selection.length > 0) return;
+
+      const clippingEl = e.target.closest('.clipping[data-story-id]');
+      if (clippingEl) {
+        toggleStoryFlip(clippingEl.dataset.storyId);
       }
     });
   }
@@ -415,6 +439,94 @@ function resetAllFilters() {
   if (dom.signalSelect) dom.signalSelect.value = 'all';
   setActiveCategory('all');
   setActiveRegion('all');
+}
+
+/* =====================================================================
+   Post-It Flip Interaction & Accessibility Sync
+   ===================================================================== */
+function syncClippingFaceState(clippingEl, isFlipped) {
+  if (!clippingEl) return;
+  clippingEl.classList.toggle('is-flipped', isFlipped);
+
+  const front = clippingEl.querySelector('.clipping__face--front');
+  const back = clippingEl.querySelector('.clipping__face--back');
+  if (front) {
+    front.inert = isFlipped;
+    front.setAttribute('aria-hidden', String(isFlipped));
+  }
+  if (back) {
+    back.inert = !isFlipped;
+    back.setAttribute('aria-hidden', String(!isFlipped));
+  }
+
+  clippingEl.querySelectorAll('[data-flip-story]').forEach(btn => {
+    btn.setAttribute('aria-pressed', String(isFlipped));
+  });
+}
+
+function toggleStoryFlip(storyId, triggerEl) {
+  if (!storyId || !dom.cardsContainer) return;
+  const isCurrentlyFlipped = state.flippedIds.has(storyId);
+  const nextFlipped = !isCurrentlyFlipped;
+
+  if (nextFlipped) {
+    state.flippedIds.add(storyId);
+  } else {
+    state.flippedIds.delete(storyId);
+  }
+
+  const clippingEl = Array.from(dom.cardsContainer.querySelectorAll('.clipping'))
+    .find(el => el.dataset.storyId === storyId);
+
+  if (clippingEl) {
+    syncClippingFaceState(clippingEl, nextFlipped);
+
+    // Move keyboard focus onto the newly revealed face's flip button so focus is never trapped in inert subtree
+    if (triggerEl && document.activeElement === triggerEl) {
+      const targetFaceSelector = nextFlipped ? '.clipping__face--back' : '.clipping__face--front';
+      const nextBtn = clippingEl.querySelector(`${targetFaceSelector} .clipping__flip-btn`) ||
+                      clippingEl.querySelector(`${targetFaceSelector} [data-flip-story]`);
+      if (nextBtn) {
+        requestAnimationFrame(() => nextBtn.focus({ preventScroll: true }));
+      }
+    }
+  }
+
+  updateFlipAllButton();
+}
+
+function toggleFlipAll() {
+  const visible = state.filteredStories || [];
+  if (visible.length === 0) return;
+
+  const allFlipped = visible.every(s => state.flippedIds.has(s.id));
+  for (const s of visible) {
+    if (allFlipped) {
+      state.flippedIds.delete(s.id);
+    } else {
+      state.flippedIds.add(s.id);
+    }
+  }
+
+  if (dom.cardsContainer) {
+    dom.cardsContainer.querySelectorAll('.clipping').forEach(el => {
+      const id = el.dataset.storyId;
+      syncClippingFaceState(el, state.flippedIds.has(id));
+    });
+  }
+
+  updateFlipAllButton();
+}
+
+function updateFlipAllButton() {
+  if (!dom.flipAllBtn) return;
+  const visible = state.filteredStories || [];
+  const allFlipped = visible.length > 0 && visible.every(s => state.flippedIds.has(s.id));
+  dom.flipAllBtn.setAttribute('aria-pressed', String(allFlipped));
+  const labelSpan = dom.flipAllBtn.querySelector('span');
+  if (labelSpan) {
+    labelSpan.textContent = allFlipped ? 'Show Front Page' : 'Flip All Notes';
+  }
 }
 
 /* =====================================================================
@@ -483,7 +595,8 @@ function truncateAtWord(text, maxLen = 280) {
   if (!text || text.length <= maxLen) return text;
   const slice = text.slice(0, maxLen);
   const lastSpace = slice.lastIndexOf(' ');
-  return (lastSpace > 180 ? slice.slice(0, lastSpace) : slice) + '…';
+  const floor = Math.floor(maxLen * 0.6);
+  return (lastSpace > floor ? slice.slice(0, lastSpace) : slice) + '…';
 }
 
 function formatShortDate(dateStr) {
@@ -519,7 +632,7 @@ function extractDomain(urlStr) {
 }
 
 /* =====================================================================
-   Rendering: Hero, Synthesis, Controls, and Cards
+   Rendering: Masthead, Wire, Section Tabs, and Flippable Clippings
    ===================================================================== */
 function renderAll() {
   if (!state.data) {
@@ -539,12 +652,12 @@ function renderHero() {
   const isLatest = !state.latestEditionId || data.briefingId === state.latestEditionId;
 
   if (dom.heroEditionBadge) {
-    dom.heroEditionBadge.textContent = isLatest ? 'Daily Digest' : 'Archive Edition';
+    dom.heroEditionBadge.textContent = isLatest ? 'Morning Edition' : 'Archive Edition';
   }
 
   if (dom.heroVerified) {
     if (data.verification?.passed) {
-      dom.heroVerified.textContent = `Verified · ${data.verification.exactUrlMatches}/${data.verification.totalStories} URLs`;
+      dom.heroVerified.textContent = `✓ Verified · ${data.verification.exactUrlMatches}/${data.verification.totalStories} URLs`;
       dom.heroVerified.hidden = false;
     } else {
       dom.heroVerified.textContent = '';
@@ -553,7 +666,9 @@ function renderHero() {
   }
 
   if (dom.heroMeta) {
-    const parts = [`${stories.length} stories`];
+    const parts = [];
+    if (data.briefingDate) parts.push(data.briefingDate);
+    parts.push(`${stories.length} Dispatches`);
     const india = data.regionMix?.India || 0;
     const global = data.regionMix?.Global || 0;
     if (india + global > 0) {
@@ -561,9 +676,6 @@ function renderHero() {
     }
     if (data.stats?.averageWordCount) {
       parts.push(`${data.stats.averageWordCount}w avg`);
-    }
-    if (data.briefingDate) {
-      parts.push(data.briefingDate);
     }
     dom.heroMeta.textContent = parts.join(' · ');
   }
@@ -586,7 +698,7 @@ function renderSynthesis() {
 
   dom.synthesisSection.hidden = false;
   if (dom.synthesisSub) {
-    dom.synthesisSub.textContent = `${themes.length} Macro Cross-Currents · ${state.data.briefingDate || ''}`.trim();
+    dom.synthesisSub.textContent = `${themes.length} Cross-Currents · ${state.data.briefingDate || ''}`.trim();
   }
 
   dom.synthesisGrid.innerHTML = themes.map((theme, i) => {
@@ -595,13 +707,13 @@ function renderSynthesis() {
     const numStr = String(theme.index || i + 1).padStart(2, '0');
 
     return `
-      <article class="theme-card" style="--accent:${colors.accent}; --tint:${colors.tint}">
-        <div class="theme-card__top">
-          <span class="theme-card__num">${escapeHtml(numStr)}</span>
-          <span class="theme-card__tag">${escapeHtml(tag)}</span>
+      <article class="wire-col" style="--accent:${colors.accent}; --tint:${colors.tint}">
+        <div class="wire-col__meta">
+          <span class="wire-col__num">No. ${escapeHtml(numStr)}</span>
+          <span class="wire-col__tag">${escapeHtml(tag)}</span>
         </div>
-        <h3 class="theme-card__title">${escapeHtml(theme.title)}</h3>
-        <p class="theme-card__summary">${formatInlineMarkdown(theme.summary)}</p>
+        <h3 class="wire-col__title">${escapeHtml(theme.title)}</h3>
+        <p class="wire-col__summary">${formatInlineMarkdown(theme.summary)}</p>
       </article>
     `;
   }).join('');
@@ -618,7 +730,6 @@ function renderFilterMetadata() {
   if (dom.chipCountTech) dom.chipCountTech.textContent = stories.filter(s => normalizeVertical(s.vertical) === 'Technology').length;
   if (dom.chipCountStrategy) dom.chipCountStrategy.textContent = stories.filter(s => normalizeVertical(s.vertical) === 'Strategy_Ops').length;
 
-  // Region filter pills (only shown when stories include region labels)
   const indiaCount = stories.filter(s => /^india$/i.test(s.region || '')).length;
   const globalCount = stories.filter(s => /^global$/i.test(s.region || '')).length;
   if (dom.regionChips) {
@@ -632,7 +743,6 @@ function renderFilterMetadata() {
     }
   }
 
-  // Signal filter select
   if (dom.signalSelect) {
     const counts = new Map();
     for (const s of stories) {
@@ -648,6 +758,109 @@ function renderFilterMetadata() {
     dom.signalSelect.value = counts.has(state.activeSignal) ? state.activeSignal : 'all';
     state.activeSignal = dom.signalSelect.value;
   }
+}
+
+function buildClippingMarkup(story) {
+  const normVert = normalizeVertical(story.vertical);
+  const cat = CATEGORY_MAP[normVert] || {
+    name: story.verticalLabel || normVert,
+    accent: 'var(--ochre)',
+    tint: 'var(--wash-ochre)'
+  };
+
+  const isFlipped = state.flippedIds.has(story.id);
+  const shortDate = formatShortDate(story.date);
+  const sourceLabel = story.source || extractDomain(story.url);
+  const paragraphs = splitParagraphs(story.narrative);
+  const narrativeHtml = paragraphs.map(p => `<p>${formatInlineMarkdown(p)}</p>`).join('');
+  const wordBadge = story.narrativeWordCount ? `${story.narrativeWordCount}w` : '';
+  const metaBits = [story.region, shortDate, wordBadge].filter(Boolean).join(' · ');
+
+  return `
+    <article class="clipping${isFlipped ? ' is-flipped' : ''}" data-story-id="${escapeHtml(story.id)}" style="--accent:${cat.accent}; --tint:${cat.tint}">
+      <div class="clipping__flipper">
+
+        <!-- Front Face: Full News Summary -->
+        <section class="clipping__face clipping__face--front" aria-label="News summary" ${isFlipped ? 'inert aria-hidden="true"' : 'aria-hidden="false"'}>
+          <button type="button" class="clipping__dogear" data-flip-story="${escapeHtml(story.id)}" aria-pressed="${isFlipped}" aria-label="Flip to 5-D strategic Post-It note for ${escapeHtml(story.headline)}" title="Flip to 5-D Post-It">
+            <span class="clipping__dogear-hint" aria-hidden="true">5-D Note ↻</span>
+          </button>
+
+          <div class="clipping__top">
+            <span class="clipping__tag">
+              <span class="clipping__tag-dot" aria-hidden="true"></span>
+              ${escapeHtml(cat.name)}
+            </span>
+            ${metaBits ? `<span class="clipping__meta">${escapeHtml(metaBits)}</span>` : ''}
+          </div>
+
+          <h3 class="clipping__h">${escapeHtml(story.headline)}</h3>
+
+          <div class="clipping__scroll">
+            <div class="clipping__narrative">${narrativeHtml}</div>
+          </div>
+
+          <footer class="clipping__footer">
+            <a class="clipping__src" href="${escapeHtml(story.url)}" target="_blank" rel="noopener noreferrer">
+              <span>${escapeHtml(sourceLabel)}</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7M17 7H8M17 7v9"></path>
+              </svg>
+            </a>
+
+            <div class="clipping__actions">
+              <button type="button" class="clipping__flip-btn" data-flip-story="${escapeHtml(story.id)}" aria-pressed="${isFlipped}">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 12a9 9 0 0 1 15-6.7L21 8"></path>
+                  <path d="M21 3v5h-5"></path>
+                </svg>
+                <span>5-D Note</span>
+              </button>
+              <button type="button" class="clipping__read-btn" data-open-story="${escapeHtml(story.id)}">
+                Expand
+                <span class="visually-hidden"> reader for ${escapeHtml(story.headline)}</span>
+              </button>
+            </div>
+          </footer>
+        </section>
+
+        <!-- Back Face: Mini Post-It 5-D Strategic Breakdown -->
+        <section class="clipping__face clipping__face--back" aria-label="5-D strategic Post-It note" ${isFlipped ? 'aria-hidden="false"' : 'inert aria-hidden="true"'}>
+          <button type="button" class="clipping__dogear" data-flip-story="${escapeHtml(story.id)}" aria-pressed="${isFlipped}" aria-label="Flip back to news summary for ${escapeHtml(story.headline)}" title="Flip back to summary">
+            <span class="clipping__dogear-hint" aria-hidden="true">Summary ↺</span>
+          </button>
+
+          <div class="postit__kicker">
+            <span class="postit__stamp">5-D Desk Note · ${escapeHtml(cat.name)}</span>
+            ${story.region ? `<span class="clipping__meta">${escapeHtml(story.region)}</span>` : ''}
+          </div>
+
+          <h4 class="postit__ref">${escapeHtml(story.headline)}</h4>
+
+          <div class="clipping__scroll">
+            <dl class="postit__lens">
+              ${story.lens?.delta ? `<div class="postit__row"><dt class="postit__label">1. Delta</dt><dd style="display:inline;margin:0">${formatRichLensText(story.lens.delta)}</dd></div>` : ''}
+              ${story.lens?.mechanism ? `<div class="postit__row"><dt class="postit__label">2. Mechanism</dt><dd style="display:inline;margin:0">${formatRichLensText(story.lens.mechanism)}</dd></div>` : ''}
+              ${story.lens?.strategicImpact ? `<div class="postit__row"><dt class="postit__label">3. Impact</dt><dd style="display:inline;margin:0">${formatRichLensText(story.lens.strategicImpact)}</dd></div>` : ''}
+              ${story.lens?.coreLesson ? `<div class="postit__row"><dt class="postit__label">4. Core Lesson</dt><dd style="display:inline;margin:0">${formatRichLensText(story.lens.coreLesson)}</dd></div>` : ''}
+              ${story.lens?.lateralTransfer ? `<div class="postit__row"><dt class="postit__label">5. Lateral Transfer</dt><dd style="display:inline;margin:0">${formatRichLensText(story.lens.lateralTransfer)}</dd></div>` : ''}
+            </dl>
+          </div>
+
+          <footer class="clipping__footer">
+            <button type="button" class="clipping__flip-btn clipping__flip-btn--back" data-flip-story="${escapeHtml(story.id)}" aria-pressed="${isFlipped}">
+              <span>↺ Back to Summary</span>
+            </button>
+            <button type="button" class="clipping__read-btn" data-open-story="${escapeHtml(story.id)}">
+              Expand
+              <span class="visually-hidden"> reader for ${escapeHtml(story.headline)}</span>
+            </button>
+          </footer>
+        </section>
+
+      </div>
+    </article>
+  `;
 }
 
 function renderCards() {
@@ -698,82 +911,28 @@ function renderCards() {
     if (state.activeSignal !== 'all') activeFilters.push(state.activeSignal);
     if (q) activeFilters.push(`“${q}”`);
     const suffix = activeFilters.length > 0 ? ` matching ${activeFilters.join(' · ')}` : '';
-    dom.resultsStatus.textContent = `Showing ${filtered.length} of ${stories.length} stories${suffix}`;
+    dom.resultsStatus.textContent = `Showing ${filtered.length} of ${stories.length} dispatches${suffix}`;
   }
 
   if (filtered.length === 0) {
     dom.cardsContainer.innerHTML = `
       <div class="empty-state">
-        <p class="empty-state__title">No matching stories found</p>
-        <p class="empty-state__sub">Try clearing your search query or switching category, region, or signal filters.</p>
+        <p class="empty-state__title">No matching dispatches found</p>
+        <p class="empty-state__sub">Try clearing your search query or switching section, desk, or signal filters.</p>
         <button type="button" class="empty-state__reset" id="reset-filters-btn">Reset all filters</button>
       </div>
     `;
+    updateFlipAllButton();
     return;
   }
 
-  dom.cardsContainer.innerHTML = filtered.map(story => {
-    const normVert = normalizeVertical(story.vertical);
-    const cat = CATEGORY_MAP[normVert] || {
-      name: story.verticalLabel || normVert,
-      accent: 'var(--ochre)',
-      tint: 'var(--wash-ochre)'
-    };
+  dom.cardsContainer.innerHTML = `
+    <section class="clippings-grid" aria-label="Dispatches">
+      ${filtered.map(s => buildClippingMarkup(s)).join('')}
+    </section>
+  `;
 
-    const shortDate = formatShortDate(story.date);
-    const sourceLabel = story.source || extractDomain(story.url);
-    const paragraphs = splitParagraphs(story.narrative);
-    const summaryText = truncateAtWord(paragraphs[0] || '', 280);
-    const wordBadge = story.narrativeWordCount ? `${story.narrativeWordCount}w` : '';
-
-    return `
-      <article class="card" style="--accent:${cat.accent}; --tint:${cat.tint}">
-        <div class="card__top">
-          <span class="card__tag">
-            <span class="card__tag-dot" aria-hidden="true"></span>
-            ${escapeHtml(cat.name)}
-          </span>
-          <div class="card__meta-right">
-            ${story.region ? `<span class="card__region">${escapeHtml(story.region)}</span>` : ''}
-            <time datetime="${escapeHtml(story.date || '')}">${escapeHtml(shortDate)}</time>
-          </div>
-        </div>
-
-        <h3 class="card__h">
-          <button type="button" class="card__title-btn" data-open-story="${escapeHtml(story.id)}">
-            ${escapeHtml(story.headline)}
-          </button>
-        </h3>
-
-        <p class="card__sum">${escapeHtml(summaryText)}</p>
-
-        <div class="card__angle">
-          <span class="card__angle-k">Strategic Breakdown (5-D Lens)</span>
-          <ul>
-            ${story.lens?.delta ? `<li><strong>Delta:</strong> ${formatRichLensText(story.lens.delta)}</li>` : ''}
-            ${story.lens?.mechanism ? `<li><strong>Mechanism:</strong> ${formatRichLensText(story.lens.mechanism)}</li>` : ''}
-            ${story.lens?.strategicImpact ? `<li><strong>Strategic Impact:</strong> ${formatRichLensText(story.lens.strategicImpact)}</li>` : ''}
-            ${story.lens?.coreLesson ? `<li><strong>Core Lesson:</strong> ${formatRichLensText(story.lens.coreLesson)}</li>` : ''}
-            ${story.lens?.lateralTransfer ? `<li><strong>Lateral Application:</strong> ${formatRichLensText(story.lens.lateralTransfer)}</li>` : ''}
-          </ul>
-        </div>
-
-        <footer class="card__footer">
-          <a class="card__src" href="${escapeHtml(story.url)}" target="_blank" rel="noopener noreferrer">
-            <span>${escapeHtml(sourceLabel)}</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M7 17L17 7M17 7H8M17 7v9"></path>
-            </svg>
-          </a>
-
-          <button type="button" class="card__read-btn" data-open-story="${escapeHtml(story.id)}">
-            Read full analysis${wordBadge ? ` · ${escapeHtml(wordBadge)}` : ''}
-            <span class="visually-hidden"> for ${escapeHtml(story.headline)}</span>
-          </button>
-        </footer>
-      </article>
-    `;
-  }).join('');
+  updateFlipAllButton();
 }
 
 /* =====================================================================
@@ -900,7 +1059,6 @@ function setupReaderEvents() {
     }
   });
 
-  // Light-dismiss fallback for browsers without native `closedby` (e.g. Safari)
   if (!('closedBy' in HTMLDialogElement.prototype)) {
     const isOutside = (e) => {
       const r = dialog.getBoundingClientRect();
@@ -954,7 +1112,7 @@ function populateReader(story) {
   dom.readerDialog.style.setProperty('--tint', cat.tint);
 
   if (dom.readerTag) {
-    dom.readerTag.innerHTML = `<span class="card__tag-dot" aria-hidden="true"></span> ${escapeHtml(cat.name)}`;
+    dom.readerTag.innerHTML = `<span class="clipping__tag-dot" aria-hidden="true"></span> ${escapeHtml(cat.name)}`;
   }
 
   if (dom.readerMetaLine) {
