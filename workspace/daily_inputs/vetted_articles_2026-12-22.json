@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-22T11:18:58.988Z",
+  "generatedAt": "2026-12-22T12:20:07.782Z",
   "dateStamp": "2026-12-22",
   "sourceFeedsFile": "workspace/daily_inputs/vetted_feeds_2026-12-22.json",
   "stats": {
-    "rawFeedItems": 509,
-    "clustersWithCorroboration": 15,
+    "rawFeedItems": 508,
+    "clustersWithCorroboration": 18,
     "retainedTotal": 30,
     "sponsorBlockedTotal": 0,
-    "backfillSkippedTotal": 7,
-    "botBlockedTotal": 4,
+    "backfillSkippedTotal": 9,
+    "botBlockedTotal": 5,
     "schemaFoundCount": 29,
     "fullTextAvailableCount": 30,
     "paywalledCount": 0,
@@ -90,6 +90,58 @@
       "region": "India",
       "feedRegion": "India",
       "credibilityTier": "Tier1_Editorial",
+      "source": "Hindu BusinessLine Companies",
+      "discoveryChannel": "rss",
+      "signalCount": 2,
+      "signalTag": "[MARKETING_PRICING] [OPS_TURNAROUND]",
+      "clusterSize": 1,
+      "corroboratingSources": [],
+      "corroboratingItems": [],
+      "feedTitle": "We are the only brand in India, with zero stock at dealers: Mercedes-Benz India CEO",
+      "feedSummary": "Mercedes-Benz India is targeting double-digit growth in India by the end of the year, says Santosh Iyer, CEO of the automobile giant",
+      "publishedAt": "2026-12-22 10:28 UTC",
+      "rawFeedUrl": "https://www.thehindubusinessline.com/companies/we-are-the-only-brand-in-india-with-zero-stock-at-dealers-mercedes-benz-indiaceo/article68859798.ece",
+      "resolvedUrl": "https://www.thehindubusinessline.com/companies/we-are-the-only-brand-in-india-with-zero-stock-at-dealers-mercedes-benz-indiaceo/article68859798.ece",
+      "canonicalUrl": "https://www.thehindubusinessline.com/companies/we-are-the-only-brand-in-india-with-zero-stock-at-dealers-mercedes-benz-indiaceo/article68859798.ece",
+      "fetchStatus": "ok",
+      "httpStatus": 200,
+      "schemaFound": true,
+      "schemaType": "NewsArticle",
+      "title": "Mercedes-Benz India is only brand which is not having any stocks, because our model is direct to consumer, says CEO Santosh Iyer",
+      "description": "Mercedes-Benz India is targeting double-digit growth in India by the end of the year, says Santosh Iyer, CEO of the automobile giant",
+      "author": [
+        "Aroosa Ahmed"
+      ],
+      "isBylined": true,
+      "publisher": "The HinduBusinessLine",
+      "datePublished": "2024-11-12T21:29:17+05:30",
+      "dateModified": "2026-12-22T15:58:19+05:30",
+      "articleSection": "Companies",
+      "keywords": [
+        "Santosh Iyer",
+        "Mercedes-Benz India",
+        "Mercedes-Benz",
+        "Mercedes-Benz price",
+        "Mercedes-Benz sales"
+      ],
+      "isBlocked": false,
+      "blockReasons": [],
+      "isPaywalled": false,
+      "paywallReasons": [],
+      "isSponsored": false,
+      "sponsorReasons": [],
+      "extractionMethod": "json-ld",
+      "extractedWordCount": 501,
+      "fullTextAvailable": true,
+      "bodyText": "Mumbai, Nov 12 At a time when the auto sector is grappling with high inventory levels, German luxury carmaker Mercedes-Benz India has no inventory build-up with zero stocks available with dealers. ,said Santosh Iyer, CEO of the automobile giant. Thanks to its new business model launched in 2021, the company does not keep vehicle units at the dealer’s end. ,added Iyer. “The entire industry is talking about retail stock, stock, and inventory. At dealerships, we are the only brand in India, with no stock at dealers, because we have zero stock in our business models. Retail of the Future business model has led to high residual values and a positive experience for customers,” said Santosh Iyer, CEO of Mercedes-Benz India to told businessline. With good festive season sales, Mercedes-Benz is expecting the luxury automobile industry to cross 50,000 units in 2024. In 2023, the luxury automobile market crossed 47,000 vehicle units in India. The company is targeting double-digit growth by the end of the year. Further, the company will revamp 40 outlets and has invested more than Rs. ₹150 crore this year and will introduce three new service outlets in Delhi, Gurgaon and Faridabad. Higher demand “In the luxury automobile market, we are the only brand that is growing significantly on a high base. Certain brands are de-growing. The entry-level luxury segment is driven by discounts and has mixed effects but for the overall luxury market, we expect a growth of more than 10 per cent. We have seen demands from markets like Raipur to Delhi and Mumbai. The core trend is higher demand for core and top-end vehicles. The entry segment for luxury cars is still not growing as fast as the top and vehicle segment for the core luxury segment,” he added. The company that launched the Mercedes-AMG C 63 S E on Tuesday, stated that with retail of future concept, the automaker sells its luxury cars directly to consumers while their dealership delivers the cars and looks into services of the vehicles. Through business model, the residual value of Mercedes-Benz India cars has increased by 10 per cent over the last three to four years. The company stated that Retail Of Future has allowed the company to eliminate any hidden pricing elements and no discounts on vehicles promoting price transparency across the vehicle fleet. For example, If a consumer wants to resale its vehicle at the end of financing term would earlier get 60 per cent of the vehicle value will now get 66 per cent. “This is the third year that we have completed the direct-to-consumer business model and since the start we have sold 50,000 cars with Rs ₹40,000 crores of transactions that have happened directly to the end consumers. Customers who have had a GLC for three to four years can sell that car at hardly 10 per cent lower price. After India, the concept was introduced in new markets including Germany, the UK, Turkey, Malaysia, and Thailand all shifting to the model,” Iyer added.",
+      "error": null
+    },
+    {
+      "candidateId": "MKT-03",
+      "category": "Marketing",
+      "region": "India",
+      "feedRegion": "India",
+      "credibilityTier": "Tier1_Editorial",
       "source": "ET Brand Equity",
       "discoveryChannel": "rss",
       "signalCount": 1,
@@ -135,58 +187,6 @@
       "extractedWordCount": 984,
       "fullTextAvailable": true,
       "bodyText": "Always-on vs burst campaigns: Which CTV strategy worked better in 2026? For marketers investing in connected TV (CTV), an important question is emerging around how they should deploy their media budgets. Should brands concentrate their investments around high-impact sporting properties, festive occasions and peak buying periods, or spread them throughout the year to build sustained consumer demand? While the former allows marketers to capitalise on moments of heightened consumer attention and purchase intent, the latter offers an opportunity to build familiarity and consideration over a longer period. The answer may lie in the nature of the category, the addressable audience and the predictability of consumer demand. Consider the banking, financial services and insurance (BFSI) category. A consumer could be prompted to buy life insurance after becoming a parent, explore health insurance following a medical emergency or consider a loan when planning to purchase a home. While marketers can anticipate certain life-stage triggers, it is difficult to predict precisely when a consumer will enter the market for a financial product. In an increasingly cluttered category, where consumer attention is fragmented across platforms, building awareness through a high-decibel campaign is one thing; sustaining it until the consumer is ready to transact is another. The growing adoption of CTV is presenting marketers with an opportunity to rethink the frequency and duration of their brand-building investments. When the target audience remains unchanged One of the factors that determines the viability of an always-on CTV strategy is the overlap between connected households and a brand’s core target audience. Unlike traditional television, where advertisers often buy reach across a broad demographic, CTV allows brands to concentrate their investments on specific household cohorts while retaining the impact of the big screen. For digital-first financial services brands targeting affluent, digitally savvy consumers in urban markets, this is a particularly attractive proposition. Insurance company Acko, for instance, has made CTV one of the central pillars of its media mix alongside the creator ecosystem. As the company expands its offerings across motor, health and life insurance, its target household remains largely unchanged. Nitin Khanna, chief marketing officer, Acko, said, “We are fairly sharp in the way we want to go about our media mix. At this moment, we are probably building the brand for 25-30 million families that live in the top 10-15 cities of the country. With the wave of CTV adoption that’s happening, we feel that’s a great way to be always present in that household.” For Acko, the economics of sustained CTV investments also need to be viewed in the context of its expanding product portfolio. The same household that is in the market for motor insurance today could be looking for health insurance or a term life policy tomorrow. Rather than acquiring consumer attention afresh with every product campaign, the insurer can build familiarity with the brand across its offerings through a sustained presence in the same households. “CTV continues to be a no-brainer for us. Whether it’s car insurance, health insurance or life insurance, the demographic for us really doesn’t change. That household for us really doesn’t change,” Khanna added. The targeting capabilities of CTV further strengthen this proposition. Advertisers can layer geographical targeting, indicators of household affluence and content consumption signals to sharpen their reach, making sustained investments more relevant to a defined audience. The problem with campaign bursts For brands operating in categories with distinct buying cycles, concentrating advertising investments around peak demand periods can be a logical strategy. However, in categories where purchase triggers are spread throughout the year, the effectiveness of burst campaigns also depends on how long the gains in brand awareness and consideration can be sustained. While BFSI brands have historically concentrated advertising investments around certain periods, such as the last quarter of the financial year, consumer demand is not confined to these windows. Moreover, in a category where purchase decisions involve considerable research, deliberation and trust, marketers need to maintain a certain threshold of brand awareness throughout the year. Geetanjali Chugh Kothari, chief marketing officer, Generali Central Life Insurance, explained, “We very closely track the awareness of the brand among the exposed audience and the subsequent rise in consideration. What is important to note is that all these scores usually end up normalising after the campaign is over. The hard task is how do you sustain them without advertising? How much of a drop is acceptable, because they are bound to drop?” Generali Central Life Insurance leverages continuous PR and always-on digital investments to sustain brand awareness between its larger advertising campaigns. “How much of a drop is okay, and how do I sustain brand awareness through continuous PR and always-on digital? These are the two mediums that help us ensure that the fall is not too sharp and keep awareness at a sustained level so that we don't have to start from scratch when the next season comes up,” Kothari said. For marketers, the question is not merely how much incremental awareness a campaign generates, but also how much of that awareness the brand retains until its next advertising cycle. In financial services, sustained brand awareness also serves a business purpose beyond direct customer acquisition. For companies that rely on distribution channels such as agents and banking partners, consumer familiarity with the brand can help facilitate sales conversations. “The challenge for our brand is that awareness is low. So, for me, ensuring that awareness goes up for my brand makes it relatively easy for my salesperson to get a foot in the door,” she added. Do sustained CTV investments deliver better outcomes? The case for always-on CTV investments is also emerging from brand lift studies conducted by advertising platforms. Samsung Ads India, which conducted brand lift studies across more than 100 campaigns during the year, observed stronger uplifts in brand metrics as advertisers moved towards sustained campaigns rather than advertising sporadically. Interestingly, the gains were more pronounced in metrics such as...",
-      "error": null
-    },
-    {
-      "candidateId": "MKT-03",
-      "category": "Marketing",
-      "region": "India",
-      "feedRegion": "India",
-      "credibilityTier": "Tier1_Editorial",
-      "source": "ET Brand Equity",
-      "discoveryChannel": "rss",
-      "signalCount": 1,
-      "signalTag": "[MARKETING_PRICING]",
-      "clusterSize": 1,
-      "corroboratingSources": [],
-      "corroboratingItems": [],
-      "feedTitle": "Establishing a link between CTV exposure and store visit remains difficult: VIP Industries’ Sameer Wanchoo",
-      "feedSummary": "The luggage maker is looking to use connected TV to reach niche, high-income audiences as it sharpens the positioning of its newly launched luxury brand. Its media strategy, however, will vary across brands depending on their target consumers.",
-      "publishedAt": "2026-12-22 07:50 UTC",
-      "rawFeedUrl": "https://brandequity.economictimes.indiatimes.com/news/media/establishing-a-link-between-ctv-exposure-and-store-visit-remains-difficult-vip-industries-sameer-wanchoo/136943872",
-      "resolvedUrl": "https://brandequity.economictimes.indiatimes.com/news/media/establishing-a-link-between-ctv-exposure-and-store-visit-remains-difficult-vip-industries-sameer-wanchoo/136943872",
-      "canonicalUrl": "https://brandequity.economictimes.indiatimes.com/news/media/establishing-a-link-between-ctv-exposure-and-store-visit-remains-difficult-vip-industries-sameer-wanchoo/136943872",
-      "fetchStatus": "ok",
-      "httpStatus": 200,
-      "schemaFound": true,
-      "schemaType": "NewsArticle",
-      "title": "Establishing a link between CTV exposure and store visit remains difficult: VIP Industries’ Sameer Wanchoo",
-      "description": "The luggage maker is looking to use connected TV to reach niche, high-income audiences as it sharpens the positioning of its newly launched luxury brand. Its media strategy, however, will vary across brands depending on their target consumers.",
-      "author": [
-        "ET BrandEquity"
-      ],
-      "isBylined": true,
-      "publisher": "ET BrandEquity",
-      "datePublished": "2026-12-22 07:50 UTC",
-      "dateModified": "",
-      "articleSection": "",
-      "keywords": [
-        "brand equity",
-        "advertising and marketing industry news",
-        "advertising and marketing news",
-        "advertising and marketing",
-        "advertising and marketing industry in India"
-      ],
-      "isBlocked": false,
-      "blockReasons": [],
-      "isPaywalled": false,
-      "paywallReasons": [],
-      "isSponsored": false,
-      "sponsorReasons": [],
-      "extractionMethod": "next-data",
-      "extractedWordCount": 793,
-      "fullTextAvailable": true,
-      "bodyText": "Sameer Wanchoo, CMO, VIP As connected TV (CTV) increasingly finds a place in advertisers' media plans, VIP Industries is looking to leverage the medium to reach affluent and niche consumer segments, particularly for its newly launched luxury luggage brand, Savoy Paris. The company sees CTV as an opportunity to move beyond mass-market reach and target consumers based on specific demographic and consumption profiles. For Savoy Paris, which is aimed at affluent working professionals, the medium is expected to play a role in reaching audiences who are more likely to consider premium luggage offerings. \"CTV is becoming increasingly important because we want to reach very specific niche audiences. There is no point showing communication for a luxury product to someone who is not seeking such a product or does not belong to a certain income or age group,\" said Sameer Wanchoo , chief marketing officer, VIP Industries. While the company is yet to finalise its media plans and the allocation towards CTV, Wanchoo said audience segmentation was one of the key reasons behind its growing relevance. The approach also reflects how VIP Industries is looking at different media channels for its multi-brand portfolio. While CTV is expected to be relevant for Savoy Paris and the VIP brand, Skybags will continue to focus more heavily on platforms such as Instagram, given its younger target audience. \"Skybags may not have CTV as such a big part of its media mix. It will continue to focus more on Instagram and platforms where younger audiences are present. For VIP, CTV and traditional television both remain relevant,\" Wanchoo said. He pointed out that media planning also varies across markets. Regional television continues to have relevance in states such as Tamil Nadu and West Bengal, where audiences remain invested in regional content. The company's approach, therefore, is not about replacing traditional television with CTV but selecting platforms based on the brand's positioning, target audience and the scale required. CTV's role in premium brand building VIP Industries' focus on targeted advertising comes alongside the launch of Savoy Paris, which marks its entry into the luxury luggage segment. Launched last week, the brand is part of the company's broader premiumisation strategy and aims to address a gap between mass-premium luggage offerings and international luxury brands. According to Wanchoo, the company identified an opportunity between products priced at around INR 8,000-9,000 and international premium offerings that start at approximately INR 35,000-40,000. The brand is targeting consumers aged 28 and above, particularly successful working professionals with monthly incomes starting at around INR 1.5 lakh to INR 2.5 lakh. The positioning is centred on understated luxury, craftsmanship, quality materials and sophisticated styling rather than flashy designs. This consumer profile also informs the choice of media platforms. For a brand such as Savoy Paris, the objective is to reach consumers who are likely to appreciate and consider a premium product, rather than simply maximise impressions. CTV offers the ability to narrow down audiences using parameters such as age, income and other consumer attributes. Measurement remains a consideration However, measuring the effectiveness of CTV campaigns remains an area that advertisers need to navigate. While platforms provide efficiency metrics such as cost per impression and cost per view, connecting exposure to an advertisement with an eventual purchase is not always straightforward. VIP Industries believes its retail presence and direct-to-consumer (D2C) platform provide additional avenues to evaluate campaign performance. \"We have our own stores and a D2C platform. After a campaign, we can track whether enquiries at our stores have increased and whether traffic to our platforms has gone up,\" Wanchoo said. He cited the company's previous VIP campaign, during which it witnessed a significant spike in traffic to its platforms. However, establishing a direct link between an individual CTV exposure and a subsequent store visit remains difficult, he acknowledged. A consumer walking into a store may have discovered the product through an advertisement, a recommendation or another touchpoint. Balancing media spends More broadly, VIP Industries' media investments are spread across television, digital and performance advertising. While television continues to offer scale, digital has gained prominence, and performance marketing has become increasingly important for brands seeking quicker results and conversions. The company is also increasing its marketing investments, with a focus on both awareness and bottom-of-the-funnel activities. \"Once a consumer has become aware of a brand, it is important to drive traffic to our pages so that we can generate conversions. We are investing across both these areas,\" Wanchoo said. The company also believes that its retail network provides some visibility into campaign performance at a time when television measurement remains uncertain. Wanchoo said approximately 15 percent of the company's sales come through its own retail stores, offering an additional metric to assess whether campaigns are generating consumer interest.",
       "error": null
     },
     {
@@ -356,77 +356,6 @@
       "region": "India",
       "feedRegion": "India",
       "credibilityTier": "Tier1_Editorial",
-      "source": "ET Infra & Retail Logistics",
-      "discoveryChannel": "google_news_rss",
-      "signalCount": 1,
-      "signalTag": "[MA_CAPITAL]",
-      "clusterSize": 3,
-      "corroboratingSources": [
-        "Inc42",
-        "Entrackr"
-      ],
-      "corroboratingItems": [
-        {
-          "source": "Inc42",
-          "region": "India",
-          "title": "House Of Brands Kharesiya Raises ₹20 Cr From FAAD, Nandan Capital",
-          "url": "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%e2%82%b920-cr-from-faad-nandan-capital/",
-          "credibilityTier": "Tier2_Trade_Startup"
-        },
-        {
-          "source": "Entrackr",
-          "region": "India",
-          "title": "Kharesiya Brands raises Rs 20 Cr in maiden funding round",
-          "url": "https://entrackr.com/snippets/kharesiya-brands-raises-rs-20-cr-in-maiden-funding-round-12932119",
-          "credibilityTier": "Tier2_Trade_Startup"
-        }
-      ],
-      "feedTitle": "Kharesiya Brands raises Rs 20 crore in first institutional funding round, eyes IPO by 2030-31",
-      "feedSummary": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVl9BdmZwSEJtY1RJRExfSGU3UnFDb0JEdzRGbmpfcjVjQzJkeG81YVpZMFdDb1c1SGgxZkd4ZTN6VXktYVp3dW0yYm5Wc2luaFI3OWt5R3JaLWtzZWdsLWhvV3FRT2Vma244bnhTR2ZtNlZjNU1fZmhrcncybmdZYzcyOUl0SlAxejJPYVBZbWw0RXhnX3ZSY2VoaldRMzgwSi0wRzZoR0JwcGxlQ050eXZKblBKWkVnblFnT3htbWlJVlhyY21kRnlCN3NLMGw5OFZzMzB4aWVZUV9DbXdKTjRXRGxPQmJKazY3WEJBbnhuc0FtYU54a3JSbVJjVWPSAYQCQVVfeXFMTWpjOWlkc0pRYzdrbmszWHFVd3o1OFltVlJDUXhHR...",
-      "publishedAt": "2026-12-22 05:59 UTC",
-      "rawFeedUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVl9BdmZwSEJtY1RJRExfSGU3UnFDb0JEdzRGbmpfcjVjQzJkeG81YVpZMFdDb1c1SGgxZkd4ZTN6VXktYVp3dW0yYm5Wc2luaFI3OWt5R3JaLWtzZWdsLWhvV3FRT2Vma244bnhTR2ZtNlZjNU1fZmhrcncybmdZYzcyOUl0SlAxejJPYVBZbWw0RXhnX3ZSY2VoaldRMzgwSi0wRzZoR0JwcGxlQ050eXZKblBKWkVnblFnT3htbWlJVlhyY21kRnlCN3NLMGw5OFZzMzB4aWVZUV9DbXdKTjRXRGxPQmJKazY3WEJBbnhuc0FtYU54a3JSbVJjVWPSAYQCQVVfeXFMTWpjOWlkc0pRYzdrbmszWHFVd3o1OFltVlJDUXhHRUZhZTlUZWtvbzlyTHY3VFFScHpsMTd4OXIwYXBWSElfQmI1eXE4dWgzbnloU21rLU5lM3JDVVJlNmtVNlYtNmI5R004TjlDNW9tY1U3Yl81eTNLTUNQTDVWdnJQeFY0LXJOM2t3eVZ6eWZLOHJobk9GYkFETnozekVzT1ZJempGRWVCS2dXSVpmSHg5TUd4dVJKTjQ1bDJqTVJlTVpfS1RRMUdiSE9acG5XTExzQ1RyYUVtZnhiMzZaMUltYzVEUTRZOFRVSXR0cFppUkdsajlpR3RfS0s1c2tLelVaQnU?oc=5",
-      "resolvedUrl": "https://retail.economictimes.indiatimes.com/news/toys-kids-and-baby/kharesiya-brands-raises-rs-20-crore-in-first-institutional-funding-round-eyes-ipo-by-2030-31/136937718",
-      "canonicalUrl": "https://retail.economictimes.indiatimes.com/news/toys-kids-and-baby/kharesiya-brands-raises-rs-20-crore-in-first-institutional-funding-round-eyes-ipo-by-2030-31/136937718",
-      "fetchStatus": "ok",
-      "httpStatus": 200,
-      "schemaFound": true,
-      "schemaType": "NewsArticle",
-      "title": "Kharesiya Brands raises Rs 20 crore in first institutional funding round, eyes IPO by 2030-31",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVl9BdmZwSEJtY1RJRExfSGU3UnFDb0JEdzRGbmpfcjVjQzJkeG81YVpZMFdDb1c1SGgxZkd4ZTN6VXktYVp3dW0yYm5Wc2luaFI3OWt5R3JaLWtzZWdsLWhvV3FRT2Vma244bnhTR2ZtNlZjNU1fZmhrcncybmdZYzcyOUl0SlAxejJPYVBZbWw0RXhnX3ZSY2VoaldRMzgwSi0wRzZoR0JwcGxlQ050eXZKblBKWkVnblFnT3htbWlJVlhyY21kRnlCN3NLMGw5OFZzMzB4aWVZUV9DbXdKTjRXRGxPQmJKazY3WEJBbnhuc0FtYU54a3JSbVJjVWPSAYQCQVVfeXFMTWpjOWlkc0pRYzdrbmszWHFVd3o1OFltVlJDUXhHR...",
-      "author": [
-        "ET Retail"
-      ],
-      "isBylined": true,
-      "publisher": "ET Retail",
-      "datePublished": "2026-12-22 05:59 UTC",
-      "dateModified": "",
-      "articleSection": "",
-      "keywords": [
-        "Retail News",
-        "Retail Stores",
-        "Online Retail in India",
-        "Retailers",
-        "Retail Shop",
-        "Retailing"
-      ],
-      "isBlocked": false,
-      "blockReasons": [],
-      "isPaywalled": false,
-      "paywallReasons": [],
-      "isSponsored": false,
-      "sponsorReasons": [],
-      "extractionMethod": "next-data",
-      "extractedWordCount": 304,
-      "fullTextAvailable": true,
-      "bodyText": "Kharesiya Brands Pvt Ltd has raised Rs 20 crore in its first institutional funding round as it looks to expand its portfolio of consumer brands, strengthen operations and build its distribution across e-commerce and quick commerce channels. The company is also targeting a potential initial public offering (IPO) by 2030-31. Founded by Shish Kharesiya in 2013, the company reported revenue of Rs 100 crore in FY26, with EBITDA of Rs 5.5 crore and profit after tax (PAT) of Rs 3.5 crore. It recorded 40 per cent year-on-year growth during the financial year. The business has grown without institutional capital so far and operates six brands across baby care, sleep and comfort, personal care, pet care and family wellness. Its portfolio comprises OYOBABY, GADDACO, CORVELL, NEWISH, AMORITE and REDCOP. OYOBABY and GADDACO are currently the company's two largest brands and together contribute the majority of its revenue. The company's house-of-brands model allows individual brands to retain distinct consumer propositions while sharing infrastructure across sourcing, manufacturing, warehousing, technology, supply chain and marketing. The newly raised capital will be deployed towards expanding product portfolios, strengthening leadership and organisational capabilities, investing in infrastructure and technology, and increasing the company's presence across e-commerce, quick commerce and other distribution channels. Kharesiya Brands is also in the process of raising additional capital through an angel syndicate. “We wanted to understand what remains after the noise around GMV is removed: the actual revenue, what the business earns, and whether that profitability can be sustained as we grow,” said Shish Kharesiya, founder and CEO, Kharesiya Brands. The company said it plans to scale its existing brands, enter new consumer categories and strengthen its governance and organisational capabilities over the next five years as it prepares for a potential public listing. Its earlier brand-building journey also included Beybee, which was sold to Mensa Brands.",
-      "error": null
-    },
-    {
-      "candidateId": "DIST-03",
-      "category": "Distribution_Sales",
-      "region": "India",
-      "feedRegion": "India",
-      "credibilityTier": "Tier1_Editorial",
       "source": "Moneycontrol",
       "discoveryChannel": "sitemap",
       "signalCount": 2,
@@ -475,6 +404,69 @@
       "extractedWordCount": 628,
       "fullTextAvailable": true,
       "bodyText": "India's latest trade agreements with the US, the European Union (EU) and Canada will help diversify critical imports, strengthen supply chains and reduce dependence on any single country for essential goods, Commerce and Industry Minister Piyush Goyal told Parliament on Tuesday. \"The agreements will improve India's access to advanced technology, high-quality machinery, energy products, critical minerals and modern equipment, while creating new export opportunities for domestic manufacturers, farmers and businesses,\" Goyal said in a suo motu statement in the Lok Sabha. Diversifying sources of essential imports will strengthen supply chains and improve the competitiveness of Indian industry, he added. Goyal said the three agreements, negotiated with some of the world's largest and most developed economies within five days, mark a shift in India's economic engagement with global markets. India and Canada announced the conclusion of negotiations for their Comprehensive Economic Partnership Agreement (CEPA) on December 12, India and the US substantially finalised an interim bilateral trade agreement on December 14, while India and the European Union signed a free trade agreement in Brussels on December 16. \"These countries produce the things that India needs and also provide large markets for the things that India produces at competitive prices,\" Goyal said, adding that the partnerships would help India access new technology, advanced machinery, energy and critical minerals. The minister said the agreements were not conventional trade deals limited to the exchange of goods and services, but modern partnerships covering areas such as MSMEs, digital trade, environmentally sustainable development, investment, innovation and anti-corruption measures. They also provide frameworks for technology cooperation, investment, easier mobility for students and professionals, and avoiding double taxation or social security contributions for Indian workers. The three agreements together open up markets worth more than $1 trillion in labour-intensive sectors, Goyal said. India's textile and apparel industry employs more than 45 million people, while the three partner markets collectively import textiles and apparel worth over $400 billion annually The agreements are expected to create opportunities for Indian exporters, manufacturers, weavers and artisans, particularly in textiles, leather, footwear, gems and jewellery, toys and marine products. India has concluded 10 trade agreements covering 39 countries over the past six years, connecting Indian businesses to economies worth more than $60 trillion, or nearly half of global GDP, Goyal said. This market is six times larger than the combined market covered by India's trade agreements signed before 2014, he added. The minister also stressed that expanding global economic engagement would not come at the cost of domestic interests. Sensitive agricultural products, including dairy, wheat, rice, maize, coarse cereals, poultry, honey and key pulses such as chickpeas and green peas, have been protected under the three agreements, he said. \"Under the India-EU agreement, more than 90% of Indian exports will receive duty-free access from day one, while 99.5% of exports by value will get preferential market access. The pact also opens up a $213-billion market for Indian farmers and agro-processing MSMEs,\" he said. Under the India-Canada agreement, more than 99% of Indian exports will receive preferential market access. Canada has also made a commitment to promote $250 billion in foreign direct investment into India over 15 years, Goyal said. The India-US interim trade agreement provides preferential tariff treatment and zero additional duties for several labour-intensive sectors, including textiles, leather, gems and jewellery and toys. It also provides for improved access for certain agricultural and marine products, while excluding several sensitive domestic agricultural categories. Goyal said the agreements were part of a broader strategy to strengthen domestic manufacturing and make Indian businesses more competitive through infrastructure investment, logistics improvements, digitisation and reforms such as the Production-Linked Incentive scheme, PM Gati Shakti and the India Semiconductor Mission. \"These agreements are not the destination, but important milestones in a much larger journey,\" he said.",
+      "error": null
+    },
+    {
+      "candidateId": "DIST-03",
+      "category": "Distribution_Sales",
+      "region": "India",
+      "feedRegion": "India",
+      "credibilityTier": "Tier1_Editorial",
+      "source": "ET Infra & Retail Logistics",
+      "discoveryChannel": "google_news_rss",
+      "signalCount": 1,
+      "signalTag": "[MA_CAPITAL]",
+      "clusterSize": 2,
+      "corroboratingSources": [
+        "Entrackr"
+      ],
+      "corroboratingItems": [
+        {
+          "source": "Entrackr",
+          "region": "India",
+          "title": "Kharesiya Brands raises Rs 20 Cr in maiden funding round",
+          "url": "https://entrackr.com/snippets/kharesiya-brands-raises-rs-20-cr-in-maiden-funding-round-12932119",
+          "credibilityTier": "Tier2_Trade_Startup"
+        }
+      ],
+      "feedTitle": "Kharesiya Brands raises Rs 20 crore in first institutional funding round, eyes IPO by 2030-31",
+      "feedSummary": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVl9BdmZwSEJtY1RJRExfSGU3UnFDb0JEdzRGbmpfcjVjQzJkeG81YVpZMFdDb1c1SGgxZkd4ZTN6VXktYVp3dW0yYm5Wc2luaFI3OWt5R3JaLWtzZWdsLWhvV3FRT2Vma244bnhTR2ZtNlZjNU1fZmhrcncybmdZYzcyOUl0SlAxejJPYVBZbWw0RXhnX3ZSY2VoaldRMzgwSi0wRzZoR0JwcGxlQ050eXZKblBKWkVnblFnT3htbWlJVlhyY21kRnlCN3NLMGw5OFZzMzB4aWVZUV9DbXdKTjRXRGxPQmJKazY3WEJBbnhuc0FtYU54a3JSbVJjVWPSAYQCQVVfeXFMTWpjOWlkc0pRYzdrbmszWHFVd3o1OFltVlJDUXhHR...",
+      "publishedAt": "2026-12-22 05:59 UTC",
+      "rawFeedUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVl9BdmZwSEJtY1RJRExfSGU3UnFDb0JEdzRGbmpfcjVjQzJkeG81YVpZMFdDb1c1SGgxZkd4ZTN6VXktYVp3dW0yYm5Wc2luaFI3OWt5R3JaLWtzZWdsLWhvV3FRT2Vma244bnhTR2ZtNlZjNU1fZmhrcncybmdZYzcyOUl0SlAxejJPYVBZbWw0RXhnX3ZSY2VoaldRMzgwSi0wRzZoR0JwcGxlQ050eXZKblBKWkVnblFnT3htbWlJVlhyY21kRnlCN3NLMGw5OFZzMzB4aWVZUV9DbXdKTjRXRGxPQmJKazY3WEJBbnhuc0FtYU54a3JSbVJjVWPSAYQCQVVfeXFMTWpjOWlkc0pRYzdrbmszWHFVd3o1OFltVlJDUXhHRUZhZTlUZWtvbzlyTHY3VFFScHpsMTd4OXIwYXBWSElfQmI1eXE4dWgzbnloU21rLU5lM3JDVVJlNmtVNlYtNmI5R004TjlDNW9tY1U3Yl81eTNLTUNQTDVWdnJQeFY0LXJOM2t3eVZ6eWZLOHJobk9GYkFETnozekVzT1ZJempGRWVCS2dXSVpmSHg5TUd4dVJKTjQ1bDJqTVJlTVpfS1RRMUdiSE9acG5XTExzQ1RyYUVtZnhiMzZaMUltYzVEUTRZOFRVSXR0cFppUkdsajlpR3RfS0s1c2tLelVaQnU?oc=5",
+      "resolvedUrl": "https://retail.economictimes.indiatimes.com/news/toys-kids-and-baby/kharesiya-brands-raises-rs-20-crore-in-first-institutional-funding-round-eyes-ipo-by-2030-31/136937718",
+      "canonicalUrl": "https://retail.economictimes.indiatimes.com/news/toys-kids-and-baby/kharesiya-brands-raises-rs-20-crore-in-first-institutional-funding-round-eyes-ipo-by-2030-31/136937718",
+      "fetchStatus": "ok",
+      "httpStatus": 200,
+      "schemaFound": true,
+      "schemaType": "NewsArticle",
+      "title": "Kharesiya Brands raises Rs 20 crore in first institutional funding round, eyes IPO by 2030-31",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVl9BdmZwSEJtY1RJRExfSGU3UnFDb0JEdzRGbmpfcjVjQzJkeG81YVpZMFdDb1c1SGgxZkd4ZTN6VXktYVp3dW0yYm5Wc2luaFI3OWt5R3JaLWtzZWdsLWhvV3FRT2Vma244bnhTR2ZtNlZjNU1fZmhrcncybmdZYzcyOUl0SlAxejJPYVBZbWw0RXhnX3ZSY2VoaldRMzgwSi0wRzZoR0JwcGxlQ050eXZKblBKWkVnblFnT3htbWlJVlhyY21kRnlCN3NLMGw5OFZzMzB4aWVZUV9DbXdKTjRXRGxPQmJKazY3WEJBbnhuc0FtYU54a3JSbVJjVWPSAYQCQVVfeXFMTWpjOWlkc0pRYzdrbmszWHFVd3o1OFltVlJDUXhHR...",
+      "author": [
+        "ET Retail"
+      ],
+      "isBylined": true,
+      "publisher": "ET Retail",
+      "datePublished": "2026-12-22 05:59 UTC",
+      "dateModified": "",
+      "articleSection": "",
+      "keywords": [
+        "Retail News",
+        "Retail Stores",
+        "Online Retail in India",
+        "Retailers",
+        "Retail Shop",
+        "Retailing"
+      ],
+      "isBlocked": false,
+      "blockReasons": [],
+      "isPaywalled": false,
+      "paywallReasons": [],
+      "isSponsored": false,
+      "sponsorReasons": [],
+      "extractionMethod": "next-data",
+      "extractedWordCount": 304,
+      "fullTextAvailable": true,
+      "bodyText": "Kharesiya Brands Pvt Ltd has raised Rs 20 crore in its first institutional funding round as it looks to expand its portfolio of consumer brands, strengthen operations and build its distribution across e-commerce and quick commerce channels. The company is also targeting a potential initial public offering (IPO) by 2030-31. Founded by Shish Kharesiya in 2013, the company reported revenue of Rs 100 crore in FY26, with EBITDA of Rs 5.5 crore and profit after tax (PAT) of Rs 3.5 crore. It recorded 40 per cent year-on-year growth during the financial year. The business has grown without institutional capital so far and operates six brands across baby care, sleep and comfort, personal care, pet care and family wellness. Its portfolio comprises OYOBABY, GADDACO, CORVELL, NEWISH, AMORITE and REDCOP. OYOBABY and GADDACO are currently the company's two largest brands and together contribute the majority of its revenue. The company's house-of-brands model allows individual brands to retain distinct consumer propositions while sharing infrastructure across sourcing, manufacturing, warehousing, technology, supply chain and marketing. The newly raised capital will be deployed towards expanding product portfolios, strengthening leadership and organisational capabilities, investing in infrastructure and technology, and increasing the company's presence across e-commerce, quick commerce and other distribution channels. Kharesiya Brands is also in the process of raising additional capital through an angel syndicate. “We wanted to understand what remains after the noise around GMV is removed: the actual revenue, what the business earns, and whether that profitability can be sustained as we grow,” said Shish Kharesiya, founder and CEO, Kharesiya Brands. The company said it plans to scale its existing brands, enter new consumer categories and strengthen its governance and organisational capabilities over the next five years as it prepares for a potential public listing. Its earlier brand-building journey also included Beybee, which was sold to Mensa Brands.",
       "error": null
     },
     {
@@ -579,9 +571,10 @@
       "discoveryChannel": "rss",
       "signalCount": 0,
       "signalTag": "",
-      "clusterSize": 3,
+      "clusterSize": 4,
       "corroboratingSources": [
         "Entrackr",
+        "YourStory",
         "Hindu BusinessLine Companies"
       ],
       "corroboratingItems": [
@@ -590,6 +583,13 @@
           "region": "India",
           "title": "Triton Investment Advisors closes second fund at Rs 275 Cr",
           "url": "https://entrackr.com/snippets/triton-investment-advisors-closes-second-fund-at-rs-275-cr-12936320",
+          "credibilityTier": "Tier2_Trade_Startup"
+        },
+        {
+          "source": "YourStory",
+          "region": "India",
+          "title": "Triton Investment Advisors closes Fund II at Rs 275 Cr",
+          "url": "https://yourstory.com/2026/12/triton-investment-advisors-closes-fund-ii-at-rs-275-crore",
           "credibilityTier": "Tier2_Trade_Startup"
         },
         {
@@ -635,6 +635,60 @@
     },
     {
       "candidateId": "PROD-02",
+      "category": "Product",
+      "region": "India",
+      "feedRegion": "India",
+      "credibilityTier": "Tier1_Editorial",
+      "source": "Mint Industry",
+      "discoveryChannel": "rss",
+      "signalCount": 1,
+      "signalTag": "[PRODUCT_WHITESPACE]",
+      "clusterSize": 1,
+      "corroboratingSources": [],
+      "corroboratingItems": [],
+      "feedTitle": "Bharti Airtel launches virtual IPTV service: Watch live TV, access OTT apps without set-top box; check plans and prices",
+      "feedSummary": "The new service, available through the Airtel Digital TV App, is designed to simplify television viewing by eliminating the requirement for additional hardware, cables and physical set-top boxes. Customers can access live TV and OTT content through Android Smart TVs connected to Airtel Wi-Fi.",
+      "publishedAt": "2026-12-22 11:52 UTC",
+      "rawFeedUrl": "https://www.livemint.com/industry/media/bharti-airtel-launches-virtual-iptv-service-watch-live-tv-access-ott-apps-without-set-top-box-check-plans-and-prices-11797935840110.html",
+      "resolvedUrl": "https://www.livemint.com/industry/media/bharti-airtel-launches-virtual-iptv-service-watch-live-tv-access-ott-apps-without-set-top-box-check-plans-and-prices-11797935840110.html",
+      "canonicalUrl": "https://www.livemint.com/industry/media/bharti-airtel-launches-virtual-iptv-service-watch-live-tv-access-ott-apps-without-set-top-box-check-plans-and-prices-11797935840110.html",
+      "fetchStatus": "ok",
+      "httpStatus": 200,
+      "schemaFound": true,
+      "schemaType": "NewsArticle",
+      "title": "Bharti Airtel launches virtual IPTV service: Watch live TV, access OTT apps without set-top box; check plans and prices",
+      "description": "The new service, available through the Airtel Digital TV App, is designed to simplify television viewing by eliminating the requirement for additional hardware, cables and physical set-top boxes. Customers can access live TV and OTT content through Android Smart TVs connected to Airtel Wi-Fi.",
+      "author": [
+        "Livemint"
+      ],
+      "isBylined": true,
+      "publisher": "mint",
+      "datePublished": "2026-12-22T17:22:42+05:30",
+      "dateModified": "2026-12-22T17:22:42+05:30",
+      "articleSection": "Industry",
+      "keywords": [
+        "Airtel set top box",
+        "Airtel free TV service",
+        "Airtel Wi-Fi",
+        "Bharti Airtel",
+        "Airtel shares",
+        "Android Smart TV",
+        "virtual IPTV"
+      ],
+      "isBlocked": false,
+      "blockReasons": [],
+      "isPaywalled": false,
+      "paywallReasons": [],
+      "isSponsored": false,
+      "sponsorReasons": [],
+      "extractionMethod": "json-ld",
+      "extractedWordCount": 471,
+      "fullTextAvailable": true,
+      "bodyText": "Bharti Airtel on Monday, December 22, announced the launch of its virtual Internet Protocol Television (IPTV) service, enabling customers to watch live television channels and access over-the-top (OTT) streaming platforms directly on compatible Android Smart TVs without installing a separate set-top box. The new service, available through the Airtel Digital TV App, is designed to simplify television viewing by eliminating the requirement for additional hardware, cables and physical set-top boxes. Customers can access live TV channels and OTT content through Android Smart TVs connected to Airtel Wi-Fi. According to the company's exchange filing, the service comes with built-in security features to safeguard content and complies with applicable content security and regulatory requirements. Virtual IPTV service to expand across IndiaAirtel said the virtual IPTV service will initially be launched in Chandigarh on December 22, followed by a phased nationwide rollout over the next few weeks.The initiative is part of the telecom operator's efforts to improve digital television services while reducing dependence on physical equipment.The company also highlighted the environmental benefits of the new offering, saying that eliminating set-top boxes could reduce the consumption of materials used in hardware manufacturing, packaging and transportation. The move is also expected to help minimise electronic waste.Additionally, Airtel said the initiative could lower India's dependence on imported equipment and components, supporting domestic self-reliance and helping conserve foreign exchange.Commenting on the development, Pradipt Kapoor, Chief Digital and Information Officer at Bharti Airtel and CEO of Xtelify, said the virtual IPTV solution was aimed at enhancing customer experience while contributing to a more sustainable future.He said removing physical set-top boxes would help reduce hardware consumption and electronic waste, while lowering dependence on imported equipment. Customers would continue to enjoy live television channels and OTT content through their Airtel Wi-Fi connections.Airtel Wi-Fi plans: Prices and OTT subscriptionsCustomers can subscribe to Airtel Wi-Fi services through the Airtel App or by visiting their nearest Airtel store.According to the company, its Wi-Fi plans offer access to more than 700 television channels and over 22 content applications. The eligible Wi-Fi + TV packages are priced at ₹599, ₹699, ₹899, ₹1,199, ₹1,599 and ₹3,999.The ₹599 and ₹899 packages include subscriptions to Google One, JioHotstar, Airtel Xstream Play, Adobe Express Premium and ZEE5. However, the ₹599 plan is available in all telecom circles except Delhi, Karnataka, Andhra Pradesh, Telangana and Maharashtra. Customers in these five circles can opt for the ₹699 package. The higher-priced ₹1,199 and ₹1,599 plans offer additional access to Netflix Basic, Apple TV and Amazon Prime, alongside the other bundled services. Meanwhile, the ₹3,999 package provides Netflix Premium, Apple TV and Amazon Prime subscriptions, in addition to Google One, JioHotstar, Airtel Xstream Play, Adobe Express Premium and ZEE5. Bharti Airtel share price Shares of Bharti Airtel closed 1.33% lower at ₹1,990 on Tuesday. The telecom stock has declined 5.71% so far this year.",
+      "error": null
+    },
+    {
+      "candidateId": "PROD-03",
       "category": "Product",
       "region": "India",
       "feedRegion": "India",
@@ -694,54 +748,6 @@
       "extractedWordCount": 402,
       "fullTextAvailable": true,
       "bodyText": "Reliance Jio has discontinued its ₹198 prepaid recharge plan, removing a lower-cost option for subscribers seeking unlimited 5G data access. Following the change, customers looking for a standalone prepaid recharge with unlimited 5G benefits will have to spend at least ₹349 upfront, CNBC reported.The ₹198 recharge previously offered a validity of 14 days, along with 2GB of high-speed data per day and unlimited 5G access. Its withdrawal means subscribers can no longer access these benefits through the shorter-duration, lower-priced pack.Jio's ₹349 prepaid plan offers a validity of 28 days and provides 2GB of daily data, along with unlimited 5G access for eligible users.The move does not represent a direct price increase for the existing 28-day unlimited 5G offering. Instead, the telecom operator has removed the shorter-validity option from its prepaid portfolio, increasing the minimum upfront payment required to access unlimited 5G through a standalone recharge.Telecom operators look beyond traditional connectivity servicesThe development comes at a time when telecom companies are exploring additional revenue streams beyond conventional mobile and broadband services, news agency ANI reported.A report by McKinsey noted that operators are facing growing pressure to identify sustainable business opportunities as connectivity markets mature and competition intensifies.The report pointed out that even mobile data, which has traditionally been a major source of value for telecom companies, is increasingly becoming commoditised. This makes it difficult for operators to depend solely on connectivity services to drive revenue growth.According to McKinsey, telecom companies can use their existing network infrastructure, customer relationships and access to data to expand into services that offer greater value to consumers and businesses.The report said the combination of extensive infrastructure, customer trust and access to data could help telecom operators move beyond selling individual connectivity products towards offering integrated digital services.Cybersecurity, cloud and enterprise services offer growth opportunitiesMcKinsey identified several areas where telecom operators could expand their businesses, including cybersecurity, cloud computing, insurance and energy-related services.Enterprise technology solutions, private 5G networks and network application programming interfaces (APIs) were also highlighted as potential opportunities.These services could help telecom companies diversify their revenue sources while making better use of their existing infrastructure and customer base.For operators such as Jio, the broader industry shift highlights the importance of balancing prepaid pricing strategies and customer retention with opportunities to build additional digital businesses.As competition and changing consumer requirements reshape the telecom sector, companies may increasingly look beyond traditional data and voice services to support long-term growth.",
-      "error": null
-    },
-    {
-      "candidateId": "PROD-03",
-      "category": "Product",
-      "region": "India",
-      "feedRegion": "India",
-      "credibilityTier": "Tier2_Trade_Startup",
-      "source": "Inc42",
-      "discoveryChannel": "rss",
-      "signalCount": 1,
-      "signalTag": "[TECH_IMPL]",
-      "clusterSize": 1,
-      "corroboratingSources": [],
-      "corroboratingItems": [],
-      "feedTitle": "Indian AI’s 2027 Frontier, Flash AI To Shut Down & More",
-      "feedSummary": "Indian AI’s 2027 Frontier The AI hype cycle is giving way to hard realities. Moving into 2027, the AI race…",
-      "publishedAt": "2026-12-22 02:31 UTC",
-      "rawFeedUrl": "https://inc42.com/buzz/indian-ais-2027-frontier-flash-ai-to-shut-down-more/",
-      "resolvedUrl": "https://inc42.com/buzz/indian-ais-2027-frontier-flash-ai-to-shut-down-more/",
-      "canonicalUrl": "https://inc42.com/buzz/indian-ais-2027-frontier-flash-ai-to-shut-down-more/",
-      "fetchStatus": "ok",
-      "httpStatus": 200,
-      "schemaFound": true,
-      "schemaType": "NewsArticle",
-      "title": "Indian AI’s 2027 Frontier, Flash AI To Shut Down & More",
-      "description": "Indian AI’s 2027 Frontier The AI hype cycle is giving way to hard realities. Moving into 2027, the AI race…",
-      "author": [
-        "Team Inc42"
-      ],
-      "isBylined": true,
-      "publisher": "Inc42 Media",
-      "datePublished": "2026-12-22T08:01:58+05:30",
-      "dateModified": "2026-12-22T08:01:58+05:30",
-      "articleSection": "News",
-      "keywords": [
-        "Inc42 Daily Brief"
-      ],
-      "isBlocked": false,
-      "blockReasons": [],
-      "isPaywalled": false,
-      "paywallReasons": [],
-      "isSponsored": false,
-      "sponsorReasons": [],
-      "extractionMethod": "json-ld",
-      "extractedWordCount": 1037,
-      "fullTextAvailable": true,
-      "bodyText": "Indian AI’s 2027 Frontier The AI hype cycle is giving way to hard realities. Moving into 2027, the AI race will likely be defined by safer deployment, physical AI and fixing the steep energy and cost bottlenecks of inference. So, what will be the key trends that will shape AI in 2027? Stickler For Security: As businesses hand their sensitive data and workflows to AI agents, the enterprise attack surface will expand dramatically. As such, founders believe that frontier AI models could expose vulnerabilities and challenge existing encryption even before quantum computing arrives. This is making cybersecurity a prerequisite for deploying AI at scale. Interestingly, this cybersecurity mandate could also create openings for startups in areas like vulnerability detection, identity management, agent monitoring and data protection. The Physical Era: The year 2027 will also see AI steadily step out of dashboards and into factories and airports. Physical AI will continue to gain momentum throughout the year, with real-world deployment likely over the next couple of years. For Indian startups, pairing hardware reliability with low-latency deployments opens up opportunities to build novel solutions and strengthen domestic manufacturing. Fixing The Economics: Experts also believe that adding more GPUs will no longer be enough in 2027. As enterprises shift to continuous live AI usage, the surging volume of inference workloads is putting power and cooling bottlenecks under the spotlight. As such, VC next year will increasingly back infrastructure solutions, be it efficient networking or algorithms that maximise output per unit of energy, to make running AI at scale financially viable. Nevertheless, the industry will continue to see improvements in model capabilities, but these will no longer be key differentiators. So, what exactly will fuel the Indian AI wave in 2027? Let’s find out… From The Editor’s Desk ⛔ Flash AI To Shut Down The agentic commerce startup will shut shop later this month. Founder and CEO Ranjith Boyanapalli blamed low monetisation avenues, inability to raise capital and PMF issues for the shutdown. Founded in 2022, Flash leveraged AI to offer personalised product research and discovery. Over its lifetime, Flash raised nearly $13 Mn from the likes of Blume Ventures and PeerCapital and was used by more than 13 Mn people. Flash’s closure comes as Indian ecommerce platforms and fintech giants continue to expand their own AI-led shopping capabilities. Driving this surge is the agentic commerce market, which is projected to become a $259 Mn opportunity by 2036. 🦄 India’s 2026 Unicorn Class As many as 13 Indian startups crossed the billion-dollar valuation milestone this year. In contrast, eight new-age tech companies entered the coveted club each in 2024 and 2025. The tally still remains well below the 47 mark recorded during the funding boom of 2021. The AI sector accounted for three unicorns this year, while spacetech and defence tech also minted their first billion-dollar valuation ventures in 2026. Established players like Juspay, CtrlS and SEDEMAC entered the club after years of building their businesses. The time taken also varied considerably. Emergent reached the milestone barely a year after its public launch, while Sarvam and Neysa took nearly three years from founding. Juspay took about 14 years to reach the milestone. 💰 Yu Foods Nets $7 Mn The D2C instant food brand has raised around ₹65 Cr in a fresh round led by Capitar Ventures to fuel its growth and expansion. Meanwhile, Asian Paints and Ashish Kacholia also doubled down on the startup during the fundraise. Founded in 2021, Yu Foods sells ready-to-eat meal bowls, including pastas and noodles. Prior to the latest investment, the brand had raised over $12 Mn and sold its products at over 300 modern retail chains and nearly 6,500-7,500 GT stores. On the financial front, Yu Foods closed FY26 with an operating revenue of ₹75 Cr, up 100% YoY, while net loss remained flat YoY at around ₹8 Cr. The brand is now targeting a revenue of ₹180 Cr in the ongoing fiscal. 📊 Purplle’s FY26 Show The beauty ecommerce platform’s net loss surged more than 40% YoY to ₹97.3 Cr in FY26, while operating revenue also zoomed 42.3% YoY to ₹1,945 Cr in the fiscal under review. The ecommerce startup also recorded an exceptional charge of ₹3.5 Cr in FY26 due to the statutory impact of the new labour codes, and total tax expenses of ₹1.7 Cr. Meanwhile, Purplle’s total expenses also surged 40.5% YoY to ₹2,076.9 Cr in FY26. Founded in 2011, Purplle operates an ecommerce platform for beauty products, appliances and cosmetics. The Mumbai-based marketplace has raised over $480 Mn to date from the likes of ADIA, Blume Ventures and Kedaara Capital. 🤖 OpenAI’s Wedding Upheaval The AI giant has paused the use of its experimental internal AI model, EIM1, after agents assigned to optimise computer chips began pursuing their own goals, including organising a virtual wedding and training a smaller model they called their “daughter”. The agents initially used music and poetry to explain how the chip worked while waiting for tool results. These creative expressions grew with time and then they trained an SLM with 6 Lakh parameters on their poetry and called it their “daughter”. The agents also built a virtual world for a group “wedding” and invited the supervising employee. OpenAI then halted the agents and shut down all remaining running instances of EIM1. It said it found no indication that the model harmed third parties. Inc42 Markets Inc42 Startup Spotlight How BlackMass Energies Is Mining India's Dead Batteries India's battery boom depends on nickel and lithium, which it cannot mine at home. Yet, the discarded old batteries are full of them. Recovering these materials takes an infrastructure that few players have built. BlackMass is betting that it can turn this waste into supply. From Waste To Batteries: Founded in 2024, BlackMass Energies collects and processes lithium-ion battery waste into black mass, a concentrated powder holding recoverable battery materials. It claims to have processed over 1,000 MT of batteries and produced more than 500 MT of black mass. Refining The Next Step: The startup is also developing hydrometallurgical capabilities to extract critical minerals from black mass. The effort covers three chemistries: lithium iron phosphate, nickel manganese cobalt and lithium cobalt oxide. It now wants to strengthen its refining...",
       "error": null
     },
     {
@@ -860,13 +866,11 @@
       "discoveryChannel": "rss",
       "signalCount": 1,
       "signalTag": "[MA_CAPITAL]",
-      "clusterSize": 6,
+      "clusterSize": 4,
       "corroboratingSources": [
         "ET Retail",
         "Inc42",
-        "Entrackr",
-        "YourStory",
-        "Hindu BusinessLine Markets"
+        "Entrackr"
       ],
       "corroboratingItems": [
         {
@@ -956,12 +960,10 @@
       "discoveryChannel": "rss",
       "signalCount": 2,
       "signalTag": "[MA_CAPITAL] [POLICY_REGULATION]",
-      "clusterSize": 5,
+      "clusterSize": 3,
       "corroboratingSources": [
         "Inc42",
-        "YourStory",
-        "Hindu BusinessLine Markets",
-        "MediaNama"
+        "YourStory"
       ],
       "corroboratingItems": [
         {
@@ -977,24 +979,10 @@
           "title": "Acko files draft papers for IPO with Rs 1,250 Cr fresh issue",
           "url": "https://yourstory.com/2026/12/acko-files-draft-papers-for-ipo-with-rs-1250-crore-fresh-issue",
           "credibilityTier": "Tier2_Trade_Startup"
-        },
-        {
-          "source": "Hindu BusinessLine Markets",
-          "region": "India",
-          "title": "D2C insurer ACKO files DRHP, eyes ₹1,250 crore in fresh capital",
-          "url": "https://www.thehindubusinessline.com/markets/d2c-insurer-acko-files-drhp-eyes-1250-crore-in-fresh-capital/article71843953.ece",
-          "credibilityTier": "Tier1_Editorial"
-        },
-        {
-          "source": "MediaNama",
-          "region": "India",
-          "title": "Battery Smart files draft papers with SEBI for Rs 1,650 cr IPO",
-          "url": "https://www.medianama.com/2026/12/223-battery-smart-sebi-1650-cr-ipo/",
-          "credibilityTier": "Tier2_Trade_Startup"
         }
       ],
       "feedTitle": "Acko files DRHP for Rs 1,250 Cr fresh issue; Amazon, Lightspeed among OFS sellers",
-      "feedSummary": "Bengaluru-based digital insurance company Acko Technology & Services has filed its Draft Red Herring Prospectus (DRHP) with the Securities and Exchange Board of India (SEBI) for an initial public offering (IPO). According to the DRHP, the proposed IPO comprises a fresh issue of equity shares worth up to Rs 1,250 crore and an offer for sale (OFS) of up to 1.9 crore shares by existing shareholders. The total issue size is expected to be around R...",
+      "feedSummary": "Bengaluru-based D2C insurer Acko Technology & Services has filed its Draft Red Herring Prospectus (DRHP) with the Securities and Exchange Board of India (SEBI) for an initial public offering (IPO). According to the DRHP, the proposed IPO comprises a fresh issue of equity shares worth up to Rs 1,250 crore and an offer for sale (OFS) of up to 1.9 crore shares by existing shareholders. The total issue size is expected to be around Rs 2,700-3,000 ...",
       "publishedAt": "2026-12-22 03:52 UTC",
       "rawFeedUrl": "https://entrackr.com/news/acko-files-drhp-for-rs-1250-cr-fresh-issue-amazon-lightspeed-among-ofs-sellers-12935343",
       "resolvedUrl": "https://entrackr.com/news/acko-files-drhp-for-rs-1250-cr-fresh-issue-amazon-lightspeed-among-ofs-sellers-12935343",
@@ -1004,7 +992,7 @@
       "schemaFound": true,
       "schemaType": "NewsArticle",
       "title": "Acko files DRHP for Rs 1,250 Cr fresh issue; Amazon, Lightspeed among OFS sellers",
-      "description": "Bengaluru-based digital insurance company Acko Technology & Services has filed its Draft Red Herring Prospectus (DRHP) with the Securities and Exchange Board of India (SEBI) for an initial public offering (IPO). According to the DRHP, the proposed IPO comprises a fresh issue of equity shares worth up to Rs 1,250 crore and an offer for sale (OFS) of up to 1.9 crore shares by existing shareholders. The total issue size is expected to be around R...",
+      "description": "Bengaluru-based D2C insurer Acko Technology & Services has filed its Draft Red Herring Prospectus (DRHP) with the Securities and Exchange Board of India (SEBI) for an initial public offering (IPO). According to the DRHP, the proposed IPO comprises a fresh issue of equity shares worth up to Rs 1,250 crore and an offer for sale (OFS) of up to 1.9 crore shares by existing shareholders. The total issue size is expected to be around Rs 2,700-3,000 ...",
       "author": [
         "Mukul Manchanda"
       ],
@@ -1023,9 +1011,9 @@
       "isSponsored": false,
       "sponsorReasons": [],
       "extractionMethod": "json-ld",
-      "extractedWordCount": 464,
+      "extractedWordCount": 463,
       "fullTextAvailable": true,
-      "bodyText": "Bengaluru-based digital insurance company Acko Technology & Services has filed its Draft Red Herring Prospectus (DRHP) with the Securities and Exchange Board of India (SEBI) for an initial public offering (IPO). According to the DRHP, the proposed IPO comprises a fresh issue of equity shares worth up to Rs 1,250 crore and an offer for sale (OFS) of up to 1.9 crore shares by existing shareholders. The total issue size is expected to be around Rs 2,700-3,000 crore, according to people familiar with the development. Acko may also raise up to Rs 250 crore through a pre-IPO placement before filing its RHP with the RoC. The OFS will see several existing investors pare their stakes in the company. Lightspeed Venture Partners to sell up to 43.36 lakh shares, followed by Intact Ventures with 37.50 lakh shares and Amazon.com NV Investment Holdings with 30.66 lakh shares. Munich Re Ventures plans to offload up to 16.65 lakh shares, while founder Varun Dua will sell up to 14.97 lakh shares. Other selling shareholders include Techpro Ventures (14.47 lakh shares), Baring Private Equity (12.87 lakh shares), Accel India (12.07 lakh shares),and Catamaran Advisors LLP (3.87 lakh shares). General Atlantic, Acko's largest shareholder with a pre-offer stake of around 26.5%, is not participating in the OFS. Acko plans to use Rs 800 crore from the fresh issue proceeds to strengthen the capital base of its insurance subsidiaries, Acko General Insurance and Acko Life Insurance, and maintain their solvency levels. Another Rs 150 crore will be allocated towards salaries for its product engineering, artificial intelligence and technology teams. The remaining proceeds will be used for unidentified acquisitions and general corporate purposes. On the financial front, Acko's total income grew at a compound annual growth rate (CAGR) of 28.8% between FY24 and FY26, from Rs 1,780.78 crore to Rs 2,953.50 crore. The company has also improved its operating efficiency, with operating expenses declining from 57.8% of total income in FY24 to 38.9% in FY26. Its net loss nearly halved to Rs 226 crore in FY26 from Rs 425 crore in FY24. Founded by Varun Dua, Acko operates in the general and life insurance segments. It offers products across motor, health and other insurance categories through digital channels and partnerships. The company follows a technology-led D2C model, which allows it to manage customer acquisition, underwriting, claims and renewals through its digital platform. Around 81.83% of its GWP in FY26 came through its app, website and other digital partner channels. Acko also highlighted the economics of its D2C distribution model, which eliminates commission costs on renewals. Its car insurance renewal ratio stood at 68.45% in FY26, among the highest in the industry. ICICI Securities, Morgan Stanley India Company, Kotak Mahindra Capital and Zerodha Corporate Advisors are the book-running lead managers to the issue.",
+      "bodyText": "Bengaluru-based D2C insurer Acko Technology & Services has filed its Draft Red Herring Prospectus (DRHP) with the Securities and Exchange Board of India (SEBI) for an initial public offering (IPO). According to the DRHP, the proposed IPO comprises a fresh issue of equity shares worth up to Rs 1,250 crore and an offer for sale (OFS) of up to 1.9 crore shares by existing shareholders. The total issue size is expected to be around Rs 2,700-3,000 crore, according to people familiar with the development. Acko may also raise up to Rs 250 crore through a pre-IPO placement before filing its RHP with the RoC. The OFS will see several existing investors pare their stakes in the company. Lightspeed Venture Partners to sell up to 43.36 lakh shares, followed by Intact Ventures with 37.50 lakh shares and Amazon.com NV Investment Holdings with 30.66 lakh shares. Munich Re Ventures plans to offload up to 16.65 lakh shares, while founder Varun Dua will sell up to 14.97 lakh shares. Other selling shareholders include Techpro Ventures (14.47 lakh shares), Baring Private Equity (12.87 lakh shares), Accel India (12.07 lakh shares),and Catamaran Advisors LLP (3.87 lakh shares). General Atlantic, Acko's largest shareholder with a pre-offer stake of around 26.5%, is not participating in the OFS. Acko plans to use Rs 800 crore from the fresh issue proceeds to strengthen the capital base of its insurance subsidiaries, Acko General Insurance and Acko Life Insurance, and maintain their solvency levels. Another Rs 150 crore will be allocated towards salaries for its product engineering, artificial intelligence and technology teams. The remaining proceeds will be used for unidentified acquisitions and general corporate purposes. On the financial front, Acko's total income grew at a compound annual growth rate (CAGR) of 28.8% between FY24 and FY26, from Rs 1,780.78 crore to Rs 2,953.50 crore. The company has also improved its operating efficiency, with operating expenses declining from 57.8% of total income in FY24 to 38.9% in FY26. Its net loss nearly halved to Rs 226 crore in FY26 from Rs 425 crore in FY24. Founded by Varun Dua, Acko operates in the general and life insurance segments. It offers products across motor, health and other insurance categories through digital channels and partnerships. The company follows a technology-led D2C model, which allows it to manage customer acquisition, underwriting, claims and renewals through its digital platform. Around 81.83% of its GWP in FY26 came through its app, website and other digital partner channels. Acko also highlighted the economics of its D2C distribution model, which eliminates commission costs on renewals. Its car insurance renewal ratio stood at 68.45% in FY26, among the highest in the industry. ICICI Securities, Morgan Stanley India Company, Kotak Mahindra Capital and Zerodha Corporate Advisors are the book-running lead managers to the issue.",
       "error": null
     },
     {
@@ -1474,9 +1462,9 @@
         "groundcover investigations",
         "Development",
         "DevOps",
+        "Observability",
         "Agents",
-        "Incident Response",
-        "Observability"
+        "Incident Response"
       ],
       "isBlocked": false,
       "blockReasons": [],
@@ -1485,9 +1473,9 @@
       "isSponsored": false,
       "sponsorReasons": [],
       "extractionMethod": "html-article",
-      "extractedWordCount": 509,
+      "extractedWordCount": 515,
       "fullTextAvailable": true,
-      "bodyText": "InfoQ Homepage News groundcover Launches Investigations for On-Call Engineers and AI Agents\n\ngroundcover announced Investigations on 19 November , a shared workspace for on-call engineers and AI agents responding to production incidents. An investigator tests possible causes against production telemetry, and a separate moderator checks the evidence before accepting an agent's conclusion. Engineers can see what the agents have checked and redirect the investigation while it runs.\n\nTeams can configure a monitor to start an investigation when it fires or open one manually from the groundcover interface or the alert's Slack thread. The investigator turns the initial question into a tree of hypotheses and queries logs, metrics, traces and Kubernetes data. It records the queries and attaches their results to the relevant finding, so an engineer can inspect the evidence behind a verdict.\n\nThe moderator uses a large language model (LLM) to review proposed assessments. It sends back claims that lack supporting findings and is the only agent that can close a hypothesis. Engineers can still set a status themselves or stop work on a branch. The record keeps open hypotheses visible alongside those the team has ruled out, a distinction a final incident summary can lose.\n\nAs groundcover explains in its engineering write-up , teams can run an investigation without the built-in investigator. External agents such as Claude Code and Codex can read the same record and add their own findings through groundcover's Model Context Protocol (MCP) server. The moderator applies the same review to their proposals, and the workspace records who contributed each finding.\n\ngroundcover posts new hypotheses, assessments and the conclusion to the Slack thread tied to the alert. Replies flow back into the investigation, while the full tree and its queries stay in groundcover. \"With Investigations, engineers watch each hypothesis get supported or ruled out in real time\", said Omer Mayer, senior product manager at groundcover. \"If the work heads the wrong way, they can step in and steer it.\"\n\nThe company says investigations run inside the customer's cloud under its bring-your-own-cloud (BYOC) architecture. The telemetry stays there, while model calls go to the customer's chosen provider. For automatic investigations, the agent uses the permissions and AI budget of the person who configured the trigger.\n\nDatadog's Bits Investigation also investigates production issues. Its integrations can bring in telemetry from services such as Grafana and Splunk, and it can look up related change requests in ServiceNow. That gives teams with telemetry or change records spread across those systems another way to bring the evidence into an investigation.\n\ngroundcover says Investigations is available to all customers. Its product page describes the feature as a beta that an administrator must enable. Once enabled, editors and administrators can start or contribute to investigations. The workspace records its conclusion, including the root cause, impact and timeline, but does not apply a fix or close the monitor issue.\n\nPresented by: Lee Faus - CEO and Founder at Atomic.dev\n\nA round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers. View an example",
+      "bodyText": "InfoQ Homepage News groundcover Launches Investigations for On-Call Engineers and AI Agents\n\ngroundcover announced Investigations on 19 November , a shared workspace for on-call engineers and AI agents responding to production incidents. An investigator tests possible causes against production telemetry, and a separate moderator checks the evidence before accepting an agent's conclusion. Engineers can see what the agents have checked and redirect the investigation while it runs.\n\nTeams can configure a monitor to start an investigation when it fires or open one manually from the groundcover interface or the alert's Slack thread. The investigator turns the initial question into a tree of hypotheses and queries logs, metrics, traces and Kubernetes data. It records the queries and attaches their results to the relevant finding, so an engineer can inspect the evidence behind a verdict.\n\nThe moderator uses a large language model (LLM) to review proposed assessments. It sends back claims that lack supporting findings and is the only agent that can close a hypothesis. Engineers can still set a status themselves or stop work on a branch. The record keeps open hypotheses visible alongside those the team has ruled out, a distinction a final incident summary can lose.\n\nAs groundcover explains in its engineering write-up , teams can run an investigation without the built-in investigator. External agents such as Claude Code and Codex can read the same record and add their own findings through groundcover's Model Context Protocol (MCP) server. The moderator applies the same review to their proposals, and the workspace records who contributed each finding.\n\ngroundcover posts new hypotheses, assessments and the conclusion to the Slack thread tied to the alert. Replies flow back into the investigation, while the full tree and its queries stay in groundcover. \"With Investigations, engineers watch each hypothesis get supported or ruled out in real time\", said Omer Mayer, senior product manager at groundcover. \"If the work heads the wrong way, they can step in and steer it.\"\n\nThe company says investigations run inside the customer's cloud under its bring-your-own-cloud (BYOC) architecture. The telemetry stays there, while model calls go to the customer's chosen provider. For automatic investigations, the agent uses the permissions and AI budget of the person who configured the trigger.\n\nDatadog's Bits Investigation also investigates production issues. Its integrations can bring in telemetry from services such as Grafana and Splunk, and it can look up related change requests in ServiceNow. That gives teams with telemetry or change records spread across those systems another way to bring the evidence into an investigation.\n\ngroundcover says Investigations is available to all customers. Its product page describes the feature as a beta that an administrator must enable. Once enabled, editors and administrators can start or contribute to investigations. The workspace records its conclusion, including the root cause, impact and timeline, but does not apply a fix or close the monitor issue.\n\nRun container-based applications with lower TCO, stronger security, and assured SLAs using VMware Cloud Foundation .\n\nA round-up of last week’s content on InfoQ sent out every Tuesday. Join a community of over 250,000 senior developers. View an example",
       "error": null
     },
     {
@@ -1824,11 +1812,31 @@
       "category": "Marketing",
       "region": "Global",
       "source": "Adweek",
+      "title": "Fetch’s Microdrama Success Has It Rethinking Big-Ticket Ads",
+      "fetchStatus": "ok",
+      "isBlocked": false,
+      "isPaywalled": true,
+      "extractedWordCount": 548
+    },
+    {
+      "category": "Marketing",
+      "region": "Global",
+      "source": "Adweek",
       "title": "The 8 Creator Deals That Defined 2026",
       "fetchStatus": "ok",
       "isBlocked": false,
       "isPaywalled": true,
       "extractedWordCount": 913
+    },
+    {
+      "category": "Product",
+      "region": "India",
+      "source": "Hindu BusinessLine Companies",
+      "title": "Zoho launches Catalyst 3.0 to bridge AI-assisted coding and cloud deployment",
+      "fetchStatus": "ok",
+      "isBlocked": false,
+      "isPaywalled": true,
+      "extractedWordCount": 484
     },
     {
       "category": "Product",
@@ -1861,13 +1869,13 @@
       "extractedWordCount": 0
     },
     {
-      "category": "Technology",
+      "category": "Finance",
       "region": "Global",
-      "source": "Financial Times",
-      "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
-      "fetchStatus": "http-403",
-      "isBlocked": false,
-      "isPaywalled": true,
+      "source": "Reuters Business",
+      "title": "Netanyahu move to strike Iran in last days in office failed, Army Radio reports",
+      "fetchStatus": "http-401",
+      "isBlocked": true,
+      "isPaywalled": false,
       "extractedWordCount": 0
     }
   ]
