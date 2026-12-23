@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-23",
+    "date": "December 23, 2026",
+    "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
+    "totalStories": 12,
+    "averageWordCount": 287,
+    "regionMix": {
+      "India": 7,
+      "Global": 5
+    },
+    "macroThemes": [
+      "Capital Reallocation Toward Infrastructure and Operational Maturity: Indian consumer brands are transitioning from bootstrapped growth to institutional scaling, as evidenced by HOCCO’s ₹460 crore raise for cold-chain expansion and Kharesiya Brands’ ₹20 crore round for centralized logistics. This shift toward heavy infrastructure capitalization is mirrored in the leadership sector, where Conscious Chemist appointed a former Honasa Consumer executive to professionalize operations and drive unit-economic stability.",
+      "Platform Dominance and the Regulatory Push for Open Ecosystems: Meta’s launch of its Muse AI assistant on WhatsApp, while simultaneously restricting third-party developers, has triggered significant antitrust scrutiny from the Competition Commission of India and global regulators. This tension between \"walled garden\" distribution and fair competition is further reflected in the financial sector, where SEBI is overhauling SME IPO rules to lower retail entry barriers and eliminate restrictive lot-size requirements that previously limited market liquidity.",
+      "Yield Optimization Amidst High Fixed-Cost Volatility: Global industries are aggressively retooling asset utilization to protect margins, with airlines dedicating over 50% of revenue to premium cabins and SpaceX achieving dual-stage rocket recovery to slash launch expenses. While retailers like Walmart and Target navigate the reputational risks of allocating $170 billion in federal tariff refunds toward executive pay versus price cuts, technology firms are facing a compressed security window as AI-powered hacking frameworks like ARTEX automate and accelerate the volume of global cyberattacks."
+    ]
+  },
+  {
     "id": "2026-12-22",
     "date": "December 22, 2026",
     "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
