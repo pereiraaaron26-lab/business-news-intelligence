@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-24",
+    "date": "December 24, 2026",
+    "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
+    "totalStories": 12,
+    "averageWordCount": 297,
+    "regionMix": {
+      "India": 7,
+      "Global": 5
+    },
+    "macroThemes": [
+      "Capital Realignment Drives Massive Physical Infrastructure Buildouts: Global enterprises are aggressively reallocating operational capital to build out long-term physical capacity across technology and consumer sectors. Ice cream manufacturer HOCCO raised ₹460 crore to construct cold-chain logistics networks across 20 Indian states, while Oracle is weighing over 41,000 job cuts to help fund up to $95 billion in FY27 AI data center infrastructure capex. Meanwhile, hygiene contract manufacturer Swara Baby Products deployed IPO proceeds to lower debt and fund a ₹555-crore greenfield plant in Pithampur to expand diaper production.",
+      "Regulatory Mandates and Legal Challenges Reshape Platform Expansion Strategy: Regulators and advocacy groups are tightening oversight on enterprise distribution strategies and platform integration practices. The Surface Transportation Board ordered Union Pacific to complete an internal investigation into CEO Jim Vena's freight rate remarks, threatening regulatory clearance for its Norfolk Southern merger. Concurrently, Indian nonprofit Together We Fight Society filed an antitrust complaint with the Competition Commission of India seeking an injunction against Meta's Muse AI on WhatsApp over the exclusion of rival third-party AI assistants serving 500 million users.",
+      "Government Interventions and Operational Automation Buffer Input Volatility: Public institutions and private enterprises are deploying structural interventions to stabilize operational supply chains against input price inflation and security threats. The Indian government allocated ₹34,000 crore in additional subsidies within a ₹1.1 lakh crore supplementary budget to absorb agricultural commodity cost spikes and subsidize rabi season fertilizer imports. Simultaneously, as AI-driven vulnerability scans triggered a 3,000% jump in incident response calls at Cloudflare, healthcare media firm Real Chemistry Media deployed automated AI pre-review frameworks to streamline pharmaceutical marketing compliance across daily touchpoints."
+    ]
+  },
+  {
     "id": "2026-12-23",
     "date": "December 23, 2026",
     "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
