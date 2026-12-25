@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-25",
+    "date": "December 25, 2026",
+    "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
+    "totalStories": 12,
+    "averageWordCount": 299,
+    "regionMix": {
+      "India": 7,
+      "Global": 5
+    },
+    "macroThemes": [
+      "Strategic Realignment of Capital Toward Deeptech and Core IP: Indian state mechanisms and private venture funds are shifting financial resources from consumer software toward high-gestation hardware and foundational technology. The Technology Development Board allocated ₹1,214.3 crore under its national RDI scheme to 23 technology companies, while Unacademy cofounders established the ₹700 crore Longshot Capital fund to support seed-stage artificial intelligence and deeptech ventures. In parallel, pure-play engineering firm Quest Global filed DRHP papers for a ₹10,766 crore initial public offering to fund inorganic growth, including the acquisition of semiconductor design service provider BITSILICA.",
+      "Trade Policy Stability Motivating Industrial Expansion and Sourcing Decisions: Institutional regulatory agreements across major economies are providing global supply chains with the operational lead time required for long-term capital deployment. The United States and China extended their bilateral trade truce to July 10, 2027, maintaining tariffs on Chinese goods at 10 percent and delaying retaliatory port fees and rare earth export controls. Backed by trade clarity from the interim India-US trade deal and pending European trade agreements, Indian home textile manufacturers are doubling capital expenditure to ₹7,000 crore to expand domestic production capacity.",
+      "Margin Preservation Through Operational Efficiency and Automated Infrastructure: Enterprise operators are restructuring internal architecture and commercial portfolios to lower execution costs and mitigate market friction. Databricks deployed its Omnigent AI framework and smart-routing models across 2,000 engineers, cutting developer compute spend by 30 to 50 percent without compromising software quality. Concurrently, global food conglomerates such as PepsiCo are trimming 20 percent of their US product SKUs to defend operating margins against private label expansion, while Indian FMCG leaders like MTR Foods and DS Group deploy sub-₹5 trial packs to protect entry-level consumer volume."
+    ]
+  },
+  {
     "id": "2026-12-24",
     "date": "December 24, 2026",
     "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",

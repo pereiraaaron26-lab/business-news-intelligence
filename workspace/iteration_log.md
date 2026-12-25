@@ -74,3 +74,12 @@
 - **Signal Rating**: Pending human review (1-5)
 - **Auto-Adjustments for Next Run**:
   1. Maintain 7 India / 5 Global mix, 3-paragraph Phase A newsroom structure, and zero unverified claims.
+
+## Run Date: 2026-12-25 (Automated Telemetry)
+- **Model**: gemini-3.5-flash
+- **Verification**: PASS (errors=0, warnings=1, exactUrls=12/12)
+- **Narrative Depth**: Avg 299w | Full-Text Avg 299w (0 shallow)
+- **Region Mix**: India 7 (58.3%) / Global 5 (41.7%)
+- **Signal Rating**: Pending human review (1-5)
+- **Auto-Adjustments for Next Run**:
+  1. Resolve remaining 1 verification warning(s): [UNVERIFIED_NUMBERS] Story 6 (Unacademy Cofounders Launch ₹700 Crore Longshot Capi): figures not found in source text -> ₹300 crore

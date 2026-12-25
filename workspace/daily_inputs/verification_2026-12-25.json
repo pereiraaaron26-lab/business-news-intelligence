@@ -1,0 +1,199 @@
+{
+  "passed": true,
+  "totalStories": 12,
+  "errorCount": 0,
+  "warningCount": 1,
+  "exactUrlMatches": 12,
+  "canonicalUrlMatches": 0,
+  "missingUrls": 0,
+  "depthMetrics": {
+    "averageNarrativeWordCount": 299,
+    "averageFullTextWordCount": 299,
+    "fullTextStories": 12,
+    "shallowNarrativeCount": 0
+  },
+  "regionMix": {
+    "India": 7,
+    "IndiaPct": 58.3,
+    "Global": 5,
+    "GlobalPct": 41.7
+  },
+  "errors": [],
+  "warnings": [
+    "[UNVERIFIED_NUMBERS] Story 6 (Unacademy Cofounders Launch ₹700 Crore Longshot Capi): figures not found in source text -> ₹300 crore"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "section": "Marketing News",
+      "headline": "FMCG Brands Re-engineer Pack Portfolios as Indian Volume Growth Decelerates",
+      "url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands/etbe-2026-in-review-how-premiumisation-price-sensitivity-shaped-fmcgs-growth-playbook/136994733",
+      "urlMatchType": "exact",
+      "matchedSource": "ET Brand Equity",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 352,
+      "currencyClaimsChecked": 1,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 2,
+      "section": "Marketing News",
+      "headline": "Lowe's Relaunches Corporate Venture Capital Unit to Accelerate Store Automation",
+      "url": "https://www.modernretail.co/retailers/lowes-breaks-into-venture-capital-investing-again/",
+      "urlMatchType": "exact",
+      "matchedSource": "Modern Retail",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 311,
+      "currencyClaimsChecked": 3,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 3,
+      "section": "Distribution & Sales",
+      "headline": "Non-Metro Demand Drives 70% of Nykaa's New Customer Acquisition in 2026",
+      "url": "https://www.thehindubusinessline.com/companies/smaller-cities-power-nykaas-new-customers/article71852022.ece",
+      "urlMatchType": "exact",
+      "matchedSource": "Hindu BusinessLine Companies",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 324,
+      "currencyClaimsChecked": 1,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 4,
+      "section": "Distribution & Sales",
+      "headline": "US and China Extend Bilateral Trade Truce to July 2027",
+      "url": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770/",
+      "urlMatchType": "exact",
+      "matchedSource": "Supply Chain Dive",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 294,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 5,
+      "section": "Product News",
+      "headline": "Technology Development Board Allocates ₹1,214 Crore Deeptech Funding Cohort",
+      "url": "https://inc42.com/buzz/centre-commits-%E2%82%B91214-cr-to-23-deeptech-companies-under-rdi-scheme/",
+      "urlMatchType": "exact",
+      "matchedSource": "Inc42",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 286,
+      "currencyClaimsChecked": 6,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 6,
+      "section": "Product News",
+      "headline": "Unacademy Cofounders Launch ₹700 Crore Longshot Capital Deeptech Fund",
+      "url": "https://inc42.com/buzz/unacademy-cofounders-plan-%E2%82%B9700-cr-ai-deeptech-fund-longshot-capital/",
+      "urlMatchType": "exact",
+      "matchedSource": "Inc42",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 283,
+      "currencyClaimsChecked": 9,
+      "unverifiedNumbers": [
+        "₹300 crore"
+      ],
+      "findings": [
+        "[UNVERIFIED_NUMBERS] Story 6 (Unacademy Cofounders Launch ₹700 Crore Longshot Capi): figures not found in source text -> ₹300 crore"
+      ]
+    },
+    {
+      "index": 7,
+      "section": "Finance",
+      "headline": "Quest Global Files DRHP for ₹10,766 Crore Initial Public Offering",
+      "url": "https://www.thehindubusinessline.com/markets/erd-firm-quest-global-files-papers-for-10766-crore-ipo/article71853593.ece",
+      "urlMatchType": "exact",
+      "matchedSource": "Hindu BusinessLine Markets",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 312,
+      "currencyClaimsChecked": 9,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 8,
+      "section": "Finance",
+      "headline": "Big Food Manufacturers Re-engineer Portfolios to Counter Private Label Pressure",
+      "url": "https://www.foodnavigator.com/Article/2026/12/23/big-food-in-2027-whats-next-for-nestle-mars-ferrero-mondelez-pepsico-and-hershey/",
+      "urlMatchType": "exact",
+      "matchedSource": "FoodNavigator Asia",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 267,
+      "currencyClaimsChecked": 2,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 9,
+      "section": "Technology",
+      "headline": "CloudSEK Reports Cyberattack Following Ransomware Investigation Disclosure",
+      "url": "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group/",
+      "urlMatchType": "exact",
+      "matchedSource": "Inc42",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 259,
+      "currencyClaimsChecked": 1,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 10,
+      "section": "Technology",
+      "headline": "Databricks Deploys AI Coding Agent Factories to Cut Developer Infrastructure Costs",
+      "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/",
+      "urlMatchType": "exact",
+      "matchedSource": "InfoQ",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 283,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 11,
+      "section": "Strategy & Business Ops",
+      "headline": "Indian Home Textile Makers Double Capex to ₹7,000 Crore on Trade Deals",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/indias-home-textile-industry-to-double-capex-to-rs-7000-crore-over-next-two-fiscals-crisil/136985364",
+      "urlMatchType": "exact",
+      "matchedSource": "ET Retail",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 320,
+      "currencyClaimsChecked": 3,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 12,
+      "section": "Strategy & Business Ops",
+      "headline": "Lucid Begins Shipping Production Robotaxis to California for Uber Network",
+      "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+      "urlMatchType": "exact",
+      "matchedSource": "TechCrunch",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 297,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    }
+  ]
+}
