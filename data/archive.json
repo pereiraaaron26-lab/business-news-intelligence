@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-26",
+    "date": "December 26, 2026",
+    "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
+    "totalStories": 12,
+    "averageWordCount": 298,
+    "regionMix": {
+      "India": 7,
+      "Global": 5
+    },
+    "macroThemes": [
+      "Regulatory Shockwaves and Compliance Scrutiny: Governments and regulatory bodies are aggressively altering baseline rules, exposing vulnerability across digital and hardware operations. In Europe, an Amsterdam court banned sales of Meta smart glasses over public privacy violations, while the US Federal Motor Carrier Safety Administration opened comments to mandate in-cab passenger documentation for commercial trucks. In India, the Directorate of Revenue Intelligence summoned Samsung Southwest Asia CEO J.B. Park over alleged display panel tariff evasion, and Karnataka's revised EV road tax forced electric cab startup Shoffr to shut operations.",
+      "Capital Realignment in High-Tech and Frontier Markets: Shifts in venture funding and corporate investment highlight a broader re-evaluation of long-term technology bets amid rising infrastructure and security costs. Unacademy co-founders launched the ₹700 crore Longshot Capital to fund early-stage deeptech and AI, while Lowe's re-entered venture capital with Cerity Partners to back retail automation. Conversely, Sarvam AI saw its FY26 net loss widen to ₹366.05 crore due to a six-fold surge in compute costs, as investor Rick Heitzmann identified cybersecurity over data center infrastructure as the top investment opportunity for 2027.",
+      "Margin Defense and Channel Restructuring: Businesses are fundamentally altering their distribution models and product architectures to contend with inflationary pressures and changing consumer behavior. Indian FMCG firms recalibrated strategies between ₹5 low-unit-price packs and digital-first premium offerings to protect gross-to-net margins. Simultaneously, Flipkart Minutes expanded past 1,300 dark stores as rapid delivery channels squeezed traditional distributor returns, while the Reserve Bank of India highlighted that nearly 60 per cent of favorable ombudsman resolutions stemmed from operational friction across digital payment and credit platforms."
+    ]
+  },
+  {
     "id": "2026-12-25",
     "date": "December 25, 2026",
     "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",

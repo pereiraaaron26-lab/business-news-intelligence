@@ -1,0 +1,199 @@
+{
+  "passed": true,
+  "totalStories": 12,
+  "errorCount": 0,
+  "warningCount": 1,
+  "exactUrlMatches": 12,
+  "canonicalUrlMatches": 0,
+  "missingUrls": 0,
+  "depthMetrics": {
+    "averageNarrativeWordCount": 298,
+    "averageFullTextWordCount": 298,
+    "fullTextStories": 12,
+    "shallowNarrativeCount": 0
+  },
+  "regionMix": {
+    "India": 7,
+    "IndiaPct": 58.3,
+    "Global": 5,
+    "GlobalPct": 41.7
+  },
+  "errors": [],
+  "warnings": [
+    "[UNVERIFIED_NUMBERS] Story 11 (Indian Tax Authority Summons Samsung Southwest Asia ): figures not found in source text -> ₹4,460 crore"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "section": "Marketing News",
+      "headline": "India FMCG Recalibrates Portfolio Strategy Between Premiumisation and Mass Affordability",
+      "url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands/etbe-2026-in-review-how-premiumisation-price-sensitivity-shaped-fmcgs-growth-playbook/136994733",
+      "urlMatchType": "exact",
+      "matchedSource": "ET Brand Equity",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 300,
+      "currencyClaimsChecked": 1,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 2,
+      "section": "Marketing News",
+      "headline": "Lowe’s Relaunches Corporate Venture Arm to Expand Store Automation and Contractor Tools",
+      "url": "https://www.modernretail.co/retailers/lowes-breaks-into-venture-capital-investing-again/",
+      "urlMatchType": "exact",
+      "matchedSource": "Modern Retail",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 259,
+      "currencyClaimsChecked": 3,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 3,
+      "section": "Distribution & Sales",
+      "headline": "Flipkart Minutes Expands Dark Store Network Past 1,300 Units as Order Volume Quadruples",
+      "url": "https://www.livemint.com/companies/news/flipkart-minutes-dark-stores-quick-commerce-india-eternal-swiggy-11798190106841.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Companies",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 267,
+      "currencyClaimsChecked": 1,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 4,
+      "section": "Distribution & Sales",
+      "headline": "US Federal Motor Carrier Safety Administration Opens Comments on Truck Passenger Verification",
+      "url": "https://www.freightwaves.com/news/anti-trafficking-push-by-cvsa-on-passengers-open-for-fmcsa-comments",
+      "urlMatchType": "exact",
+      "matchedSource": "FreightWaves",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 251,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 5,
+      "section": "Product News",
+      "headline": "Dutch Court Bans Sale of Meta Smart Glasses Over Systematic Public Privacy Violations",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "urlMatchType": "exact",
+      "matchedSource": "TechCrunch",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 266,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 6,
+      "section": "Product News",
+      "headline": "Frontier AI Researchers Resign Across Labs Over Self-Improvement Safety Concerns",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "urlMatchType": "exact",
+      "matchedSource": "TechCrunch",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 343,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 7,
+      "section": "Finance",
+      "headline": "Unacademy Co-Founders Launch ₹700 Crore Longshot Capital After upGrad Acquisition",
+      "url": "https://www.livemint.com/companies/news/unacademy-co-founders-roman-saini-sumit-jain-launch-longshot-capital-rs-700-cr-fund-to-back-ai-and-deeptech-startups-11798203187162.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Companies",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 308,
+      "currencyClaimsChecked": 8,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 8,
+      "section": "Finance",
+      "headline": "RBI December 2026 Bulletin Highlights Money Velocity Shift and AI Ombudsman Grievances",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+      "urlMatchType": "exact",
+      "matchedSource": "RBI Press Releases",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 346,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 9,
+      "section": "Technology",
+      "headline": "Sarvam AI Net Loss Widens to ₹366 Crore as Compute Infrastructure Expenses Surge Six-Fold",
+      "url": "https://www.livemint.com/companies/company-results/sarvam-ai-fy26-results-net-loss-widens-to-rs-366-crore-as-gpu-and-infrastructure-spending-surges-sixfold-11798206186911.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Companies",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 250,
+      "currencyClaimsChecked": 12,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 10,
+      "section": "Technology",
+      "headline": "Early Tech Investor Rick Heitzmann Labels Cybersecurity Top Play for 2027 Amid AI Threats",
+      "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "urlMatchType": "exact",
+      "matchedSource": "CNBC Finance & Deals",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 321,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 11,
+      "section": "Strategy & Business Ops",
+      "headline": "Indian Tax Authority Summons Samsung Southwest Asia CEO in OLED Component Tariff Probe",
+      "url": "https://www.thehindubusinessline.com/companies/india-summons-samsung-ceo-in-probe-into-alleged-tax-evasion-on-oled-tv-parts/article71852714.ece",
+      "urlMatchType": "exact",
+      "matchedSource": "Hindu BusinessLine Companies",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 341,
+      "currencyClaimsChecked": 3,
+      "unverifiedNumbers": [
+        "₹4,460 crore"
+      ],
+      "findings": [
+        "[UNVERIFIED_NUMBERS] Story 11 (Indian Tax Authority Summons Samsung Southwest Asia ): figures not found in source text -> ₹4,460 crore"
+      ]
+    },
+    {
+      "index": 12,
+      "section": "Strategy & Business Ops",
+      "headline": "Bengaluru Electric Fleet Startup Shoffr Shuts Down Operations Following EV Road Tax Revision",
+      "url": "https://www.livemint.com/companies/news/bengaluru-shoffr-shutdown-what-is-karnatakas-ev-road-tax-policy-that-ceo-cites-as-trigger-in-cab-startup-s-collapse-11798222206836.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Companies",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 329,
+      "currencyClaimsChecked": 3,
+      "unverifiedNumbers": [],
+      "findings": []
+    }
+  ]
+}
