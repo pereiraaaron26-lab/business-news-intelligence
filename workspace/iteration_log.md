@@ -92,3 +92,13 @@
 - **Signal Rating**: Pending human review (1-5)
 - **Auto-Adjustments for Next Run**:
   1. Resolve remaining 1 verification warning(s): [UNVERIFIED_NUMBERS] Story 11 (Indian Tax Authority Summons Samsung Southwest Asia ): figures not found in source text -> ₹4,460 crore
+
+## Run Date: 2026-12-27 (Automated Telemetry)
+- **Model**: gemini-3.5-flash
+- **Verification**: PASS (errors=0, warnings=3, exactUrls=12/12)
+- **Narrative Depth**: Avg 303w | Full-Text Avg 303w (2 shallow)
+- **Region Mix**: India 8 (66.7%) / Global 4 (33.3%)
+- **Signal Rating**: Pending human review (1-5)
+- **Auto-Adjustments for Next Run**:
+  1. Expand rich full-text Phase A narratives toward 285-350w across 3 paragraphs (last avg 303w, 2 shallow).
+  2. Increase Global story share toward 40% (5 of 12 stories; last Global=33.3%).

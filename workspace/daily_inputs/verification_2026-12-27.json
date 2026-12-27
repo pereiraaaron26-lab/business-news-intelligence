@@ -1,0 +1,205 @@
+{
+  "passed": true,
+  "totalStories": 12,
+  "errorCount": 0,
+  "warningCount": 3,
+  "exactUrlMatches": 12,
+  "canonicalUrlMatches": 0,
+  "missingUrls": 0,
+  "depthMetrics": {
+    "averageNarrativeWordCount": 303,
+    "averageFullTextWordCount": 303,
+    "fullTextStories": 12,
+    "shallowNarrativeCount": 2
+  },
+  "regionMix": {
+    "India": 8,
+    "IndiaPct": 66.7,
+    "Global": 4,
+    "GlobalPct": 33.3
+  },
+  "errors": [],
+  "warnings": [
+    "[SHALLOW_NARRATIVE] Story 4 (Last-Mile Parcel Carrier UniUni Shuts Down Canadian ): Phase A narrative is 80w (< 250w target despite 1033w full text)",
+    "[SHALLOW_NARRATIVE] Story 5 (Enterprise AI Market in India Projected to Reach $71): Phase A narrative is 184w (< 250w target despite 680w full text)",
+    "[UNVERIFIED_NUMBERS] Story 9 (Drexel University Study Highlights Business Cost Red): figures not found in source text -> $5.00"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "section": "Marketing News",
+      "headline": "Pilgrim Revenue Surges 69% to ₹691 Crore in FY26 as Losses Rise to ₹73 Crore",
+      "url": "https://entrackr.com/fintrackr/pilgrims-revenue-jumps-69-to-rs-691-cr-in-fy26-losses-remain-elevated-12947017",
+      "urlMatchType": "exact",
+      "matchedSource": "Entrackr",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 253,
+      "currencyClaimsChecked": 16,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 2,
+      "section": "Marketing News",
+      "headline": "Dutch Court Orders Meta to Suspend Smart Glasses Sales Over Privacy Safeguards",
+      "url": "https://www.afaqs.com/news/brands/meta-ordered-to-halt-smart-glasses-sales-in-the-netherlands-12946439",
+      "urlMatchType": "exact",
+      "matchedSource": "afaqs!",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 286,
+      "currencyClaimsChecked": 2,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 3,
+      "section": "Distribution & Sales",
+      "headline": "Indian Retail Sector Targets 10% Growth in 2027 Amid Margin Squeeze and Quick Commerce Expansion",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/indias-retail-sector-is-chasing-10-pc-growth-in-2027-but-shoppers-may-have-other-plans/137052874",
+      "urlMatchType": "exact",
+      "matchedSource": "ET Retail",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 362,
+      "currencyClaimsChecked": 3,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 4,
+      "section": "Distribution & Sales",
+      "headline": "Last-Mile Parcel Carrier UniUni Shuts Down Canadian Operations Following US Exit",
+      "url": "https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse",
+      "urlMatchType": "exact",
+      "matchedSource": "FreightWaves",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 80,
+      "currencyClaimsChecked": 2,
+      "unverifiedNumbers": [],
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 4 (Last-Mile Parcel Carrier UniUni Shuts Down Canadian ): Phase A narrative is 80w (< 250w target despite 1033w full text)"
+      ]
+    },
+    {
+      "index": 5,
+      "section": "Product News",
+      "headline": "Enterprise AI Market in India Projected to Reach $71 Billion by 2030 Driven by Operational Automation",
+      "url": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/",
+      "urlMatchType": "exact",
+      "matchedSource": "Inc42",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 184,
+      "currencyClaimsChecked": 3,
+      "unverifiedNumbers": [],
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 5 (Enterprise AI Market in India Projected to Reach $71): Phase A narrative is 184w (< 250w target despite 680w full text)"
+      ]
+    },
+    {
+      "index": 6,
+      "section": "Product News",
+      "headline": "AI Safety Researcher Departures Surge in 2026 Over Accelerated Frontier Model Pacing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "urlMatchType": "exact",
+      "matchedSource": "TechCrunch",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 348,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 7,
+      "section": "Finance",
+      "headline": "SoftBank Pauses SB Energy IPO as $500 Billion US Data Center Ambition Encounters Capital Constraints",
+      "url": "https://www.livemint.com/companies/news/why-masayoshi-sons-500-billion-data-center-bet-is-getting-tested-by-unit-ipo-pause-11798280842896.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Companies",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 577,
+      "currencyClaimsChecked": 8,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 8,
+      "section": "Finance",
+      "headline": "Vertis Infrastructure Trust Files Draft Prospectus with SEBI for Public InvIT Conversion",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/vertis-infrastructure-trust-files-draft-papers-with-sebi-for-public-invit-ipo/article71856236.ece",
+      "urlMatchType": "exact",
+      "matchedSource": "Hindu BusinessLine Markets",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 239,
+      "currencyClaimsChecked": 3,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 9,
+      "section": "Technology",
+      "headline": "Drexel University Study Highlights Business Cost Reductions from India's Digital Public Infrastructure",
+      "url": "https://www.livemint.com/economy/how-aadhaar-upi-and-digital-platforms-are-helping-indian-businesses-cut-costs-and-serve-customers-faster-11798295202606.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Economy",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 358,
+      "currencyClaimsChecked": 7,
+      "unverifiedNumbers": [
+        "$5.00"
+      ],
+      "findings": [
+        "[UNVERIFIED_NUMBERS] Story 9 (Drexel University Study Highlights Business Cost Red): figures not found in source text -> $5.00"
+      ]
+    },
+    {
+      "index": 10,
+      "section": "Technology",
+      "headline": "Netflix Consolidates ML Inference Infrastructure to Process One Million Requests Per Second",
+      "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/",
+      "urlMatchType": "exact",
+      "matchedSource": "InfoQ",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 269,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 11,
+      "section": "Strategy & Business Ops",
+      "headline": "Dr. Reddy's CEO Erez Israeli Resigns Effective March 2027 After Nine-Year Tenure",
+      "url": "https://www.livemint.com/companies/people/who-is-erez-israeli-meet-dr-reddy-s-ceo-who-is-stepping-down-after-nearly-nine-years-heres-why-he-resigned-11798269512043.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Companies",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 333,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 12,
+      "section": "Strategy & Business Ops",
+      "headline": "India Lays Foundation for Asia's First Telecom Manufacturing Zone in Gwalior with ₹5,000 Crore Investment Proposals",
+      "url": "https://www.livemint.com/industry/telecom/telecom-amit-shah-lays-foundation-stone-for-asia-s-first-tmz-in-gwalior-project-expected-to-create-up-to-19-000-jobs-11798221743856.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Industry",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 344,
+      "currencyClaimsChecked": 2,
+      "unverifiedNumbers": [],
+      "findings": []
+    }
+  ]
+}

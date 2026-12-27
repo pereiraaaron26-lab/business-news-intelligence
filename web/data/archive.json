@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-27",
+    "date": "December 27, 2026",
+    "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
+    "totalStories": 12,
+    "averageWordCount": 303,
+    "regionMix": {
+      "India": 8,
+      "Global": 4
+    },
+    "macroThemes": [
+      "Capital Infrastructure Constraints and Market Re-evaluations: Mega-scale infrastructure initiatives are encountering severe financial friction as capital markets demand visible returns and immediate debt-servicing capability. SoftBank suspended the targeted $50 billion IPO of SB Energy for its $176 billion US data center portfolio, while UniUni collapsed into receivership after losing $118 million in 2025. These events underscore how capital-intensive projects across logistics and artificial intelligence face immediate liquidity risks when debt costs escalate or volume projections fall short.",
+      "Public Infrastructure and Operational Scale Efficiency: Public sector investments and standardized digital architectures are driving substantial cost reductions and hardware localized supply chains across emerging markets. India's digital public infrastructure cut Aadhaar-based e-KYC verification costs by 96%, accelerating taxpayer additions, while the foundation stone for Asia's first Telecom Manufacturing Zone in Gwalior secured ₹5,000 crore in preliminary corporate commitments. These structural deployments enable private enterprises to scale operations efficiently while reducing baseline customer acquisition overhead.",
+      "Software Architecture Evolution and Trade Margin Dynamics: Rapid growth across consumer and enterprise software channels is forcing companies to restructure operational workflows and gross-to-net unit economics. Pilgrim's 69.36% revenue surge to ₹691 crore in FY26 was offset by ₹73 crore in net losses due to elevated marketing and distribution expenses, even as quick commerce captured 15% of online festive retail sales. Concurrently, Netflix successfully migrated over 300 machine learning models onto a unified inference platform to process 1 million requests per second, demonstrating how hardware and software decoupling mitigates structural performance bottlenecks."
+    ]
+  },
+  {
     "id": "2026-12-26",
     "date": "December 26, 2026",
     "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
