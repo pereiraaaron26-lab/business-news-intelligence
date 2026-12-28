@@ -1,0 +1,204 @@
+{
+  "passed": true,
+  "totalStories": 12,
+  "errorCount": 0,
+  "warningCount": 4,
+  "exactUrlMatches": 12,
+  "canonicalUrlMatches": 0,
+  "missingUrls": 0,
+  "depthMetrics": {
+    "averageNarrativeWordCount": 266,
+    "averageFullTextWordCount": 266,
+    "fullTextStories": 12,
+    "shallowNarrativeCount": 3
+  },
+  "regionMix": {
+    "India": 10,
+    "IndiaPct": 83.3,
+    "Global": 2,
+    "GlobalPct": 16.7
+  },
+  "errors": [],
+  "warnings": [
+    "[SHALLOW_NARRATIVE] Story 4 (UniUni Ceases All Parcel Delivery Operations Across ): Phase A narrative is 165w (< 250w target despite 1033w full text)",
+    "[SHALLOW_NARRATIVE] Story 5 (India's Enterprise AI Market Projected to Reach $71 ): Phase A narrative is 129w (< 250w target despite 680w full text)",
+    "[SHALLOW_NARRATIVE] Story 7 (India Records All-Time High Exports of $862.8 Billio): Phase A narrative is 103w (< 250w target despite 886w full text)",
+    "[REGION_MIX_DRIFT] Region mix is India 10 (83.3%) / Global 2 (16.7%), outside target 60/40 band (30-50% Global)"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "section": "Marketing News",
+      "headline": "Karnataka Food Safety Wing Fines 48 Bakeries ₹74,000 Over Hygiene Violations",
+      "url": "https://retail.economictimes.indiatimes.com/news/food-entertainment/food-services/food-safety-wing-inspects-220-bakeries-across-karnataka-imposes-rs-74000-fine/137052404",
+      "urlMatchType": "exact",
+      "matchedSource": "ET Retail",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 293,
+      "currencyClaimsChecked": 2,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 2,
+      "section": "Marketing News",
+      "headline": "AI Search Shift Disrupts Traditional Brand Marketing Funnels",
+      "url": "https://www.afaqs.com/news/guest-article/ai-is-changing-who-controls-the-brand-story-12954316",
+      "urlMatchType": "exact",
+      "matchedSource": "afaqs!",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 324,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 3,
+      "section": "Distribution & Sales",
+      "headline": "Indian Retail Targets 10% Growth in 2027 Amid Operating Cost Squeeze",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/indias-retail-sector-is-chasing-10-pc-growth-in-2027-but-shoppers-may-have-other-plans/137052874",
+      "urlMatchType": "exact",
+      "matchedSource": "ET Retail",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 335,
+      "currencyClaimsChecked": 3,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 4,
+      "section": "Distribution & Sales",
+      "headline": "UniUni Ceases All Parcel Delivery Operations Across Canada",
+      "url": "https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse",
+      "urlMatchType": "exact",
+      "matchedSource": "FreightWaves",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 165,
+      "currencyClaimsChecked": 1,
+      "unverifiedNumbers": [],
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 4 (UniUni Ceases All Parcel Delivery Operations Across ): Phase A narrative is 165w (< 250w target despite 1033w full text)"
+      ]
+    },
+    {
+      "index": 5,
+      "section": "Product News",
+      "headline": "India's Enterprise AI Market Projected to Reach $71 Billion by 2030",
+      "url": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/",
+      "urlMatchType": "exact",
+      "matchedSource": "Inc42",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 129,
+      "currencyClaimsChecked": 2,
+      "unverifiedNumbers": [],
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 5 (India's Enterprise AI Market Projected to Reach $71 ): Phase A narrative is 129w (< 250w target despite 680w full text)"
+      ]
+    },
+    {
+      "index": 6,
+      "section": "Product News",
+      "headline": "Asia-Pacific Financial and Public Infrastructure Hit by AI-Assisted Cyberattacks",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "urlMatchType": "exact",
+      "matchedSource": "TechCrunch",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 312,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 7,
+      "section": "Finance",
+      "headline": "India Records All-Time High Exports of $862.8 Billion in FY26",
+      "url": "http://www.pib.gov.in/PressNoteDetails.aspx?NoteId=161199",
+      "urlMatchType": "exact",
+      "matchedSource": "PIB India Policy",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 103,
+      "currencyClaimsChecked": 6,
+      "unverifiedNumbers": [],
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 7 (India Records All-Time High Exports of $862.8 Billio): Phase A narrative is 103w (< 250w target despite 886w full text)"
+      ]
+    },
+    {
+      "index": 8,
+      "section": "Finance",
+      "headline": "ANI Technologies Defaults on $66 Million Term Loan as Ola Electric Stake Risks Liquidation",
+      "url": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/",
+      "urlMatchType": "exact",
+      "matchedSource": "Inc42",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 267,
+      "currencyClaimsChecked": 13,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 9,
+      "section": "Technology",
+      "headline": "Axis Bank Discloses Cybersecurity Incident Amid Wave of Indian Banking Breaches",
+      "url": "https://www.livemint.com/companies/news/axis-bank-reports-cybersecurity-breach-says-operations-customer-services-unaffected-joins-list-of-affected-lenders-11798420120292.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Companies",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 314,
+      "currencyClaimsChecked": 3,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 10,
+      "section": "Technology",
+      "headline": "Digital Public Infrastructure Reduces Indian Business KYC Costs by 96%",
+      "url": "https://www.livemint.com/economy/how-aadhaar-upi-and-digital-platforms-are-helping-indian-businesses-cut-costs-and-serve-customers-faster-11798295202606.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Economy",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 353,
+      "currencyClaimsChecked": 6,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 11,
+      "section": "Strategy & Business Ops",
+      "headline": "Ghaziabad Development Authority Introduces 50% Undeveloped Land Return Option",
+      "url": "https://www.livemint.com/industry/infrastructure/ghaziabad-land-pooling-gets-a-new-twist-landowners-can-choose-25-developed-plots-or-50-raw-land-who-is-eligible-11798383008724.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Industry",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 298,
+      "currencyClaimsChecked": 1,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 12,
+      "section": "Strategy & Business Ops",
+      "headline": "Godrej Properties Records ₹40,160 Crore Delhi-NCR Sales Bookings Since 2020",
+      "url": "https://www.livemint.com/industry/real-estate/godrej-properties-delhi-ncr-sales-top-40-000-cr-since-2020-surpassing-mumbais-34-887-cr-check-fy26-profit-income-11798375231529.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Industry",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 303,
+      "currencyClaimsChecked": 17,
+      "unverifiedNumbers": [],
+      "findings": []
+    }
+  ]
+}
