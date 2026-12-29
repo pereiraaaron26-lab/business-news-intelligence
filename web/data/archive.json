@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-29",
+    "date": "December 29, 2026",
+    "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
+    "totalStories": 12,
+    "averageWordCount": 276,
+    "regionMix": {
+      "India": 6,
+      "Global": 6
+    },
+    "macroThemes": [
+      "Supply Chain Shockwaves and Freight Inflation Pressures: Geopolitical conflicts, including a 96% drop in Strait of Hormuz maritime shipping and FAA airspace closures over Cuba, are severely disrupting global trade lanes for carriers like American Airlines. To insulate operating margins against these mounting transport surcharges and rising fuel expenses, 58% of US manufacturing CFOs are planning broad 4% price increases entering 2027.",
+      "Scaling Edge AI Hardware Under Evolving Regulatory Scrutiny: Technology developers are deploying energy-efficient neuromorphic microcontrollers into mass consumer devices to execute localized processing while bypassing high data center energy overhead. Simultaneously, technology platforms face heightened regulatory risks as the Indian Government reclassifies generative AI firms as service providers, stripping away safe harbour protection under Section 79 of the IT Act and making developers directly liable for model outputs.",
+      "High-Density Quick Commerce and Export Diversification Drive Growth: Rapid physical infrastructure scaling enabled Eternal’s Blinkit to achieve positive adjusted EBITDA of ₹184 crore by adding 308 net dark stores during Q2 FY27. This expansion in domestic quick-commerce volume mirrors India’s broader economic shift, where industrial and high-tech manufacturing helped drive total annual exports to a record $862.8 billion."
+    ]
+  },
+  {
     "id": "2026-12-28",
     "date": "December 28, 2026",
     "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
