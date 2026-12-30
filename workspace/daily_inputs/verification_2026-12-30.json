@@ -1,0 +1,199 @@
+{
+  "passed": true,
+  "totalStories": 12,
+  "errorCount": 0,
+  "warningCount": 1,
+  "exactUrlMatches": 12,
+  "canonicalUrlMatches": 0,
+  "missingUrls": 0,
+  "depthMetrics": {
+    "averageNarrativeWordCount": 283,
+    "averageFullTextWordCount": 283,
+    "fullTextStories": 12,
+    "shallowNarrativeCount": 0
+  },
+  "regionMix": {
+    "India": 7,
+    "IndiaPct": 58.3,
+    "Global": 5,
+    "GlobalPct": 41.7
+  },
+  "errors": [],
+  "warnings": [
+    "[UNVERIFIED_NUMBERS] Story 11 (Sir Dorabji Tata Trust Board Schedules Meeting to Ad): figures not found in source text -> ₹30"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "section": "Marketing News",
+      "headline": "India’s FMCG Market Reaches Structural Inflection Point as Label Transparency Replaces Brand Jingles",
+      "url": "https://economictimes.indiatimes.com/industry/cons-products/fmcg/indias-consumer-economy-in-2027-five-shifts-set-to-redefine-the-sector/articleshow/137075893.cms",
+      "urlMatchType": "exact",
+      "matchedSource": "ET Retail",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 296,
+      "currencyClaimsChecked": 3,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 2,
+      "section": "Marketing News",
+      "headline": "Unilever Acquires Wellness Supplement Brand Grüns for $1.2 Billion Following $300 Million Run Rate Expansion",
+      "url": "https://www.modernretail.co/operations/inside-gruns-founder-chad-janis-transformative-year/",
+      "urlMatchType": "exact",
+      "matchedSource": "Modern Retail",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 275,
+      "currencyClaimsChecked": 3,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 3,
+      "section": "Distribution & Sales",
+      "headline": "Jio Financial Wins IRDAI Approval for General Insurance Joint Venture with Germany’s Allianz Group",
+      "url": "https://www.livemint.com/companies/news/jio-financial-gets-irdai-nod-to-start-general-insurance-business-with-allianz-11798554500103.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Companies",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 283,
+      "currencyClaimsChecked": 2,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 4,
+      "section": "Distribution & Sales",
+      "headline": "PCS Software Elevates Danielle Villegas to CEO to Accelerate Cortex AI Integration Across Transportation Management",
+      "url": "https://www.freightwaves.com/news/pcs-software-names-danielle-villegas-ceo-pushes-all-the-chips-into-cortex-ai",
+      "urlMatchType": "exact",
+      "matchedSource": "FreightWaves",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 296,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 5,
+      "section": "Product News",
+      "headline": "Maharashtra Grants Extension for Uber and Rapido Bike Taxis Pending 2028 All-Electric Fleet Transition",
+      "url": "https://inc42.com/buzz/maharashtra-government-gives-uber-rapido-until-january-31-to-secure-bike-taxi-permits/",
+      "urlMatchType": "exact",
+      "matchedSource": "Inc42",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 276,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 6,
+      "section": "Product News",
+      "headline": "Perfios Deploys Domain-Specific Small Language Models to Automate High-Volume Banking and Underwriting Workflows",
+      "url": "https://inc42.com/features/perfios-aims-big-ai-win-with-small-models/",
+      "urlMatchType": "exact",
+      "matchedSource": "Inc42",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 272,
+      "currencyClaimsChecked": 1,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 7,
+      "section": "Finance",
+      "headline": "FarEye Files DRHP for Offer-For-Sale IPO as FY26 Net Loss Narrows to ₹9.4 Crore",
+      "url": "https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/",
+      "urlMatchType": "exact",
+      "matchedSource": "Inc42",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 269,
+      "currencyClaimsChecked": 9,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 8,
+      "section": "Finance",
+      "headline": "2026 Global Markets Navigate AI Valuation Volatility, Federal Reserve Rate Hikes, and Energy Shipping Crises",
+      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "urlMatchType": "exact",
+      "matchedSource": "CNBC Finance & Deals",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 305,
+      "currencyClaimsChecked": 7,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 9,
+      "section": "Technology",
+      "headline": "Indian Finance Ministry Directs Public Sector Banks to Audit Cybersecurity Resilience Following Wave of AI-Driven Breaches",
+      "url": "https://www.livemint.com/industry/banking/amid-recent-ai-powered-attacks-finance-ministry-asks-public-sector-banks-to-review-cybersecurity-preparedness-11798511120800.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Industry",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 285,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 10,
+      "section": "Technology",
+      "headline": "Neuromorphic Microcontrollers Enter Consumer Market for Always-On Edge AI Processing",
+      "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+      "urlMatchType": "exact",
+      "matchedSource": "IEEE Spectrum",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 274,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 11,
+      "section": "Strategy & Business Ops",
+      "headline": "Sir Dorabji Tata Trust Board Schedules Meeting to Address Maharashtra Charities Commissioner Governance Notice",
+      "url": "https://www.thehindubusinessline.com/companies/tata-trusts-likely-to-discuss-charities-commissioner-letter-at-jan-4-meet/article71867958.ece",
+      "urlMatchType": "exact",
+      "matchedSource": "Hindu BusinessLine Companies",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 280,
+      "currencyClaimsChecked": 2,
+      "unverifiedNumbers": [
+        "₹30"
+      ],
+      "findings": [
+        "[UNVERIFIED_NUMBERS] Story 11 (Sir Dorabji Tata Trust Board Schedules Meeting to Ad): figures not found in source text -> ₹30"
+      ]
+    },
+    {
+      "index": 12,
+      "section": "Strategy & Business Ops",
+      "headline": "Starbucks Tests Restructured Food Menu for 2027 to Drive Afternoon Sales and Average Check Growth",
+      "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+      "urlMatchType": "exact",
+      "matchedSource": "CNBC World Business",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 281,
+      "currencyClaimsChecked": 1,
+      "unverifiedNumbers": [],
+      "findings": []
+    }
+  ]
+}

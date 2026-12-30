@@ -122,3 +122,12 @@
 - **Auto-Adjustments for Next Run**:
   1. Expand rich full-text Phase A narratives toward 285-350w across 3 paragraphs (last avg 276w, 1 shallow).
   2. Increase India story share toward 60% (7 of 12 stories; last Global=50%).
+
+## Run Date: 2026-12-30 (Automated Telemetry)
+- **Model**: gemini-3.5-flash
+- **Verification**: PASS (errors=0, warnings=1, exactUrls=12/12)
+- **Narrative Depth**: Avg 283w | Full-Text Avg 283w (0 shallow)
+- **Region Mix**: India 7 (58.3%) / Global 5 (41.7%)
+- **Signal Rating**: Pending human review (1-5)
+- **Auto-Adjustments for Next Run**:
+  1. Resolve remaining 1 verification warning(s): [UNVERIFIED_NUMBERS] Story 11 (Sir Dorabji Tata Trust Board Schedules Meeting to Ad): figures not found in source text -> ₹30

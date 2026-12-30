@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-30",
+    "date": "December 30, 2026",
+    "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
+    "totalStories": 12,
+    "averageWordCount": 283,
+    "regionMix": {
+      "India": 7,
+      "Global": 5
+    },
+    "macroThemes": [
+      "Enterprise AI Shifts From Foundation Models to Specialized Domain Architectures: Companies are abandoning costly general-purpose foundation cloud APIs in favor of task-specific models optimized for high-volume workflows. PCS Software appointed technology-focused CEO Danielle Villegas to drive its Cortex AI platform for automated driver dispatching, while Perfios deployed in-house small language models across Indian banking and underwriting back-offices to lower compute expenses and preserve data privacy.",
+      "Capital Expenditure Demands Force Fleet Electrification and Infrastructure Realignment: Evolving regulatory standards and high capital requirements are driving structural realignments across global distribution networks. Transport platforms Ola, Uber, and Rapido face a Maharashtra government mandate to transition to 100% electric bike fleets by February 2028, while global technology hyper-scalers face severe equity volatility and valuation corrections due to projected $1.2 trillion capex buildouts during a period of elevated Federal Reserve interest rates.",
+      "Consumer Transparency Drives Portfolio Acquisitions and Menu Restructuring: Established global consumer brands are acquiring agile startups and overhauling product architectures to align with shifting purchasing habits. Unilever acquired Dallas-based health supplement brand Grüns for $1.2 billion to capture rapid wellness run-rate growth, while Starbucks initiated a North American food menu overhaul aimed at increasing afternoon customer check sizes as FMCG brands in India adapt to 75% of consumers reviewing ingredient panels prior to purchase."
+    ]
+  },
+  {
     "id": "2026-12-29",
     "date": "December 29, 2026",
     "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
