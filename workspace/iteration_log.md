@@ -131,3 +131,12 @@
 - **Signal Rating**: Pending human review (1-5)
 - **Auto-Adjustments for Next Run**:
   1. Resolve remaining 1 verification warning(s): [UNVERIFIED_NUMBERS] Story 11 (Sir Dorabji Tata Trust Board Schedules Meeting to Ad): figures not found in source text -> ₹30
+
+## Run Date: 2026-12-31 (Automated Telemetry)
+- **Model**: gemini-3.5-flash
+- **Verification**: PASS (errors=0, warnings=2, exactUrls=12/12)
+- **Narrative Depth**: Avg 327w | Full-Text Avg 327w (1 shallow)
+- **Region Mix**: India 7 (58.3%) / Global 5 (41.7%)
+- **Signal Rating**: Pending human review (1-5)
+- **Auto-Adjustments for Next Run**:
+  1. Expand rich full-text Phase A narratives toward 285-350w across 3 paragraphs (last avg 327w, 1 shallow).

@@ -1,0 +1,202 @@
+{
+  "passed": true,
+  "totalStories": 12,
+  "errorCount": 0,
+  "warningCount": 2,
+  "exactUrlMatches": 12,
+  "canonicalUrlMatches": 0,
+  "missingUrls": 0,
+  "depthMetrics": {
+    "averageNarrativeWordCount": 327,
+    "averageFullTextWordCount": 327,
+    "fullTextStories": 12,
+    "shallowNarrativeCount": 1
+  },
+  "regionMix": {
+    "India": 7,
+    "IndiaPct": 58.3,
+    "Global": 5,
+    "GlobalPct": 41.7
+  },
+  "errors": [],
+  "warnings": [
+    "[SHALLOW_NARRATIVE] Story 4 (Supreme Court Ruling Expands Freight Broker Liabilit): Phase A narrative is 229w (< 250w target despite 1097w full text)",
+    "[UNVERIFIED_NUMBERS] Story 9 (Infosys Cybersecurity Revenue Reaches $1 Billion to ): figures not found in source text -> $1.5 billion"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "section": "Marketing News",
+      "headline": "Quick-Commerce Leadership Mandates Expand Across FMCG and Retail Brands",
+      "url": "https://retail.economictimes.indiatimes.com/news/e-commerce/e-tailing/quick-commerce-head-the-hottest-role-in-retail-in-2026/137160439",
+      "urlMatchType": "exact",
+      "matchedSource": "ET Retail",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 320,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 2,
+      "section": "Marketing News",
+      "headline": "Rising Infrastructure Costs and Open-Source Models Challenge Frontier AI Economics",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "urlMatchType": "exact",
+      "matchedSource": "TechCrunch",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 344,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 3,
+      "section": "Distribution & Sales",
+      "headline": "Tier 2 and Tier 3 Cities Drive 66% of Incremental Indian E-Commerce Growth",
+      "url": "https://www.thehindubusinessline.com/companies/indian-e-commerce-grows-on-demand-from-smaller-cities-quick-commerce-jumps-75-report/article71872508.ece",
+      "urlMatchType": "exact",
+      "matchedSource": "Hindu BusinessLine Companies",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 313,
+      "currencyClaimsChecked": 4,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 4,
+      "section": "Distribution & Sales",
+      "headline": "Supreme Court Ruling Expands Freight Broker Liability and Drives Insurance Restructuring",
+      "url": "https://www.freightwaves.com/news/brokers-in-2026-a-year-that-will-long-be-remembered",
+      "urlMatchType": "exact",
+      "matchedSource": "FreightWaves",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 229,
+      "currencyClaimsChecked": 4,
+      "unverifiedNumbers": [],
+      "findings": [
+        "[SHALLOW_NARRATIVE] Story 4 (Supreme Court Ruling Expands Freight Broker Liabilit): Phase A narrative is 229w (< 250w target despite 1097w full text)"
+      ]
+    },
+    {
+      "index": 5,
+      "section": "Product News",
+      "headline": "Delhi-NCR Housing Prices Jump 12% in 2026 as Developers Focus on Premium Launches",
+      "url": "https://www.livemint.com/industry/real-estate/delhincr-housing-prices-rise-12-in-2026-highest-among-top-seven-cities-new-launches-drop-14-11798611201252.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Industry",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 319,
+      "currencyClaimsChecked": 5,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 6,
+      "section": "Product News",
+      "headline": "Google Releases AI Hardware, Workspace Updates, and New Model Architectures Across 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "urlMatchType": "exact",
+      "matchedSource": "Google AI Blog",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 342,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 7,
+      "section": "Finance",
+      "headline": "MoveInSync Files DRHP for IPO to Raise Rs 320 Crore Fresh Capital and Repay Debt",
+      "url": "https://m.economictimes.com/tech/startups/nexus-ventures-qualcomm-backed-moveinsync-technology-solutions-files-ipo-papers/articleshow/137162284.cms",
+      "urlMatchType": "exact",
+      "matchedSource": "ET Tech",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 255,
+      "currencyClaimsChecked": 7,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 8,
+      "section": "Finance",
+      "headline": "Federal Reserve Minutes Signal Sustained Interest Rate Hikes Amid Persistent Inflation",
+      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "urlMatchType": "exact",
+      "matchedSource": "CNBC Finance & Deals",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 316,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 9,
+      "section": "Technology",
+      "headline": "Infosys Cybersecurity Revenue Reaches $1 Billion to $1.5 Billion Strategic Scale",
+      "url": "https://www.livemint.com/companies/infosys-cybersecurity-revenue-nomura-tcs-wipro-hcltech-accenture-ai-deflation-11798615629181.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Companies",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 564,
+      "currencyClaimsChecked": 8,
+      "unverifiedNumbers": [
+        "$1.5 billion"
+      ],
+      "findings": [
+        "[UNVERIFIED_NUMBERS] Story 9 (Infosys Cybersecurity Revenue Reaches $1 Billion to ): figures not found in source text -> $1.5 billion"
+      ]
+    },
+    {
+      "index": 10,
+      "section": "Technology",
+      "headline": "AI-Driven Software Flaws Accelerate System Outages and Infrastructure Vulnerabilities",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "urlMatchType": "exact",
+      "matchedSource": "MIT Technology Review",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 326,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 11,
+      "section": "Strategy & Business Ops",
+      "headline": "Ministry of Textiles Extends PLI Application Deadline to February 2027",
+      "url": "https://www.livemint.com/industry/govt-extends-textile-pli-application-deadline-11798623839618.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Industry",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 297,
+      "currencyClaimsChecked": 8,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 12,
+      "section": "Strategy & Business Ops",
+      "headline": "Rural Demand and Export Expansion Drive Honda Two-Wheeler Strategy for 2027",
+      "url": "https://www.thehindubusinessline.com/companies/honda-sees-rural-india-driving-the-next-wave-of-two-wheeler-demand/article71850349.ece",
+      "urlMatchType": "exact",
+      "matchedSource": "Hindu BusinessLine Companies",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 297,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    }
+  ]
+}

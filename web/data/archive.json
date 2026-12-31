@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-31",
+    "date": "December 31, 2026",
+    "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
+    "totalStories": 12,
+    "averageWordCount": 327,
+    "regionMix": {
+      "India": 7,
+      "Global": 5
+    },
+    "macroThemes": [
+      "Supply Chain Restructuring Under Friction: E-commerce platforms like Blinkit and Unicommerce are driving 66% of incremental growth from Tier 2 and Tier 3 cities while compressing margins through quick-commerce dark store demands and 14% return-to-origin rates. Concurrently, freight brokerages like C.H. Robinson face mounting legal liabilities following a Supreme Court ruling, forcing supply chains to reconfigure logistics networks and absorption capacity amid rising operational overhead.",
+      "Capital Discipline Amid High Cost Trajectories: Central bank rate target increases to 4%-4.25% by the Federal Reserve are raising borrowing costs across capital-intensive industries. Real estate developers in Delhi-NCR adjusted by shrinking new launches 14% to focus on luxury units above ₹2.5 crore, while AI infrastructure firms face doubled GPU rental projections and high compute spending alongside open-weight model commoditization.",
+      "Operational Modernization and Threat Containment: Rapid adoption of automated AI software tools accelerated system outages and network intrusions, forcing enterprise service providers like Infosys to scale cybersecurity practices to $1.5 billion. Simultaneously, traditional manufacturing sectors are seeking policy support and structural efficiencies, with the Ministry of Textiles extending PLI application deadlines through FY34 and HMSI expanding rural two-wheeler exports by 26% to hedge against operational volatility."
+    ]
+  },
+  {
     "id": "2026-12-30",
     "date": "December 30, 2026",
     "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
