@@ -1,5 +1,21 @@
 [
   {
+    "id": "2027-01-01",
+    "date": "January 1, 2027",
+    "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
+    "totalStories": 12,
+    "averageWordCount": 306,
+    "regionMix": {
+      "India": 7,
+      "Global": 5
+    },
+    "macroThemes": [
+      "Evolving Channel Models Squeeze Operating Margins: Brand owners and retail intermediaries face severe margin pressure as high-cost distribution environments demand immediate unit-economic discipline. In India, FMCG firms like ITC, Boldfit, and Bajaj Consumer Care restructured quick-commerce divisions into P&L business units to offset dark-store listing costs, while US restaurant operators like Tasty Chick'n LLC and Meritage Hospitality filed for bankruptcy under the weight of high interest rates and food costs. Consequently, consumer-facing enterprises must pivot away from gross volume expansion and optimize channel-specific unit economics to maintain operational viability.",
+      "Policy Delays and Regulatory Directives Reshape Corporate Assets: Ongoing regulatory interventions continue to alter corporate structures, capital allocation plans, and long-term asset ownership models across global markets. In India, NPCI and the Finance Ministry delayed UPI volume caps and merchant fees, freezing capital expenditure plans for fintech firms like PhonePe and Razorpay, while IRDAI extended its insurance reform deadline following agent pushback. Meanwhile, mandatory Competition Commission of India antitrust directives forced JioStar to sell seven regional channels to a consortium led by Rahul Johri, highlighting how regulatory mandates directly dictate market dynamics.",
+      "Capital Aggression Meets Strategic Operational Rationalization: Large corporations are committing substantial capital to scale physical infrastructure and acquire category adjacencies even as they rationalize operational costs. Apollo Hospitals committed ₹11,152 crore to expand its healthcare network by 5,800 beds, and Honasa Consumer spent ₹85 crore to take a 51% controlling stake in Fang Oral. Conversely, pre-IPO used-car platform Spinny cut technology headcount after acquiring GoMechanic, demonstrating that aggressive physical footprint expansion must be paired with operational streamlining to preserve bottom-line metrics."
+    ]
+  },
+  {
     "id": "2026-12-31",
     "date": "December 31, 2026",
     "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
