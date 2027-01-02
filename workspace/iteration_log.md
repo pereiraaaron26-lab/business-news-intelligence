@@ -149,3 +149,12 @@
 - **Signal Rating**: Pending human review (1-5)
 - **Auto-Adjustments for Next Run**:
   1. Maintain 7 India / 5 Global mix, 3-paragraph Phase A newsroom structure, and zero unverified claims.
+
+## Run Date: 2027-01-02 (Automated Telemetry)
+- **Model**: gemini-3.6-flash
+- **Verification**: PASS (errors=0, warnings=2, exactUrls=12/12)
+- **Narrative Depth**: Avg 293w | Full-Text Avg 293w (0 shallow)
+- **Region Mix**: India 7 (58.3%) / Global 5 (41.7%)
+- **Signal Rating**: Pending human review (1-5)
+- **Auto-Adjustments for Next Run**:
+  1. Resolve remaining 2 verification warning(s): [UNVERIFIED_NUMBERS] Story 4 (C.H. Robinson Limits 2027 Insurance Hikes to $15 Mil): figures not found in source text -> $0.05; [UNVERIFIED_NUMBERS] Story 7 (Zepto Closes ₹444 Crore Pre-IPO Funding at $30.63 Is): figures not found in source text -> ₹84.60, ₹136.10, ₹78.80, ₹59.40

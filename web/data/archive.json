@@ -1,5 +1,21 @@
 [
   {
+    "id": "2027-01-02",
+    "date": "January 2, 2027",
+    "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",
+    "totalStories": 12,
+    "averageWordCount": 293,
+    "regionMix": {
+      "India": 7,
+      "Global": 5
+    },
+    "macroThemes": [
+      "Regulatory Interventions and Margin Preservation Pressures: Regulators and corporate boards are increasingly stepping in to protect customer economics, force fee transparency, and limit intermediary margin extraction. The Insurance Regulatory and Development Authority of India extended its deadline on insurance distribution reforms following pushback from 13,000+ industry participants against proposed commission caps and Expenses of Management limits. Concurrently, emerging retail founders are resisting mandatory retailer slotting fees and compulsory retail media ad allocations to shift trade spend toward direct off-shelf customer acquisition.",
+      "Distribution Transitions and Margin Friction Realities: Shifting from direct customer models to third-party intermediary networks frequently creates near-term sales friction and compresses gross-to-net operational margins. Ola Electric dropped to eighth place in Indian electric two-wheeler registrations as its sales fell 34.6% following a strategic shift from company-owned stores to third-party dealer networks. In parallel, a broad wave of executive leadership transitions across Flipkart, Myntra, BigBasket, and Godrej Consumer Products brought in finance-focused leaders to replace growth-era operators and fix unit economics across quick-commerce dark store channels.",
+      "Hyperscale Hardware Financing via Alternative Capital: Capital-intensive technology sectors are bypassing conventional venture equity to fund heavy physical assets, computing infrastructure, and long-term hardware deployments. Six hard-tech robotics startups completed public listings through SPAC mergers in 2026, tapping private equity PIPE investments to finance heavy equipment balance sheets lacking software gross margins. Meanwhile, Adani Group announced a ₹2.5 lakh crore commitment to nuclear energy and a $100 billion investment to build 5 gigawatts of green-powered sovereign AI data centers by 2035."
+    ]
+  },
+  {
     "id": "2027-01-01",
     "date": "January 1, 2027",
     "title": "Daily Business Intelligence Briefing: 5-Dimensional Strategic Synthesis",

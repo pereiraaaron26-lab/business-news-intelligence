@@ -1,0 +1,207 @@
+{
+  "passed": true,
+  "totalStories": 12,
+  "errorCount": 0,
+  "warningCount": 2,
+  "exactUrlMatches": 12,
+  "canonicalUrlMatches": 0,
+  "missingUrls": 0,
+  "depthMetrics": {
+    "averageNarrativeWordCount": 293,
+    "averageFullTextWordCount": 293,
+    "fullTextStories": 12,
+    "shallowNarrativeCount": 0
+  },
+  "regionMix": {
+    "India": 7,
+    "IndiaPct": 58.3,
+    "Global": 5,
+    "GlobalPct": 41.7
+  },
+  "errors": [],
+  "warnings": [
+    "[UNVERIFIED_NUMBERS] Story 4 (C.H. Robinson Limits 2027 Insurance Hikes to $15 Mil): figures not found in source text -> $0.05",
+    "[UNVERIFIED_NUMBERS] Story 7 (Zepto Closes ₹444 Crore Pre-IPO Funding at $30.63 Is): figures not found in source text -> ₹84.60, ₹136.10, ₹78.80, ₹59.40"
+  ],
+  "stories": [
+    {
+      "index": 1,
+      "section": "Marketing News",
+      "headline": "Gucci VIP Backlash Follows Leaked Executive Remarks on Top Customers",
+      "url": "https://www.livemint.com/companies/news/gucci-vips-boycott-brand-after-kering-ceo-luca-de-meo-s-leaked-remarks-spark-global-backlash-milked-like-cows-11798820724622.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Companies",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 325,
+      "currencyClaimsChecked": 1,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 2,
+      "section": "Marketing News",
+      "headline": "Retail Executives Outline Operational Priorities and Transparency Demands for 2027",
+      "url": "https://www.modernretail.co/operations/retail-executives-industry-wishlists-for-2027-what-needs-to-change/",
+      "urlMatchType": "exact",
+      "matchedSource": "Modern Retail",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 278,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 3,
+      "section": "Distribution & Sales",
+      "headline": "IRDAI Grants One-Month Extension for Insurance Distribution Panel Report",
+      "url": "https://www.livemint.com/industry/irdai-extends-deadline-for-panel-report-on-insurance-distribution-reforms-11798721786224.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Industry",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 288,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 4,
+      "section": "Distribution & Sales",
+      "headline": "C.H. Robinson Limits 2027 Insurance Hikes to $15 Million Despite Legal Rulings",
+      "url": "https://www.freightwaves.com/news/c-h-robinson-2027-insurance-increases-limited-despite-courtroom-setbacks",
+      "urlMatchType": "exact",
+      "matchedSource": "FreightWaves",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 296,
+      "currencyClaimsChecked": 16,
+      "unverifiedNumbers": [
+        "$0.05"
+      ],
+      "findings": [
+        "[UNVERIFIED_NUMBERS] Story 4 (C.H. Robinson Limits 2027 Insurance Hikes to $15 Mil): figures not found in source text -> $0.05"
+      ]
+    },
+    {
+      "index": 5,
+      "section": "Product News",
+      "headline": "Electric Two-Wheeler Sales Drop 21% in December as Ola Electric Drops to Eighth",
+      "url": "https://inc42.com/buzz/electric-two-wheeler-registrations-fall-21-in-dec-ola-electric-slips-to-eighth-spot/",
+      "urlMatchType": "exact",
+      "matchedSource": "Inc42",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 295,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 6,
+      "section": "Product News",
+      "headline": "AI Models Generate Unconventional Mathematical Proofs Across Science Domains",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "urlMatchType": "exact",
+      "matchedSource": "TechCrunch",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 274,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 7,
+      "section": "Finance",
+      "headline": "Zepto Closes ₹444 Crore Pre-IPO Funding at $30.63 Issue Price",
+      "url": "https://www.livemint.com/companies/zepto-raises-444-crore-from-existing-backers-in-pre-ipo-round-listing-remains-elusive-11798778770354.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Companies",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 291,
+      "currencyClaimsChecked": 17,
+      "unverifiedNumbers": [
+        "₹84.60",
+        "₹136.10",
+        "₹78.80",
+        "₹59.40"
+      ],
+      "findings": [
+        "[UNVERIFIED_NUMBERS] Story 7 (Zepto Closes ₹444 Crore Pre-IPO Funding at $30.63 Is): figures not found in source text -> ₹84.60, ₹136.10, ₹78.80, ₹59.40"
+      ]
+    },
+    {
+      "index": 8,
+      "section": "Finance",
+      "headline": "Hard Tech Robotics Startups Turn to SPAC Mergers to Fund Operations",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "urlMatchType": "exact",
+      "matchedSource": "TechCrunch",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 300,
+      "currencyClaimsChecked": 6,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 9,
+      "section": "Technology",
+      "headline": "NPCI Extends 30% UPI Market Share Cap Deadline to December 2027",
+      "url": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/",
+      "urlMatchType": "exact",
+      "matchedSource": "Inc42",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 280,
+      "currencyClaimsChecked": 4,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 10,
+      "section": "Technology",
+      "headline": "Adani Group Outlines $100 Billion AI Data Center and Nuclear Power Bet",
+      "url": "https://www.livemint.com/companies/news/adani-bets-rs-2-5-lakh-cr-on-nuclear-energy-commits-100-bn-to-ai-data-centres-in-5-pronged-expansion-details-here-11798852253577.html",
+      "urlMatchType": "exact",
+      "matchedSource": "Mint Companies",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 296,
+      "currencyClaimsChecked": 4,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 11,
+      "section": "Strategy & Business Ops",
+      "headline": "Indian Corporate Sector Undergoes Major Executive Leadership Reshuffle",
+      "url": "https://retail.economictimes.indiatimes.com/news/industry/retail-leadership-reshuffle-in-2026-from-myntra-to-flipkart-a-year-of-ceo-changes-internal-elevations-and-strategic-appointments/137179310",
+      "urlMatchType": "exact",
+      "matchedSource": "ET Retail",
+      "matchedRegion": "India",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 279,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    },
+    {
+      "index": 12,
+      "section": "Strategy & Business Ops",
+      "headline": "Federal Aviation Administration Acquires Stock Option in Air Space Intelligence",
+      "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "urlMatchType": "exact",
+      "matchedSource": "CNBC World Business",
+      "matchedRegion": "Global",
+      "fullTextAvailable": true,
+      "narrativeWordCount": 308,
+      "currencyClaimsChecked": 0,
+      "unverifiedNumbers": [],
+      "findings": []
+    }
+  ]
+}
